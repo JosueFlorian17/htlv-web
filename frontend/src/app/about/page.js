@@ -176,7 +176,7 @@ function AboutContent() {
           image: '/team/isaac_alva.jpg'
         },
         {
-          name: lang === 'es' ? 'Dra. Gabriela Garrido' : 'Dr. Gabriela Garrido',
+          name: lang === 'es' ? 'Dra. Gabriela Garrido-Pinzás' : 'Dr. Gabriela Garrido-Pinzás',
           role: lang === 'es' ? 'Co-investigadora' : 'Co-investigator',
           text: lang === 'es'
             ? 'Médica e investigadora clínica de la Unidad de HTLV-1 del Instituto de Medicina Tropical Alexander von Humboldt'

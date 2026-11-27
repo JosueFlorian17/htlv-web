@@ -33,17 +33,16 @@ $date = date('Y-m-d H:i:s');
 $ip = $_SERVER['REMOTE_ADDR'] ?? 'Desconocida';
 $tipo = isset($data['tipo']) ? trim($data['tipo']) : 'Consulta General';
 
-// Carpeta privada fuera del acceso web público si es posible, o protegida en directorio actual
+// 1. Guardar en archivo TXT protegido
 $storageDir = __DIR__ . '/../data_consultas';
 if (!is_dir($storageDir)) {
     @mkdir($storageDir, 0755, true);
 }
-// Fallback si no tiene permisos fuera de htlvnetwork.org
 if (!is_dir($storageDir) || !is_writable($storageDir)) {
     $storageDir = __DIR__ . '/data_consultas';
     if (!is_dir($storageDir)) {
         @mkdir($storageDir, 0755, true);
-        @file_put_contents($storageDir . '/.htaccess', "Deny from all\n");
+        @file_put_contents($storageDir . '/.htaccess', "Require all denied\nDeny from all\n");
     }
 }
 
@@ -63,10 +62,50 @@ $entry .= "=================================================================\n\n
 
 $saved = @file_put_contents($txtFile, $entry, FILE_APPEND | LOCK_EX);
 
-if ($saved !== false) {
-    echo json_encode(['success' => true, 'message' => 'Consulta guardada correctamente']);
+// 2. Enviar por correo a redhtlv@oficinas-upch.pe
+$to = 'redhtlv@oficinas-upch.pe';
+$subject = "Nueva consulta recibida en Red HTLV: " . $tipo;
+
+$nombre = $data['nombre'] ?? ($data['firstName'] ?? 'No especificado');
+$email = $data['email'] ?? 'No especificado';
+$mensaje = $data['mensaje'] ?? ($data['pregunta'] ?? 'Sin contenido');
+
+$emailBody = "Se ha recibido una nueva consulta a traves del portal htlvnetwork.org:\n\n";
+$emailBody .= "Tipo de consulta: " . $tipo . "\n";
+$emailBody .= "Fecha y hora: " . $date . "\n";
+$emailBody .= "Nombre: " . $nombre . "\n";
+$emailBody .= "Correo del remitente: " . $email . "\n";
+if (!empty($data['pais'])) {
+    $emailBody .= "Pais: " . $data['pais'] . "\n";
+}
+if (!empty($data['tema'])) {
+    $emailBody .= "Tema: " . $data['tema'] . "\n";
+}
+$emailBody .= "\nMensaje / Pregunta:\n" . $mensaje . "\n\n";
+$emailBody .= "--------------------------------------------------------\n";
+$emailBody .= "IP de origen: " . $ip . "\n";
+$emailBody .= "Este mensaje fue generado automaticamente desde https://htlvnetwork.org\n";
+
+$headers = [];
+$headers[] = 'MIME-Version: 1.0';
+$headers[] = 'Content-type: text/plain; charset=UTF-8';
+$headers[] = 'From: Red HTLV <no-reply@htlvnetwork.org>';
+if (!empty($email) && filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    $headers[] = 'Reply-To: ' . $email;
+}
+$headers[] = 'X-Mailer: PHP/' . phpversion();
+
+$mailSent = @mail($to, $subject, $emailBody, implode("\r\n", $headers));
+
+if ($saved !== false || $mailSent) {
+    echo json_encode([
+        'success' => true,
+        'message' => 'Consulta procesada correctamente',
+        'saved_txt' => ($saved !== false),
+        'mail_sent' => $mailSent
+    ]);
 } else {
     http_response_code(500);
-    echo json_encode(['success' => false, 'error' => 'No se pudo guardar la consulta']);
+    echo json_encode(['success' => false, 'error' => 'No se pudo registrar la consulta']);
 }
 ?>

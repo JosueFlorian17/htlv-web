@@ -220,8 +220,8 @@ export default function ContactPage() {
                   <span className="material-symbols-outlined text-[#087E8B] text-xl mt-0.5">mail</span>
                   <div>
                     <strong className="block text-[#003B49]">{lang === 'es' ? 'Correo Electrónico' : 'Email'}</strong>
-                    <a href="mailto:maria.ruiz.ramirez@upch.pe" className="text-[#087E8B] hover:underline font-medium">
-                      maria.ruiz.ramirez@upch.pe
+                    <a href="mailto:redhtlv@oficinas-upch.pe" className="text-[#087E8B] hover:underline font-medium">
+                      redhtlv@oficinas-upch.pe
                     </a>
                   </div>
                 </div>

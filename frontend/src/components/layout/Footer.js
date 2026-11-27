@@ -9,9 +9,23 @@ export default function Footer() {
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
   const [sent, setSent] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!formData.email || !formData.message) return;
+    try {
+      await fetch('/api/guardar_consulta.php', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          tipo: 'Contacto desde Footer',
+          nombre: formData.name || 'No especificado',
+          email: formData.email,
+          mensaje: formData.message
+        })
+      });
+    } catch (err) {
+      console.error('Error al enviar mensaje desde footer:', err);
+    }
     setSent(true);
     setTimeout(() => {
       setSent(false);
