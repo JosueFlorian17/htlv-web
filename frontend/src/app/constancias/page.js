@@ -13,6 +13,16 @@ function getApiUrl() {
 
 function formatFechaLegible(fechaStr, lang) {
   if (!fechaStr) return '';
+  const match = /^(\d{4})-(\d{2})-(\d{2})/.exec(fechaStr.trim());
+  if (match) {
+    const [, year, month, day] = match;
+    const localDate = new Date(Number(year), Number(month) - 1, Number(day));
+    return localDate.toLocaleDateString(lang === 'es' ? 'es-PE' : 'en-US', {
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+    });
+  }
   const safeIso = fechaStr.includes('T') ? fechaStr : fechaStr.replace(' ', 'T');
   const d = new Date(safeIso);
   if (isNaN(d.getTime())) return fechaStr;
