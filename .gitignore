@@ -49,3 +49,8 @@ ENV/
 # Office temp files
 ~$*
 *.tmp
+
+# Datos privados de constancias (correos, PDFs y secretos HMAC)
+constancias_demo/
+constancias_real/
+frontend/public/api/constancias_data/
