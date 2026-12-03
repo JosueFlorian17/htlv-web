@@ -31,8 +31,8 @@ def crear_pdf_constancia(
     c = canvas.Canvas(str(output_path), pagesize=landscape(A4))
     width, height = landscape(A4)
 
-    # Fondo sutil y bordes institucionales Red HTLV
-    c.setFillColor(colors.HexColor("#F8FAFC"))
+    # Fondo blanco puro y bordes institucionales Red HTLV
+    c.setFillColor(colors.white)
     c.rect(0, 0, width, height, fill=1, stroke=0)
 
     c.setStrokeColor(colors.HexColor("#003B49"))

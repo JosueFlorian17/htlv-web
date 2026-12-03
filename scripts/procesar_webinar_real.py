@@ -90,8 +90,8 @@ def crear_pdf_constancia(output_path: Path, nombre_completo: str):
     c = canvas.Canvas(str(output_path), pagesize=landscape(A4))
     width, height = landscape(A4)
 
-    # Fondo y doble marco institucional
-    c.setFillColor(colors.HexColor("#F8FAFC"))
+    # Fondo blanco puro y doble marco institucional
+    c.setFillColor(colors.white)
     c.rect(0, 0, width, height, fill=1, stroke=0)
 
     c.setStrokeColor(colors.HexColor("#003B49"))
