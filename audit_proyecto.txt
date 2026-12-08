@@ -1,0 +1,2628 @@
+AUDITORIA DE PROYECTO / DATA: C:\Users\Florian\Documents\professional-projects\web-htlv
+Total de archivos analizados: 813
+======================================================================
+ARBOL DE ARCHIVOS:
+  - .gitignore (0.68 KB, ? líneas)
+  - AYDEE TREBEJO.jpeg (69.67 KB, ? líneas)
+  - CAROLINA ROSADAS.jpeg (55.85 KB, ? líneas)
+  - CESAR CARCAMO.jpeg (182.89 KB, ? líneas)
+  - CLAUDIA MORALES.jpeg (42.86 KB, ? líneas)
+  - Contenido_Web_RIII_HTLV_Para_Profesionales.xlsx (25.58 KB, ? líneas)
+  - DANIEL CONDOR.jpeg (190.0 KB, ? líneas)
+  - DYANA GUARDIA.png (65.13 KB, ? líneas)
+  - EDUARDO GOTUZZO.jpeg (1894.0 KB, ? líneas)
+  - FATIMA CONCHA.jpeg (96.0 KB, ? líneas)
+  - GABRIELA GARRIDO.png (443.5 KB, ? líneas)
+  - GIOVANNI LOPEZ.jpeg (345.0 KB, ? líneas)
+  - ISAAC ALVA.jpg (33.1 KB, ? líneas)
+  - JESSICA CUENCA.png (444.98 KB, ? líneas)
+  - JOAQUIN ESPINOZA.png (1933.4 KB, ? líneas)
+  - JOE ZUNT.jpeg (73.87 KB, ? líneas)
+  - JOSSELYN ATAURIMA.png (1404.33 KB, ? líneas)
+  - LogoHTLVNetwork_PNG_EN.png (3580.85 KB, ? líneas)
+  - LogoRedHTLV_FondoBlanco_ES.png (1299.42 KB, ? líneas)
+  - LogoRedHTLV_PNG_ES.png (754.95 KB, ? líneas)
+  - Logo_HTLVNetwork_WhiteBackground_EN.png (1277.07 KB, ? líneas)
+  - MARIA JULIA RUIZ RAMIREZ.jpeg (76.79 KB, ? líneas)
+  - PATRICIA GARCIA.jpg (115.37 KB, ? líneas)
+  - README.md (0.47 KB, 10 líneas)
+  - RECOLECCION_CONTENIDO_OFICIAL_WEB_HTLV.xlsx (16.05 KB, ? líneas)
+  - TERESA ELESPURU.jpeg (143.03 KB, ? líneas)
+  - YAMILA VASQUEZ.png (2241.74 KB, ? líneas)
+  - YOSHIHISA YAMANO.jpg (104.8 KB, ? líneas)
+  - crear.py (3.49 KB, 78 líneas)
+  - deploy_dreamhost.js (0.91 KB, 34 líneas)
+  - generate_content_excel.py (70.58 KB, 1492 líneas)
+  - netlify.toml (0.12 KB, 7 líneas)
+  - package.json (0.49 KB, 22 líneas)
+  - task.md (1.07 KB, 25 líneas)
+  - view-hierarchy.py (1.29 KB, 37 líneas)
+  - backend/.env (0.17 KB, ? líneas)
+  - backend/package-lock.json (54.46 KB, 1531 líneas)
+  - backend/package.json (0.53 KB, 26 líneas)
+  - backend/src/server.js (0.05 KB, 1 líneas)
+  - constancias_demo/curso-htlv-anterior/participantes_simulados.xlsx (4.94 KB, ? líneas)
+  - constancias_demo/curso-htlv-anterior/pdfs/lucia-gomez-constancia-curso-htlv.pdf (1350.51 KB, ? líneas)
+  - constancias_demo/webinar-htlv-dic-2026/participantes_simulados.xlsx (5.17 KB, ? líneas)
+  - constancias_demo/webinar-htlv-dic-2026/pdfs/ana-vargas-constancia-webinar-htlv.pdf (1350.51 KB, ? líneas)
+  - constancias_demo/webinar-htlv-dic-2026/pdfs/carlos-mendoza-constancia-webinar-htlv.pdf (1350.51 KB, ? líneas)
+  - constancias_demo/webinar-htlv-dic-2026/pdfs/jorge-ramos-constancia-webinar-htlv.pdf (1350.52 KB, ? líneas)
+  - constancias_demo/webinar-htlv-dic-2026/pdfs/luis-delacruz-constancia-webinar-htlv.pdf (1350.53 KB, ? líneas)
+  - constancias_demo/webinar-htlv-dic-2026/pdfs/maria-fernandez-constancia-webinar-htlv.pdf (1350.53 KB, ? líneas)
+  - constancias_demo/webinar-htlv-dic-2026/pdfs/roberto-silva-constancia-webinar-htlv.pdf (1350.51 KB, ? líneas)
+  - constancias_demo/webinar-htlv-dic-2026/pdfs/sofia-paredes-constancia-webinar-htlv.pdf (1350.52 KB, ? líneas)
+  - constancias_real/participantes_webinar_dia_mundial_htlv_2026.csv (11.1 KB, 100 líneas)
+  - constancias_real/pdfs/alicia-alexandra-novoa-pinchi-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/ana-danko-constancia-webinar-htlv.pdf (1350.44 KB, ? líneas)
+  - constancias_real/pdfs/ana-mariu-perez-s-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/andrea-gomez-de-la-fuente-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/andrea-nicole-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/antonio-delgado-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/arianna-bauer-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/bessy-lescano-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/brenda-jassinette-salas-jhong-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/carolina-castillo-fiestas-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/cecilia-requena-lliuya-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/christian-parra-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/claudia-ajalla-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/claudia-lorena-angles-aylas-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/claudia-morales-morazzani-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/cynthia-fernanda-nieto-flores-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/demy-azato-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/edith-marlene-villogas-silva-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/edwin-bazan-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/elisabet-eulalia-ramos-palomino-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/elizabeth-albarran-perez-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/fatima-rosario-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/fatumata-djalo-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/giovanni-lopez-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/isabel-esteban-robladillo-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/isaura-vanessa-ampuero-aparicio-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/italy-lovera-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/jehnette-milagros-guzman-acurio-constancia-webinar-htlv.pdf (1350.47 KB, ? líneas)
+  - constancias_real/pdfs/jhon-mario-juarezelizalde-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/jhovana-isnado-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/johany-camila-atavillos-ore-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/jose-carlos-ruelas-figueroa-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/josseline-olivera-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/josue-florian-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/juan-carlos-diaz-monge-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/juan-pedro-rojas-poma-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/juanita-sotomayor-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/julissa-katy-bautista-valencia-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/karen-mendez-marcelo-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/kathy-smeh-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/keimi-segami-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/kelita-arevalo-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/kristel-quispe-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/kruz-ananca-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/lucero-vasquez-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/magali-del-maestro-morales-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/marco-mugruza-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/maria-constancia-webinar-htlv.pdf (1350.44 KB, ? líneas)
+  - constancias_real/pdfs/maria-cruz-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/maria-de-los-angeles-vera-gayoso-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/maria-elena-mendoza-santisteban-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/maria-julia-ruiz-ramirez-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/marta-sanz-constancia-webinar-htlv.pdf (1350.44 KB, ? líneas)
+  - constancias_real/pdfs/martin-tipismana-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/maybee-terrrones-ruiz-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/michell-salazar-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/middley-balabarca-sedamanos-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/milly-navarro-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/mirko-silva-constancia-webinar-htlv.pdf (1350.44 KB, ? líneas)
+  - constancias_real/pdfs/monica-macedo-gonzales-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/naidely-rosa-farromeque-baltazar-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/nancy-giannina-bellido-aragon-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/neptali-cueva-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/olga-lopez-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/patricia-yaneth-carbajal-portal-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/philippa-hetzel-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/roberto-veiga-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/rosa-bertha-capunay-torres-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/rosa-elena-llacsahuache-sierra-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/samantha-veliz-villanueva-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/sandra-lorena-benito-chire-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/sheila-velasque-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/shirley-sayritupac-tuesta-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/sofia-tovar-ramirez-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/soledad-romero-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/sonia-crisostomo-poma-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/sonia-minaya-guillen-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/teresa-de-jesus-elespuro-najar-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/yamir-salazar-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - constancias_real/pdfs/yenifer-morales-pariona-constancia-webinar-htlv.pdf (1350.46 KB, ? líneas)
+  - constancias_real/pdfs/yessenia-isabel-guadalupe-bastidas-constancia-webinar-htlv.pdf (1350.47 KB, ? líneas)
+  - constancias_real/pdfs/yetmany-choque-constancia-webinar-htlv.pdf (1350.45 KB, ? líneas)
+  - database/schema.sql (1.62 KB, 44 líneas)
+  - frontend/.env.local (0.04 KB, ? líneas)
+  - frontend/.gitignore (0.06 KB, ? líneas)
+  - frontend/next.config.js (0.17 KB, 10 líneas)
+  - frontend/package-lock.json (66.76 KB, 1960 líneas)
+  - frontend/package.json (0.7 KB, 29 líneas)
+  - frontend/postcss.config.js (0.15 KB, 6 líneas)
+  - frontend/tailwind.config.js (0.27 KB, 12 líneas)
+  - frontend/out/404.html (40.27 KB, 1 líneas)
+  - frontend/out/RECOLECCION_CONTENIDO_OFICIAL_WEB_HTLV.xlsx (16.05 KB, ? líneas)
+  - frontend/out/__next.__PAGE__.txt (0.88 KB, 9 líneas)
+  - frontend/out/__next._full.txt (7.84 KB, 22 líneas)
+  - frontend/out/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/__next._tree.txt (0.4 KB, 3 líneas)
+  - frontend/out/favicon-32x32.png (2.25 KB, ? líneas)
+  - frontend/out/favicon.ico (4.67 KB, ? líneas)
+  - frontend/out/favicon.png (41.29 KB, ? líneas)
+  - frontend/out/hero-bg.jpg (351.26 KB, ? líneas)
+  - frontend/out/htlv_hero_virus.jpg (40.77 KB, ? líneas)
+  - frontend/out/htlv_pure_map.png (59.45 KB, ? líneas)
+  - frontend/out/icon.png (6.38 KB, ? líneas)
+  - frontend/out/index.html (42.42 KB, 1 líneas)
+  - frontend/out/index.txt (7.84 KB, 22 líneas)
+  - frontend/out/robots.txt (0.12 KB, 7 líneas)
+  - frontend/out/sitemap.xml (1.36 KB, ? líneas)
+  - frontend/out/world-110m.json (105.24 KB, 1 líneas)
+  - frontend/out/404/index.html (40.27 KB, 1 líneas)
+  - frontend/out/_next/static/XNBJPuduHuEKx_GvGG_ep/_buildManifest.js (0.21 KB, 11 líneas)
+  - frontend/out/_next/static/XNBJPuduHuEKx_GvGG_ep/_clientMiddlewareManifest.js (0.09 KB, 1 líneas)
+  - frontend/out/_next/static/XNBJPuduHuEKx_GvGG_ep/_ssgManifest.js (0.18 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/05-c3ty_6dwfk.js (3.3 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/0cz1d0mv5g_q7.js (109.96 KB, 3 líneas)
+  - frontend/out/_next/static/chunks/0we0td1jjirwm.js (13.24 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/14mrh2-p_w84d.js (53.37 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/14roxg9xup1vi.js (6.57 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/1clu1rhc74a89.js (34.39 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/1j3ff2-kdz48d.css (83.71 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/1kt82xgy1spzg.js (30.16 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/1zbbd3z3zhs2r.js (231.99 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/1zgllfu_f15xl.js (39.3 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/205c2ikktrdo9.js (12.98 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/20r9ze74rlj64.js (2.98 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/22aa_-efis1oy.js (8.01 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/23ihtl419fitk.js (13.16 KB, 23 líneas)
+  - frontend/out/_next/static/chunks/24zq8jcvuafbh.js (18.18 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/25gzi27ijaphi.js (38.64 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/25t-e_fcs41te.js (205.2 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/27jktro2p5rq9.js (43.37 KB, 4 líneas)
+  - frontend/out/_next/static/chunks/2lz4j93_lbg0_.js (47.55 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/2nykiepra7i1k.js (222.2 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/2siyc6zmo71fo.js (3.24 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/3-awx19ek6mee.js (0.47 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/3kyy7m9h3bu4i.js (10.27 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/3lcatokb9yyo9.js (2.38 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/3mt1rp0g8sb-y.js (22.31 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/3q4hv80xqp5gk.js (11.69 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/3qxbxblidzol9.js (137.81 KB, 2 líneas)
+  - frontend/out/_next/static/chunks/3wynxjw43crja.js (8.32 KB, 1 líneas)
+  - frontend/out/_next/static/chunks/3yiddnbtmgj46.js (31.74 KB, 31 líneas)
+  - frontend/out/_next/static/chunks/turbopack-0swt6ikd0lgz2.js (10.33 KB, 1 líneas)
+  - frontend/out/_next/static/media/favicon.292le64pxtos_.ico (4.67 KB, ? líneas)
+  - frontend/out/_next/static/media/icon.2dsmkm365iwkk.png (6.38 KB, ? líneas)
+  - frontend/out/_not-found/__next._full.txt (8.93 KB, 20 líneas)
+  - frontend/out/_not-found/__next._head.txt (3.31 KB, 6 líneas)
+  - frontend/out/_not-found/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/_not-found/__next._not-found.txt (0.43 KB, 5 líneas)
+  - frontend/out/_not-found/__next._tree.txt (0.47 KB, 3 líneas)
+  - frontend/out/_not-found/index.html (40.27 KB, 1 líneas)
+  - frontend/out/_not-found/index.txt (8.93 KB, 20 líneas)
+  - frontend/out/_not-found/__next._not-found/__PAGE__.txt (1.43 KB, 5 líneas)
+  - frontend/out/about/__next._full.txt (8.25 KB, 24 líneas)
+  - frontend/out/about/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/about/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/about/__next._tree.txt (0.47 KB, 3 líneas)
+  - frontend/out/about/__next.about.txt (0.43 KB, 5 líneas)
+  - frontend/out/about/index.html (38.89 KB, 1 líneas)
+  - frontend/out/about/index.txt (8.25 KB, 24 líneas)
+  - frontend/out/about/__next.about/__PAGE__.txt (0.88 KB, 9 líneas)
+  - frontend/out/api/constancias.php (10.72 KB, ? líneas)
+  - frontend/out/api/guardar_consulta.php (3.64 KB, ? líneas)
+  - frontend/out/api/constancias_data/.htaccess (0.03 KB, ? líneas)
+  - frontend/out/api/constancias_data/eventos.json (0.32 KB, 10 líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/indice.json (29.77 KB, 682 líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0090f0b035110a5afb04.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_01618407a2e8335d7dcb.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_04db4fb8f46ad00bb199.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_072ffa66bec186b3e21a.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0808bddb3983ea57b67b.pdf (1350.43 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0b6ded34dc2912a0e463.pdf (1350.4 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0b9052e0ec8ced1de43e.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0fc4e4dbda58a447d23b.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_109ce6a5a941eb151945.pdf (1350.43 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_11db91139ed846756820.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_131481ef227f9a34565c.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_1b6ae78d2d67b098212a.pdf (1350.4 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_21f610071374875753b8.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_2204e2d8f04706719f8f.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_23edd344bc96d5e1fc53.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_24b520b1163569749c9c.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_26c423204e1a82edb9c9.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_27c35d852d788ccded61.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_3dbc50d1dd2644fe7129.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_41e9f3f0890508575408.pdf (1350.4 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_4aab38c314db2a1dd96a.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_513d4cf4d59ccd18a35f.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_54559a6df3d1a394e8d7.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_563ba17fc8c7506a9b68.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_583614b52398dc72a7db.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_5ebd85efbde80adee20e.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_64163d137d6eedfa68dd.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_64ea5eabbd62541b68ee.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_67ec57af1a992eeae11c.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_6cc50b0c355d9b5fd7c8.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_71271ddf77672fcb3a59.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_71639200298c5c79f6ea.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_71eec63f07f1c6cf0343.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_74a8a011f316e5087db2.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_7a7ec8bd2d5765e56c2c.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_7bc9fe6eb30bdba30db3.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_7bdf8227bbdacbd311f8.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_80bca66839ffc28c018b.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_80f69dd89f7a09dd8e83.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_8574031694f5aa790267.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_887260663a5a40249e59.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_8a7d542881eef8c96300.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_8c6e2d5bfe4a26863c9a.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_91a626cabb2f73514da7.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_939cb51d80874352df9f.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_972ced70846d402d76dd.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9775841217fa1d20605e.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_a14203f8606829a40c86.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_a3f919adf51220c979a0.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_aa14e9c01bf0e2ea39ff.pdf (1350.43 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_abd6bfb8907ac5d3d1f4.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ae789eacaa1217a39431.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_b032b4b659707e5ceb55.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_b24ba687f152126e50ee.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_b3f83ac0f8f11c77a909.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_b713b0864d93a57a1cf2.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ba6962d647c0211d49f1.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_bd3523f4716f5cc6d9ae.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_bfb47028037f2302997f.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_c1f0a99c936cae3df2c0.pdf (1350.4 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_c3da0b5bdd3c747696e5.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_c6802436e94a3bf9020b.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_cdbdaf3adc7961ac4644.pdf (1350.4 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_cdcd046e24f75ff41703.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_d07e81d08ca2795a9eea.pdf (1350.43 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_d1e7d79bff6f5be65c30.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_d35fed03ab715b2ae114.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_dcf02ff23e34c2c7d3e1.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_dd38c0acc5a1fa24f93c.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_dde3679c57dcea983549.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_de902ab09939385a190b.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e700bb195707980abbda.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e71925b409b6e8f4b24f.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e7568da93668da619e5f.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e7e83364afe99cb6337d.pdf (1350.4 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e834005498c92d960233.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ef9d01fc97fbb74ddcca.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_f027032a8fa3b40370af.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_f27bf2704419b416a68e.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_f5b2ddc1cb6bd7548781.pdf (1350.42 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_f8e79a1e6122eb6c7719.pdf (1350.41 KB, ? líneas)
+  - frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_f93aebd2c49bbe05df66.pdf (1350.41 KB, ? líneas)
+  - frontend/out/constancias/__next._full.txt (8.26 KB, 24 líneas)
+  - frontend/out/constancias/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/constancias/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/constancias/__next._tree.txt (0.47 KB, 3 líneas)
+  - frontend/out/constancias/__next.constancias.txt (0.43 KB, 5 líneas)
+  - frontend/out/constancias/index.html (38.94 KB, 1 líneas)
+  - frontend/out/constancias/index.txt (8.26 KB, 24 líneas)
+  - frontend/out/constancias/__next.constancias/__PAGE__.txt (0.88 KB, 9 líneas)
+  - frontend/out/contact/__next._full.txt (8.25 KB, 24 líneas)
+  - frontend/out/contact/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/contact/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/contact/__next._tree.txt (0.47 KB, 3 líneas)
+  - frontend/out/contact/__next.contact.txt (0.43 KB, 5 líneas)
+  - frontend/out/contact/index.html (42.97 KB, 1 líneas)
+  - frontend/out/contact/index.txt (8.25 KB, 24 líneas)
+  - frontend/out/contact/__next.contact/__PAGE__.txt (0.88 KB, 9 líneas)
+  - frontend/out/faqs/__next._full.txt (8.39 KB, 24 líneas)
+  - frontend/out/faqs/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/faqs/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/faqs/__next._tree.txt (0.47 KB, 3 líneas)
+  - frontend/out/faqs/__next.faqs.txt (0.43 KB, 5 líneas)
+  - frontend/out/faqs/index.html (143.63 KB, 1 líneas)
+  - frontend/out/faqs/index.txt (8.39 KB, 24 líneas)
+  - frontend/out/faqs/__next.faqs/__PAGE__.txt (1.01 KB, 9 líneas)
+  - frontend/out/foro/__next._full.txt (8.25 KB, 24 líneas)
+  - frontend/out/foro/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/foro/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/foro/__next._tree.txt (0.47 KB, 3 líneas)
+  - frontend/out/foro/__next.foro.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/index.html (58.15 KB, 1 líneas)
+  - frontend/out/foro/index.txt (8.25 KB, 24 líneas)
+  - frontend/out/foro/__next.foro/__PAGE__.txt (0.88 KB, 9 líneas)
+  - frontend/out/foro/categorias/apoyo-mutuo/__next._full.txt (14.79 KB, 25 líneas)
+  - frontend/out/foro/categorias/apoyo-mutuo/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/foro/categorias/apoyo-mutuo/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/foro/categorias/apoyo-mutuo/__next._tree.txt (0.65 KB, 3 líneas)
+  - frontend/out/foro/categorias/apoyo-mutuo/__next.foro.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/categorias/apoyo-mutuo/index.html (50.79 KB, 1 líneas)
+  - frontend/out/foro/categorias/apoyo-mutuo/index.txt (14.79 KB, 25 líneas)
+  - frontend/out/foro/categorias/apoyo-mutuo/__next.foro/categorias.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/categorias/apoyo-mutuo/__next.foro/categorias/$d$slug.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/categorias/apoyo-mutuo/__next.foro/categorias/$d$slug/__PAGE__.txt (6.66 KB, 10 líneas)
+  - frontend/out/foro/categorias/comunidad/__next._full.txt (14.8 KB, 25 líneas)
+  - frontend/out/foro/categorias/comunidad/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/foro/categorias/comunidad/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/foro/categorias/comunidad/__next._tree.txt (0.65 KB, 3 líneas)
+  - frontend/out/foro/categorias/comunidad/__next.foro.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/categorias/comunidad/index.html (50.81 KB, 1 líneas)
+  - frontend/out/foro/categorias/comunidad/index.txt (14.8 KB, 25 líneas)
+  - frontend/out/foro/categorias/comunidad/__next.foro/categorias.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/categorias/comunidad/__next.foro/categorias/$d$slug.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/categorias/comunidad/__next.foro/categorias/$d$slug/__PAGE__.txt (6.67 KB, 10 líneas)
+  - frontend/out/foro/categorias/investigacion/__next._full.txt (14.81 KB, 25 líneas)
+  - frontend/out/foro/categorias/investigacion/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/foro/categorias/investigacion/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/foro/categorias/investigacion/__next._tree.txt (0.65 KB, 3 líneas)
+  - frontend/out/foro/categorias/investigacion/__next.foro.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/categorias/investigacion/index.html (50.83 KB, 1 líneas)
+  - frontend/out/foro/categorias/investigacion/index.txt (14.81 KB, 25 líneas)
+  - frontend/out/foro/categorias/investigacion/__next.foro/categorias.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/categorias/investigacion/__next.foro/categorias/$d$slug.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/categorias/investigacion/__next.foro/categorias/$d$slug/__PAGE__.txt (6.69 KB, 11 líneas)
+  - frontend/out/foro/categorias/orientacion-faqs/__next._full.txt (14.82 KB, 25 líneas)
+  - frontend/out/foro/categorias/orientacion-faqs/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/foro/categorias/orientacion-faqs/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/foro/categorias/orientacion-faqs/__next._tree.txt (0.65 KB, 3 líneas)
+  - frontend/out/foro/categorias/orientacion-faqs/__next.foro.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/categorias/orientacion-faqs/index.html (50.84 KB, 1 líneas)
+  - frontend/out/foro/categorias/orientacion-faqs/index.txt (14.82 KB, 25 líneas)
+  - frontend/out/foro/categorias/orientacion-faqs/__next.foro/categorias.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/categorias/orientacion-faqs/__next.foro/categorias/$d$slug.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/categorias/orientacion-faqs/__next.foro/categorias/$d$slug/__PAGE__.txt (6.69 KB, 11 líneas)
+  - frontend/out/foro/post/101/__next._full.txt (8.74 KB, 22 líneas)
+  - frontend/out/foro/post/101/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/foro/post/101/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/foro/post/101/__next._tree.txt (0.63 KB, 3 líneas)
+  - frontend/out/foro/post/101/__next.foro.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/post/101/index.html (47.77 KB, 8 líneas)
+  - frontend/out/foro/post/101/index.txt (8.74 KB, 22 líneas)
+  - frontend/out/foro/post/101/__next.foro/post.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/post/101/__next.foro/post/$d$id.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/post/101/__next.foro/post/$d$id/__PAGE__.txt (0.62 KB, 6 líneas)
+  - frontend/out/foro/post/102/__next._full.txt (8.74 KB, 22 líneas)
+  - frontend/out/foro/post/102/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/foro/post/102/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/foro/post/102/__next._tree.txt (0.63 KB, 3 líneas)
+  - frontend/out/foro/post/102/__next.foro.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/post/102/index.html (46.29 KB, 5 líneas)
+  - frontend/out/foro/post/102/index.txt (8.74 KB, 22 líneas)
+  - frontend/out/foro/post/102/__next.foro/post.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/post/102/__next.foro/post/$d$id.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/post/102/__next.foro/post/$d$id/__PAGE__.txt (0.62 KB, 6 líneas)
+  - frontend/out/foro/post/103/__next._full.txt (8.74 KB, 22 líneas)
+  - frontend/out/foro/post/103/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/foro/post/103/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/foro/post/103/__next._tree.txt (0.63 KB, 3 líneas)
+  - frontend/out/foro/post/103/__next.foro.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/post/103/index.html (45.17 KB, 5 líneas)
+  - frontend/out/foro/post/103/index.txt (8.74 KB, 22 líneas)
+  - frontend/out/foro/post/103/__next.foro/post.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/post/103/__next.foro/post/$d$id.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/post/103/__next.foro/post/$d$id/__PAGE__.txt (0.62 KB, 6 líneas)
+  - frontend/out/foro/post/104/__next._full.txt (8.74 KB, 22 líneas)
+  - frontend/out/foro/post/104/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/foro/post/104/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/foro/post/104/__next._tree.txt (0.63 KB, 3 líneas)
+  - frontend/out/foro/post/104/__next.foro.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/post/104/index.html (45.06 KB, 8 líneas)
+  - frontend/out/foro/post/104/index.txt (8.74 KB, 22 líneas)
+  - frontend/out/foro/post/104/__next.foro/post.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/post/104/__next.foro/post/$d$id.txt (0.43 KB, 5 líneas)
+  - frontend/out/foro/post/104/__next.foro/post/$d$id/__PAGE__.txt (0.62 KB, 6 líneas)
+  - frontend/out/htlv/__next._full.txt (8.39 KB, 24 líneas)
+  - frontend/out/htlv/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/htlv/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/htlv/__next._tree.txt (0.47 KB, 3 líneas)
+  - frontend/out/htlv/__next.htlv.txt (0.43 KB, 5 líneas)
+  - frontend/out/htlv/index.html (39.11 KB, 1 líneas)
+  - frontend/out/htlv/index.txt (8.39 KB, 24 líneas)
+  - frontend/out/htlv/__next.htlv/__PAGE__.txt (1.01 KB, 9 líneas)
+  - frontend/out/images/quienes-somos.jpg (82.86 KB, ? líneas)
+  - frontend/out/login/__next.!KGF1dGgp.txt (1.5 KB, 5 líneas)
+  - frontend/out/login/__next._full.txt (9.81 KB, 24 líneas)
+  - frontend/out/login/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/login/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/login/__next._tree.txt (0.54 KB, 3 líneas)
+  - frontend/out/login/index.html (42.01 KB, 1 líneas)
+  - frontend/out/login/index.txt (9.81 KB, 24 líneas)
+  - frontend/out/login/__next.!KGF1dGgp/login.txt (0.43 KB, 5 líneas)
+  - frontend/out/login/__next.!KGF1dGgp/login/__PAGE__.txt (0.88 KB, 9 líneas)
+  - frontend/out/logos/Emblema Universitario UNSAAC con Escudo Heráldico.png (846.62 KB, ? líneas)
+  - frontend/out/logos/Imperial_College_London_PNG.png (143.98 KB, ? líneas)
+  - frontend/out/logos/LogoHTLVNetwork_PNG_EN.png (3580.85 KB, ? líneas)
+  - frontend/out/logos/LogoRedHTLV_FondoBlanco_ES.png (1299.42 KB, ? líneas)
+  - frontend/out/logos/LogoRedHTLV_PNG_ES.png (754.95 KB, ? líneas)
+  - frontend/out/logos/Logo_HTLVNetwork_WhiteBackground_EN.png (1277.07 KB, ? líneas)
+  - frontend/out/logos/Logotipo de la Universidad Nacional de Ucayali (2).png (475.27 KB, ? líneas)
+  - frontend/out/logos/UW_LogoPNG.png (5.74 KB, ? líneas)
+  - frontend/out/logos/cayetano_heredia_logo.png (150.76 KB, ? líneas)
+  - frontend/out/logos/concytec_prociencia.png (49.91 KB, ? líneas)
+  - frontend/out/logos/hero_logo.png (195.81 KB, ? líneas)
+  - frontend/out/logos/hero_logo_en.png (195.81 KB, ? líneas)
+  - frontend/out/logos/hero_logo_es.png (315.94 KB, ? líneas)
+  - frontend/out/logos/imperial_college_logo.png (143.98 KB, ? líneas)
+  - frontend/out/logos/logo2.png (244.19 KB, ? líneas)
+  - frontend/out/logos/st_marianna_logo.png (244.19 KB, ? líneas)
+  - frontend/out/logos/unsaac_logo.png (846.62 KB, ? líneas)
+  - frontend/out/logos/unu_logo.png (490.49 KB, ? líneas)
+  - frontend/out/logos/uw_logo.png (5.74 KB, ? líneas)
+  - frontend/out/network/__next._full.txt (8.25 KB, 24 líneas)
+  - frontend/out/network/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/network/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/network/__next._tree.txt (0.47 KB, 3 líneas)
+  - frontend/out/network/__next.network.txt (0.43 KB, 5 líneas)
+  - frontend/out/network/index.html (53.45 KB, 1 líneas)
+  - frontend/out/network/index.txt (8.25 KB, 24 líneas)
+  - frontend/out/network/__next.network/__PAGE__.txt (0.88 KB, 9 líneas)
+  - frontend/out/news/__next._full.txt (8.25 KB, 24 líneas)
+  - frontend/out/news/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/news/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/news/__next._tree.txt (0.47 KB, 3 líneas)
+  - frontend/out/news/__next.news.txt (0.43 KB, 5 líneas)
+  - frontend/out/news/index.html (52.5 KB, 1 líneas)
+  - frontend/out/news/index.txt (8.25 KB, 24 líneas)
+  - frontend/out/news/__next.news/__PAGE__.txt (0.88 KB, 9 líneas)
+  - frontend/out/noticias/__next._full.txt (8.25 KB, 24 líneas)
+  - frontend/out/noticias/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/noticias/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/noticias/__next._tree.txt (0.47 KB, 3 líneas)
+  - frontend/out/noticias/__next.noticias.txt (0.43 KB, 5 líneas)
+  - frontend/out/noticias/index.html (42.76 KB, 1 líneas)
+  - frontend/out/noticias/index.txt (8.25 KB, 24 líneas)
+  - frontend/out/noticias/1/__next._full.txt (11.19 KB, 21 líneas)
+  - frontend/out/noticias/1/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/noticias/1/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/noticias/1/__next._tree.txt (0.57 KB, 3 líneas)
+  - frontend/out/noticias/1/__next.noticias.txt (0.43 KB, 5 líneas)
+  - frontend/out/noticias/1/index.html (44.43 KB, 1 líneas)
+  - frontend/out/noticias/1/index.txt (11.19 KB, 21 líneas)
+  - frontend/out/noticias/1/__next.noticias/$d$id.txt (0.43 KB, 5 líneas)
+  - frontend/out/noticias/1/__next.noticias/$d$id/__PAGE__.txt (3.48 KB, 5 líneas)
+  - frontend/out/noticias/2/__next._full.txt (11.19 KB, 21 líneas)
+  - frontend/out/noticias/2/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/noticias/2/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/noticias/2/__next._tree.txt (0.57 KB, 3 líneas)
+  - frontend/out/noticias/2/__next.noticias.txt (0.43 KB, 5 líneas)
+  - frontend/out/noticias/2/index.html (44.43 KB, 1 líneas)
+  - frontend/out/noticias/2/index.txt (11.19 KB, 21 líneas)
+  - frontend/out/noticias/2/__next.noticias/$d$id.txt (0.43 KB, 5 líneas)
+  - frontend/out/noticias/2/__next.noticias/$d$id/__PAGE__.txt (3.48 KB, 5 líneas)
+  - frontend/out/noticias/3/__next._full.txt (11.19 KB, 21 líneas)
+  - frontend/out/noticias/3/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/noticias/3/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/noticias/3/__next._tree.txt (0.57 KB, 3 líneas)
+  - frontend/out/noticias/3/__next.noticias.txt (0.43 KB, 5 líneas)
+  - frontend/out/noticias/3/index.html (44.43 KB, 1 líneas)
+  - frontend/out/noticias/3/index.txt (11.19 KB, 21 líneas)
+  - frontend/out/noticias/3/__next.noticias/$d$id.txt (0.43 KB, 5 líneas)
+  - frontend/out/noticias/3/__next.noticias/$d$id/__PAGE__.txt (3.48 KB, 5 líneas)
+  - frontend/out/noticias/__next.noticias/__PAGE__.txt (0.88 KB, 9 líneas)
+  - frontend/out/opportunities/__next._full.txt (8.26 KB, 24 líneas)
+  - frontend/out/opportunities/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/opportunities/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/opportunities/__next._tree.txt (0.48 KB, 3 líneas)
+  - frontend/out/opportunities/__next.opportunities.txt (0.43 KB, 5 líneas)
+  - frontend/out/opportunities/index.html (48.7 KB, 1 líneas)
+  - frontend/out/opportunities/index.txt (8.26 KB, 24 líneas)
+  - frontend/out/opportunities/__next.opportunities/__PAGE__.txt (0.88 KB, 9 líneas)
+  - frontend/out/pacientes/__next._full.txt (8.4 KB, 24 líneas)
+  - frontend/out/pacientes/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/pacientes/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/pacientes/__next._tree.txt (0.47 KB, 3 líneas)
+  - frontend/out/pacientes/__next.pacientes.txt (0.43 KB, 5 líneas)
+  - frontend/out/pacientes/index.html (39.12 KB, 1 líneas)
+  - frontend/out/pacientes/index.txt (8.4 KB, 24 líneas)
+  - frontend/out/pacientes/__next.pacientes/__PAGE__.txt (1.01 KB, 9 líneas)
+  - frontend/out/profesionales/__next._full.txt (8.26 KB, 24 líneas)
+  - frontend/out/profesionales/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/profesionales/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/profesionales/__next._tree.txt (0.48 KB, 3 líneas)
+  - frontend/out/profesionales/__next.profesionales.txt (0.43 KB, 5 líneas)
+  - frontend/out/profesionales/index.html (38.9 KB, 1 líneas)
+  - frontend/out/profesionales/index.txt (8.26 KB, 24 líneas)
+  - frontend/out/profesionales/__next.profesionales/__PAGE__.txt (0.88 KB, 9 líneas)
+  - frontend/out/proyectos/__next._full.txt (8.25 KB, 24 líneas)
+  - frontend/out/proyectos/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/proyectos/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/proyectos/__next._tree.txt (0.47 KB, 3 líneas)
+  - frontend/out/proyectos/__next.proyectos.txt (0.43 KB, 5 líneas)
+  - frontend/out/proyectos/index.html (38.91 KB, 1 líneas)
+  - frontend/out/proyectos/index.txt (8.25 KB, 24 líneas)
+  - frontend/out/proyectos/__next.proyectos/__PAGE__.txt (0.88 KB, 9 líneas)
+  - frontend/out/publicaciones/__next._full.txt (8.26 KB, 24 líneas)
+  - frontend/out/publicaciones/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/publicaciones/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/publicaciones/__next._tree.txt (0.48 KB, 3 líneas)
+  - frontend/out/publicaciones/__next.publicaciones.txt (0.43 KB, 5 líneas)
+  - frontend/out/publicaciones/index.html (151.73 KB, 1 líneas)
+  - frontend/out/publicaciones/index.txt (8.26 KB, 24 líneas)
+  - frontend/out/publicaciones/__next.publicaciones/__PAGE__.txt (0.88 KB, 9 líneas)
+  - frontend/out/register/__next.!KGF1dGgp.txt (1.5 KB, 5 líneas)
+  - frontend/out/register/__next._full.txt (9.81 KB, 24 líneas)
+  - frontend/out/register/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/register/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/register/__next._tree.txt (0.54 KB, 3 líneas)
+  - frontend/out/register/index.html (42.48 KB, 1 líneas)
+  - frontend/out/register/index.txt (9.81 KB, 24 líneas)
+  - frontend/out/register/__next.!KGF1dGgp/register.txt (0.43 KB, 5 líneas)
+  - frontend/out/register/__next.!KGF1dGgp/register/__PAGE__.txt (0.88 KB, 9 líneas)
+  - frontend/out/repository/__next._full.txt (7.96 KB, 21 líneas)
+  - frontend/out/repository/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/repository/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/repository/__next._tree.txt (0.47 KB, 3 líneas)
+  - frontend/out/repository/__next.repository.txt (0.43 KB, 5 líneas)
+  - frontend/out/repository/index.html (151.42 KB, 1 líneas)
+  - frontend/out/repository/index.txt (7.96 KB, 21 líneas)
+  - frontend/out/repository/__next.repository/__PAGE__.txt (0.62 KB, 6 líneas)
+  - frontend/out/research/__next._full.txt (7.96 KB, 21 líneas)
+  - frontend/out/research/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/research/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/research/__next._tree.txt (0.47 KB, 3 líneas)
+  - frontend/out/research/__next.research.txt (0.43 KB, 5 líneas)
+  - frontend/out/research/index.html (38.6 KB, 1 líneas)
+  - frontend/out/research/index.txt (7.96 KB, 21 líneas)
+  - frontend/out/research/__next.research/__PAGE__.txt (0.62 KB, 6 líneas)
+  - frontend/out/resources/__next._full.txt (8.25 KB, 24 líneas)
+  - frontend/out/resources/__next._head.txt (3.26 KB, 6 líneas)
+  - frontend/out/resources/__next._index.txt (3.14 KB, 9 líneas)
+  - frontend/out/resources/__next._tree.txt (0.47 KB, 3 líneas)
+  - frontend/out/resources/__next.resources.txt (0.43 KB, 5 líneas)
+  - frontend/out/resources/index.html (46.3 KB, 1 líneas)
+  - frontend/out/resources/index.txt (8.25 KB, 24 líneas)
+  - frontend/out/resources/__next.resources/__PAGE__.txt (0.88 KB, 9 líneas)
+  - frontend/out/team/aydee_trebejo.jpeg (69.67 KB, ? líneas)
+  - frontend/out/team/carolina_rosadas.jpeg (55.85 KB, ? líneas)
+  - frontend/out/team/cesar_carcamo.jpeg (182.89 KB, ? líneas)
+  - frontend/out/team/claudia_morales.jpeg (42.86 KB, ? líneas)
+  - frontend/out/team/daniel_condor.jpeg (190.0 KB, ? líneas)
+  - frontend/out/team/dyana_guardia.png (65.13 KB, ? líneas)
+  - frontend/out/team/eduardo_gotuzzo.jpeg (1894.0 KB, ? líneas)
+  - frontend/out/team/fatima_concha.jpeg (96.0 KB, ? líneas)
+  - frontend/out/team/gabriela_garrido.png (443.5 KB, ? líneas)
+  - frontend/out/team/giovanni_lopez.jpeg (345.0 KB, ? líneas)
+  - frontend/out/team/isaac_alva.jpg (33.1 KB, ? líneas)
+  - frontend/out/team/jessica_cuenca.png (444.98 KB, ? líneas)
+  - frontend/out/team/joaquin_espinoza.png (1933.4 KB, ? líneas)
+  - frontend/out/team/joe_zunt.jpeg (73.87 KB, ? líneas)
+  - frontend/out/team/josselyn_ataurima.png (1404.33 KB, ? líneas)
+  - frontend/out/team/maria_ruiz_ramirez.jpeg (77.58 KB, ? líneas)
+  - frontend/out/team/patricia_garcia.jpg (115.37 KB, ? líneas)
+  - frontend/out/team/teresa_elespuro.jpeg (143.03 KB, ? líneas)
+  - frontend/out/team/yamila_vasquez.png (2241.74 KB, ? líneas)
+  - frontend/out/team/yoshihisa_yamano.jpg (104.8 KB, ? líneas)
+  - frontend/out/webinars/webinar_flyer.jpg (1820.85 KB, ? líneas)
+  - frontend/out/webinars/webinar_flyer.png (1820.85 KB, ? líneas)
+  - frontend/out/webinars/webinar_portada_en.jpg (206.15 KB, ? líneas)
+  - frontend/out/webinars/webinar_portada_es.jpg (204.94 KB, ? líneas)
+  - frontend/out/webinars/webinar_preview_en.jpg (399.81 KB, ? líneas)
+  - frontend/out/webinars/webinar_preview_es.jpg (390.09 KB, ? líneas)
+  - frontend/public/RECOLECCION_CONTENIDO_OFICIAL_WEB_HTLV.xlsx (16.05 KB, ? líneas)
+  - frontend/public/favicon-32x32.png (2.25 KB, ? líneas)
+  - frontend/public/favicon.ico (4.67 KB, ? líneas)
+  - frontend/public/favicon.png (41.29 KB, ? líneas)
+  - frontend/public/hero-bg.jpg (351.26 KB, ? líneas)
+  - frontend/public/htlv_hero_virus.jpg (40.77 KB, ? líneas)
+  - frontend/public/htlv_pure_map.png (59.45 KB, ? líneas)
+  - frontend/public/world-110m.json (105.24 KB, 1 líneas)
+  - frontend/public/api/constancias.php (10.72 KB, ? líneas)
+  - frontend/public/api/guardar_consulta.php (3.64 KB, ? líneas)
+  - frontend/public/api/constancias_data/.htaccess (0.03 KB, ? líneas)
+  - frontend/public/api/constancias_data/eventos.json (0.32 KB, 10 líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/indice.json (29.77 KB, 682 líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_04119220d8d4a87e14e1.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0705b011aa5d6eea27c7.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0c07e1e0dd822e90ba35.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0f91736191506b15fd4a.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_16a5c73d01961cc5361b.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_19171190cabea1d6d39e.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_1a08b3a70bcb31e04d35.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_1a4cc2dd401e54a21e95.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_1b5633259ba9781f00c7.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_22224287fb912fd2c39c.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_240a1de5668bed6c5baf.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_26f9e85381b4246c2847.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_2aef967e79dfeec72689.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_2e391cef62fffa809ebb.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_384c912afd62b422febc.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_385db02617f6d5295ac6.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_3dcd838aa7337c91a013.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_3ec7a6e1344c4ee009d9.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_449493f2c80210720eba.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_46adfd8e27e615f21838.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_492a2134353608ad6811.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_4ec4e0687f94fbd11667.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_510aae05d9a96655ecdd.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_520d7f74e1d7535a48f7.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_521e19e4d48671ba5b82.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_53150479afba7c01cacd.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_5692cd1c08c01b267e2f.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_5b03a237440d43ff1c00.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_64abfe04672ce0e35194.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_673559323e69c170456d.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_678987d7bd82b31e81cc.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_6c16d52744d2480e77af.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_6c2cbfbe47649fc4ed98.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_70263ddbb55e62b24a7e.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_74f5af656746127f141b.pdf (1350.47 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_7b473ca5e5596b79546f.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_7b81c11767c90a2cd0b5.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_7d39f020cbe4811a20af.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_81de01e047382a638b63.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_830d9db7cb4c42936a2f.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_83a51e89ab100bccf163.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_8523582a18b47254aede.pdf (1350.44 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_86b86770ea4416fdb9bf.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_880a90e701d4f04832ec.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_8900d19607e26774a2cc.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_8d39e6dc83ab02516cdd.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9223ca6971d55d1d90da.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9a12a39a72902ad30c39.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9b0bd500d5337caf316c.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9cbec9dc24158ebf68d0.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9cf0c1f9519c38e9914b.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9f8a77eb83e6d33af1d0.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9fbf25c4e2f1268dd18b.pdf (1350.44 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_a0cb864aa18108b88433.pdf (1350.44 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_a68669e47ec5efe34971.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_a6cce9147c1ccfda4547.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_a73a836ca64b599f0e43.pdf (1350.44 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ab784e1157bdbc376d9c.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ac4a80293ac1c56375b8.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ae1ae1caa656c3285317.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_af806dc30d495e5f6ae5.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_af8819355c19055d02b2.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_b661a512754abf4f6fc6.pdf (1350.47 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_b819d6e0b04222c258e4.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_beae5cb88932613573c2.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_c389d0d0d886cc2c476b.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_c39ca65bdb04e29f32dd.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_c7595fb2a48ad1febdd3.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_c82d96a07a836942db11.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_d6c23747d748522a259a.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_dc23584705605510c256.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e1194a5282b649a76a82.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e21b8e9c4dcf2e61d174.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e46f51c222ba874f96ba.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e85ad6dddf65b8d8f480.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e8bed8445657b324a848.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ebb303daf20e431c2bfa.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ecaf11693fd0deb91099.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ed7d7b6073b431130869.pdf (1350.45 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_f5f4708fa802d2f5380f.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_f67e6c034a626ef9334a.pdf (1350.46 KB, ? líneas)
+  - frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_fbfa616430e5f77e8363.pdf (1350.46 KB, ? líneas)
+  - frontend/public/images/quienes-somos.jpg (82.86 KB, ? líneas)
+  - frontend/public/logos/Emblema Universitario UNSAAC con Escudo Heráldico.png (846.62 KB, ? líneas)
+  - frontend/public/logos/Imperial_College_London_PNG.png (143.98 KB, ? líneas)
+  - frontend/public/logos/LogoHTLVNetwork_PNG_EN.png (3580.85 KB, ? líneas)
+  - frontend/public/logos/LogoRedHTLV_FondoBlanco_ES.png (1299.42 KB, ? líneas)
+  - frontend/public/logos/LogoRedHTLV_PNG_ES.png (754.95 KB, ? líneas)
+  - frontend/public/logos/Logo_HTLVNetwork_WhiteBackground_EN.png (1277.07 KB, ? líneas)
+  - frontend/public/logos/Logotipo de la Universidad Nacional de Ucayali (2).png (475.27 KB, ? líneas)
+  - frontend/public/logos/UW_LogoPNG.png (5.74 KB, ? líneas)
+  - frontend/public/logos/cayetano_heredia_logo.png (150.76 KB, ? líneas)
+  - frontend/public/logos/concytec_prociencia.png (49.91 KB, ? líneas)
+  - frontend/public/logos/hero_logo.png (195.81 KB, ? líneas)
+  - frontend/public/logos/hero_logo_en.png (195.81 KB, ? líneas)
+  - frontend/public/logos/hero_logo_es.png (315.94 KB, ? líneas)
+  - frontend/public/logos/imperial_college_logo.png (143.98 KB, ? líneas)
+  - frontend/public/logos/logo2.png (244.19 KB, ? líneas)
+  - frontend/public/logos/st_marianna_logo.png (244.19 KB, ? líneas)
+  - frontend/public/logos/unsaac_logo.png (846.62 KB, ? líneas)
+  - frontend/public/logos/unu_logo.png (490.49 KB, ? líneas)
+  - frontend/public/logos/uw_logo.png (5.74 KB, ? líneas)
+  - frontend/public/team/aydee_trebejo.jpeg (69.67 KB, ? líneas)
+  - frontend/public/team/carolina_rosadas.jpeg (55.85 KB, ? líneas)
+  - frontend/public/team/cesar_carcamo.jpeg (182.89 KB, ? líneas)
+  - frontend/public/team/claudia_morales.jpeg (42.86 KB, ? líneas)
+  - frontend/public/team/daniel_condor.jpeg (190.0 KB, ? líneas)
+  - frontend/public/team/dyana_guardia.png (65.13 KB, ? líneas)
+  - frontend/public/team/eduardo_gotuzzo.jpeg (1894.0 KB, ? líneas)
+  - frontend/public/team/fatima_concha.jpeg (96.0 KB, ? líneas)
+  - frontend/public/team/gabriela_garrido.png (443.5 KB, ? líneas)
+  - frontend/public/team/giovanni_lopez.jpeg (345.0 KB, ? líneas)
+  - frontend/public/team/isaac_alva.jpg (33.1 KB, ? líneas)
+  - frontend/public/team/jessica_cuenca.png (444.98 KB, ? líneas)
+  - frontend/public/team/joaquin_espinoza.png (1933.4 KB, ? líneas)
+  - frontend/public/team/joe_zunt.jpeg (73.87 KB, ? líneas)
+  - frontend/public/team/josselyn_ataurima.png (1404.33 KB, ? líneas)
+  - frontend/public/team/maria_ruiz_ramirez.jpeg (77.58 KB, ? líneas)
+  - frontend/public/team/patricia_garcia.jpg (115.37 KB, ? líneas)
+  - frontend/public/team/teresa_elespuro.jpeg (143.03 KB, ? líneas)
+  - frontend/public/team/yamila_vasquez.png (2241.74 KB, ? líneas)
+  - frontend/public/team/yoshihisa_yamano.jpg (104.8 KB, ? líneas)
+  - frontend/public/webinars/webinar_flyer.jpg (1820.85 KB, ? líneas)
+  - frontend/public/webinars/webinar_flyer.png (1820.85 KB, ? líneas)
+  - frontend/public/webinars/webinar_portada_en.jpg (206.15 KB, ? líneas)
+  - frontend/public/webinars/webinar_portada_es.jpg (204.94 KB, ? líneas)
+  - frontend/public/webinars/webinar_preview_en.jpg (399.81 KB, ? líneas)
+  - frontend/public/webinars/webinar_preview_es.jpg (390.09 KB, ? líneas)
+  - frontend/src/app/favicon.ico (4.67 KB, ? líneas)
+  - frontend/src/app/icon.png (6.38 KB, ? líneas)
+  - frontend/src/app/layout.js (2.62 KB, 90 líneas)
+  - frontend/src/app/page.js (8.62 KB, 159 líneas)
+  - frontend/src/app/robots.js (0.38 KB, 13 líneas)
+  - frontend/src/app/sitemap.js (1.35 KB, 59 líneas)
+  - frontend/src/app/(auth)/login/page.js (2.95 KB, 81 líneas)
+  - frontend/src/app/(auth)/register/page.js (3.8 KB, 104 líneas)
+  - frontend/src/app/about/page.js (65.57 KB, 1151 líneas)
+  - frontend/src/app/constancias/page.js (20.86 KB, 422 líneas)
+  - frontend/src/app/contact/page.js (11.33 KB, 238 líneas)
+  - frontend/src/app/faqs/page.js (0.44 KB, 16 líneas)
+  - frontend/src/app/foro/page.js (29.57 KB, 599 líneas)
+  - frontend/src/app/foro/categorias/[slug]/page.js (6.05 KB, 143 líneas)
+  - frontend/src/app/foro/post/[id]/ForumPostClient.js (17.16 KB, 378 líneas)
+  - frontend/src/app/foro/post/[id]/page.js (0.36 KB, 17 líneas)
+  - frontend/src/app/htlv/page.js (42.99 KB, 807 líneas)
+  - frontend/src/app/network/page.js (12.09 KB, 252 líneas)
+  - frontend/src/app/news/page.js (14.93 KB, 227 líneas)
+  - frontend/src/app/noticias/page.js (3.98 KB, 97 líneas)
+  - frontend/src/app/noticias/[id]/page.js (3.66 KB, 71 líneas)
+  - frontend/src/app/opportunities/page.js (9.57 KB, 157 líneas)
+  - frontend/src/app/pacientes/page.js (12.33 KB, 260 líneas)
+  - frontend/src/app/profesionales/page.js (28.86 KB, 481 líneas)
+  - frontend/src/app/proyectos/page.js (30.69 KB, 556 líneas)
+  - frontend/src/app/publicaciones/page.js (15.5 KB, 350 líneas)
+  - frontend/src/app/repository/page.js (0.13 KB, 5 líneas)
+  - frontend/src/app/research/page.js (0.12 KB, 5 líneas)
+  - frontend/src/app/resources/page.js (62.12 KB, 1317 líneas)
+  - frontend/src/components/common/WorkInProgressView.js (4.97 KB, 108 líneas)
+  - frontend/src/components/faqs/FaqSection.js (16.72 KB, 362 líneas)
+  - frontend/src/components/layout/Footer.js (14.7 KB, 254 líneas)
+  - frontend/src/components/layout/Header.js (15.26 KB, 273 líneas)
+  - frontend/src/components/layout/InstitutionsCarousel.js (2.33 KB, 71 líneas)
+  - frontend/src/components/layout/MainLayoutWrapper.js (0.38 KB, 16 líneas)
+  - frontend/src/components/layout/Sidebar.js (2.27 KB, 57 líneas)
+  - frontend/src/context/LanguageContext.js (6.21 KB, 150 líneas)
+  - frontend/src/data/estudiosData.js (13.27 KB, 381 líneas)
+  - frontend/src/data/faqsData.js (211.57 KB, 2868 líneas)
+  - frontend/src/data/publicacionesData.js (42.26 KB, 678 líneas)
+  - frontend/src/styles/globals.css (6.9 KB, 291 líneas)
+  - frontend/src/utils/semanticFaqSearch.js (7.87 KB, 148 líneas)
+  - logos/Emblema Universitario UNSAAC con Escudo Heráldico.png (846.62 KB, ? líneas)
+  - logos/Imperial_College_London_PNG.png (143.98 KB, ? líneas)
+  - logos/Logotipo de la Universidad Nacional de Ucayali (2).png (475.27 KB, ? líneas)
+  - logos/UW_LogoPNG.png (5.74 KB, ? líneas)
+  - logos/cayetano_heredia_logo.png (150.76 KB, ? líneas)
+  - logos/logo2.png (9.83 KB, ? líneas)
+  - scripts/generar_demo_constancias.py (7.16 KB, 196 líneas)
+  - scripts/generate_content_excel.py (49.42 KB, 962 líneas)
+  - scripts/preparar_constancias.py (14.09 KB, 358 líneas)
+  - scripts/procesar_webinar_real.py (9.97 KB, 272 líneas)
+  - stitch_riii_htlv_digital_research_hub/a_subtle_elegant_and_professional_hero_background_for_a_scientific_research/screen.png (1166.16 KB, ? líneas)
+  - stitch_riii_htlv_digital_research_hub/a_warm_supportive_and_accessible_hero_banner_for_a_patient_centered_forum._the/screen.png (1396.16 KB, ? líneas)
+  - stitch_riii_htlv_digital_research_hub/about_htlv_educational_resources/code.html (23.72 KB, 401 líneas)
+  - stitch_riii_htlv_digital_research_hub/about_htlv_educational_resources/screen.png (338.28 KB, ? líneas)
+  - stitch_riii_htlv_digital_research_hub/contact_riii_htlv_hub/code.html (23.28 KB, 347 líneas)
+  - stitch_riii_htlv_digital_research_hub/contact_riii_htlv_hub/screen.png (379.28 KB, ? líneas)
+  - stitch_riii_htlv_digital_research_hub/home_riii_htlv_network/code.html (31.21 KB, 505 líneas)
+  - stitch_riii_htlv_digital_research_hub/home_riii_htlv_network/screen.png (433.41 KB, ? líneas)
+  - stitch_riii_htlv_digital_research_hub/news_upcoming_scientific_events/code.html (28.42 KB, 441 líneas)
+  - stitch_riii_htlv_digital_research_hub/news_upcoming_scientific_events/screen.png (575.93 KB, ? líneas)
+  - stitch_riii_htlv_digital_research_hub/opportunities_internships_proposals/code.html (25.39 KB, 320 líneas)
+  - stitch_riii_htlv_digital_research_hub/opportunities_internships_proposals/screen.png (391.6 KB, ? líneas)
+  - stitch_riii_htlv_digital_research_hub/patient_centered_community_forum/code.html (26.05 KB, 434 líneas)
+  - stitch_riii_htlv_digital_research_hub/patient_centered_community_forum/screen.png (493.89 KB, ? líneas)
+  - stitch_riii_htlv_digital_research_hub/research_lines_projects/code.html (31.41 KB, 478 líneas)
+  - stitch_riii_htlv_digital_research_hub/research_lines_projects/screen.png (363.18 KB, ? líneas)
+  - stitch_riii_htlv_digital_research_hub/resources_downloadable_materials/code.html (29.23 KB, 418 líneas)
+  - stitch_riii_htlv_digital_research_hub/resources_downloadable_materials/screen.png (385.32 KB, ? líneas)
+  - stitch_riii_htlv_digital_research_hub/riii_htlv_global_research_framework/DESIGN.md (8.41 KB, 190 líneas)
+  - stitch_riii_htlv_digital_research_hub/scientific_repository/code.html (20.23 KB, 358 líneas)
+  - stitch_riii_htlv_digital_research_hub/scientific_repository/screen.png (516.82 KB, ? líneas)
+  - stitch_riii_htlv_digital_research_hub/the_network_riii_htlv_global_collaboration/code.html (27.79 KB, 419 líneas)
+  - stitch_riii_htlv_digital_research_hub/the_network_riii_htlv_global_collaboration/screen.png (389.78 KB, ? líneas)
+======================================================================
+DETALLE POR ARCHIVO (UBICACION PARA EDICION):
+
+Archivo: .gitignore | Líneas: N/A | Tamaño: 0.68 KB
+
+Archivo: AYDEE TREBEJO.jpeg | Líneas: N/A | Tamaño: 69.67 KB
+
+Archivo: CAROLINA ROSADAS.jpeg | Líneas: N/A | Tamaño: 55.85 KB
+
+Archivo: CESAR CARCAMO.jpeg | Líneas: N/A | Tamaño: 182.89 KB
+
+Archivo: CLAUDIA MORALES.jpeg | Líneas: N/A | Tamaño: 42.86 KB
+
+Archivo: Contenido_Web_RIII_HTLV_Para_Profesionales.xlsx | Líneas: N/A | Tamaño: 25.58 KB
+
+Archivo: DANIEL CONDOR.jpeg | Líneas: N/A | Tamaño: 190.0 KB
+
+Archivo: DYANA GUARDIA.png | Líneas: N/A | Tamaño: 65.13 KB
+
+Archivo: EDUARDO GOTUZZO.jpeg | Líneas: N/A | Tamaño: 1894.0 KB
+
+Archivo: FATIMA CONCHA.jpeg | Líneas: N/A | Tamaño: 96.0 KB
+
+Archivo: GABRIELA GARRIDO.png | Líneas: N/A | Tamaño: 443.5 KB
+
+Archivo: GIOVANNI LOPEZ.jpeg | Líneas: N/A | Tamaño: 345.0 KB
+
+Archivo: ISAAC ALVA.jpg | Líneas: N/A | Tamaño: 33.1 KB
+
+Archivo: JESSICA CUENCA.png | Líneas: N/A | Tamaño: 444.98 KB
+
+Archivo: JOAQUIN ESPINOZA.png | Líneas: N/A | Tamaño: 1933.4 KB
+
+Archivo: JOE ZUNT.jpeg | Líneas: N/A | Tamaño: 73.87 KB
+
+Archivo: JOSSELYN ATAURIMA.png | Líneas: N/A | Tamaño: 1404.33 KB
+
+Archivo: LogoHTLVNetwork_PNG_EN.png | Líneas: N/A | Tamaño: 3580.85 KB
+
+Archivo: LogoRedHTLV_FondoBlanco_ES.png | Líneas: N/A | Tamaño: 1299.42 KB
+
+Archivo: LogoRedHTLV_PNG_ES.png | Líneas: N/A | Tamaño: 754.95 KB
+
+Archivo: Logo_HTLVNetwork_WhiteBackground_EN.png | Líneas: N/A | Tamaño: 1277.07 KB
+
+Archivo: MARIA JULIA RUIZ RAMIREZ.jpeg | Líneas: N/A | Tamaño: 76.79 KB
+
+Archivo: PATRICIA GARCIA.jpg | Líneas: N/A | Tamaño: 115.37 KB
+
+Archivo: README.md | Líneas: 10 | Tamaño: 0.47 KB
+
+Archivo: RECOLECCION_CONTENIDO_OFICIAL_WEB_HTLV.xlsx | Líneas: N/A | Tamaño: 16.05 KB
+
+Archivo: TERESA ELESPURU.jpeg | Líneas: N/A | Tamaño: 143.03 KB
+
+Archivo: YAMILA VASQUEZ.png | Líneas: N/A | Tamaño: 2241.74 KB
+
+Archivo: YOSHIHISA YAMANO.jpg | Líneas: N/A | Tamaño: 104.8 KB
+
+Archivo: crear.py | Líneas: 78 | Tamaño: 3.49 KB
+  [Línea 41] Función: crear_estructura()
+
+Archivo: deploy_dreamhost.js | Líneas: 34 | Tamaño: 0.91 KB
+  [Línea 4] Componente/Fn: deployToDreamHost
+
+Archivo: generate_content_excel.py | Líneas: 1492 | Tamaño: 70.58 KB
+
+Archivo: netlify.toml | Líneas: 7 | Tamaño: 0.12 KB
+
+Archivo: package.json | Líneas: 22 | Tamaño: 0.49 KB
+  Data: {"type": ".json", "json_shape": "dict", "top_keys": ["name", "version", "private", "scripts", "dependencies", "devDependencies"]}
+
+Archivo: task.md | Líneas: 25 | Tamaño: 1.07 KB
+
+Archivo: view-hierarchy.py | Líneas: 37 | Tamaño: 1.29 KB
+  [Línea 3] Función: mostrar_arbol()
+
+Archivo: backend/.env | Líneas: N/A | Tamaño: 0.17 KB
+
+Archivo: backend/package-lock.json | Líneas: 1531 | Tamaño: 54.46 KB
+  Data: {"type": ".json", "json_shape": "dict", "top_keys": ["name", "version", "lockfileVersion", "requires", "packages"]}
+
+Archivo: backend/package.json | Líneas: 26 | Tamaño: 0.53 KB
+  Data: {"type": ".json", "json_shape": "dict", "top_keys": ["name", "version", "main", "scripts", "keywords", "author", "license", "description", "dependencies", "devDependencies"]}
+
+Archivo: backend/src/server.js | Líneas: 1 | Tamaño: 0.05 KB
+
+Archivo: constancias_demo/curso-htlv-anterior/participantes_simulados.xlsx | Líneas: N/A | Tamaño: 4.94 KB
+
+Archivo: constancias_demo/curso-htlv-anterior/pdfs/lucia-gomez-constancia-curso-htlv.pdf | Líneas: N/A | Tamaño: 1350.51 KB
+
+Archivo: constancias_demo/webinar-htlv-dic-2026/participantes_simulados.xlsx | Líneas: N/A | Tamaño: 5.17 KB
+
+Archivo: constancias_demo/webinar-htlv-dic-2026/pdfs/ana-vargas-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.51 KB
+
+Archivo: constancias_demo/webinar-htlv-dic-2026/pdfs/carlos-mendoza-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.51 KB
+
+Archivo: constancias_demo/webinar-htlv-dic-2026/pdfs/jorge-ramos-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.52 KB
+
+Archivo: constancias_demo/webinar-htlv-dic-2026/pdfs/luis-delacruz-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.53 KB
+
+Archivo: constancias_demo/webinar-htlv-dic-2026/pdfs/maria-fernandez-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.53 KB
+
+Archivo: constancias_demo/webinar-htlv-dic-2026/pdfs/roberto-silva-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.51 KB
+
+Archivo: constancias_demo/webinar-htlv-dic-2026/pdfs/sofia-paredes-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.52 KB
+
+Archivo: constancias_real/participantes_webinar_dia_mundial_htlv_2026.csv | Líneas: 100 | Tamaño: 11.1 KB
+  Data: {"type": ".csv", "columns": ["Nombre y apellidos", "Correo electrónico", "Hora de entrada", "Hora de salida", "Duración (minutos)", "Nombre de país/región", "Institución", "¿Recibieron constancia?"], "rows_approx": 99}
+
+Archivo: constancias_real/pdfs/alicia-alexandra-novoa-pinchi-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/ana-danko-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.44 KB
+
+Archivo: constancias_real/pdfs/ana-mariu-perez-s-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/andrea-gomez-de-la-fuente-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/andrea-nicole-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/antonio-delgado-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/arianna-bauer-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/bessy-lescano-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/brenda-jassinette-salas-jhong-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/carolina-castillo-fiestas-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/cecilia-requena-lliuya-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/christian-parra-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/claudia-ajalla-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/claudia-lorena-angles-aylas-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/claudia-morales-morazzani-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/cynthia-fernanda-nieto-flores-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/demy-azato-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/edith-marlene-villogas-silva-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/edwin-bazan-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/elisabet-eulalia-ramos-palomino-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/elizabeth-albarran-perez-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/fatima-rosario-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/fatumata-djalo-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/giovanni-lopez-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/isabel-esteban-robladillo-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/isaura-vanessa-ampuero-aparicio-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/italy-lovera-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/jehnette-milagros-guzman-acurio-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.47 KB
+
+Archivo: constancias_real/pdfs/jhon-mario-juarezelizalde-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/jhovana-isnado-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/johany-camila-atavillos-ore-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/jose-carlos-ruelas-figueroa-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/josseline-olivera-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/josue-florian-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/juan-carlos-diaz-monge-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/juan-pedro-rojas-poma-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/juanita-sotomayor-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/julissa-katy-bautista-valencia-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/karen-mendez-marcelo-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/kathy-smeh-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/keimi-segami-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/kelita-arevalo-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/kristel-quispe-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/kruz-ananca-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/lucero-vasquez-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/magali-del-maestro-morales-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/marco-mugruza-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/maria-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.44 KB
+
+Archivo: constancias_real/pdfs/maria-cruz-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/maria-de-los-angeles-vera-gayoso-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/maria-elena-mendoza-santisteban-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/maria-julia-ruiz-ramirez-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/marta-sanz-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.44 KB
+
+Archivo: constancias_real/pdfs/martin-tipismana-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/maybee-terrrones-ruiz-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/michell-salazar-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/middley-balabarca-sedamanos-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/milly-navarro-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/mirko-silva-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.44 KB
+
+Archivo: constancias_real/pdfs/monica-macedo-gonzales-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/naidely-rosa-farromeque-baltazar-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/nancy-giannina-bellido-aragon-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/neptali-cueva-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/olga-lopez-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/patricia-yaneth-carbajal-portal-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/philippa-hetzel-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/roberto-veiga-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/rosa-bertha-capunay-torres-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/rosa-elena-llacsahuache-sierra-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/samantha-veliz-villanueva-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/sandra-lorena-benito-chire-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/sheila-velasque-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/shirley-sayritupac-tuesta-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/sofia-tovar-ramirez-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/soledad-romero-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/sonia-crisostomo-poma-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/sonia-minaya-guillen-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/teresa-de-jesus-elespuro-najar-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/yamir-salazar-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: constancias_real/pdfs/yenifer-morales-pariona-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: constancias_real/pdfs/yessenia-isabel-guadalupe-bastidas-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.47 KB
+
+Archivo: constancias_real/pdfs/yetmany-choque-constancia-webinar-htlv.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: database/schema.sql | Líneas: 44 | Tamaño: 1.62 KB
+  Data: {"type": ".sql", "create_tables": ["usuarios", "noticias", "foro_categorias", "foro_posts", "foro_comentarios"]}
+
+Archivo: frontend/.env.local | Líneas: N/A | Tamaño: 0.04 KB
+
+Archivo: frontend/.gitignore | Líneas: N/A | Tamaño: 0.06 KB
+
+Archivo: frontend/next.config.js | Líneas: 10 | Tamaño: 0.17 KB
+
+Archivo: frontend/package-lock.json | Líneas: 1960 | Tamaño: 66.76 KB
+  Data: {"type": ".json", "json_shape": "dict", "top_keys": ["name", "version", "lockfileVersion", "requires", "packages"]}
+
+Archivo: frontend/package.json | Líneas: 29 | Tamaño: 0.7 KB
+  Data: {"type": ".json", "json_shape": "dict", "top_keys": ["name", "version", "main", "scripts", "keywords", "author", "license", "description", "dependencies", "devDependencies"]}
+
+Archivo: frontend/postcss.config.js | Líneas: 6 | Tamaño: 0.15 KB
+
+Archivo: frontend/tailwind.config.js | Líneas: 12 | Tamaño: 0.27 KB
+
+Archivo: frontend/out/404.html | Líneas: 1 | Tamaño: 40.27 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/RECOLECCION_CONTENIDO_OFICIAL_WEB_HTLV.xlsx | Líneas: N/A | Tamaño: 16.05 KB
+
+Archivo: frontend/out/__next.__PAGE__.txt | Líneas: 9 | Tamaño: 0.88 KB
+
+Archivo: frontend/out/__next._full.txt | Líneas: 22 | Tamaño: 7.84 KB
+
+Archivo: frontend/out/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/__next._tree.txt | Líneas: 3 | Tamaño: 0.4 KB
+
+Archivo: frontend/out/favicon-32x32.png | Líneas: N/A | Tamaño: 2.25 KB
+
+Archivo: frontend/out/favicon.ico | Líneas: N/A | Tamaño: 4.67 KB
+
+Archivo: frontend/out/favicon.png | Líneas: N/A | Tamaño: 41.29 KB
+
+Archivo: frontend/out/hero-bg.jpg | Líneas: N/A | Tamaño: 351.26 KB
+
+Archivo: frontend/out/htlv_hero_virus.jpg | Líneas: N/A | Tamaño: 40.77 KB
+
+Archivo: frontend/out/htlv_pure_map.png | Líneas: N/A | Tamaño: 59.45 KB
+
+Archivo: frontend/out/icon.png | Líneas: N/A | Tamaño: 6.38 KB
+
+Archivo: frontend/out/index.html | Líneas: 1 | Tamaño: 42.42 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/index.txt | Líneas: 22 | Tamaño: 7.84 KB
+
+Archivo: frontend/out/robots.txt | Líneas: 7 | Tamaño: 0.12 KB
+
+Archivo: frontend/out/sitemap.xml | Líneas: N/A | Tamaño: 1.36 KB
+
+Archivo: frontend/out/world-110m.json | Líneas: 1 | Tamaño: 105.24 KB
+  Data: {"type": ".json", "json_shape": "dict", "top_keys": ["type", "objects", "arcs", "bbox", "transform"]}
+
+Archivo: frontend/out/404/index.html | Líneas: 1 | Tamaño: 40.27 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/_next/static/XNBJPuduHuEKx_GvGG_ep/_buildManifest.js | Líneas: 11 | Tamaño: 0.21 KB
+
+Archivo: frontend/out/_next/static/XNBJPuduHuEKx_GvGG_ep/_clientMiddlewareManifest.js | Líneas: 1 | Tamaño: 0.09 KB
+
+Archivo: frontend/out/_next/static/XNBJPuduHuEKx_GvGG_ep/_ssgManifest.js | Líneas: 1 | Tamaño: 0.18 KB
+
+Archivo: frontend/out/_next/static/chunks/05-c3ty_6dwfk.js | Líneas: 1 | Tamaño: 3.3 KB
+
+Archivo: frontend/out/_next/static/chunks/0cz1d0mv5g_q7.js | Líneas: 3 | Tamaño: 109.96 KB
+
+Archivo: frontend/out/_next/static/chunks/0we0td1jjirwm.js | Líneas: 1 | Tamaño: 13.24 KB
+
+Archivo: frontend/out/_next/static/chunks/14mrh2-p_w84d.js | Líneas: 1 | Tamaño: 53.37 KB
+
+Archivo: frontend/out/_next/static/chunks/14roxg9xup1vi.js | Líneas: 1 | Tamaño: 6.57 KB
+
+Archivo: frontend/out/_next/static/chunks/1clu1rhc74a89.js | Líneas: 1 | Tamaño: 34.39 KB
+  [Línea 1] Endpoint/Fetch: /api/guardar_consulta.php
+
+Archivo: frontend/out/_next/static/chunks/1j3ff2-kdz48d.css | Líneas: 1 | Tamaño: 83.71 KB
+
+Archivo: frontend/out/_next/static/chunks/1kt82xgy1spzg.js | Líneas: 1 | Tamaño: 30.16 KB
+
+Archivo: frontend/out/_next/static/chunks/1zbbd3z3zhs2r.js | Líneas: 1 | Tamaño: 231.99 KB
+  [Línea 1] UI/ID: \\s*([+-]?(?:\\d*\\.)?\\d+(?:[eE][+-]?\\d+)?)%\\s*
+
+Archivo: frontend/out/_next/static/chunks/1zgllfu_f15xl.js | Líneas: 1 | Tamaño: 39.3 KB
+
+Archivo: frontend/out/_next/static/chunks/205c2ikktrdo9.js | Líneas: 1 | Tamaño: 12.98 KB
+  [Línea 1] Endpoint/Fetch: ${r()}?action=list
+
+Archivo: frontend/out/_next/static/chunks/20r9ze74rlj64.js | Líneas: 1 | Tamaño: 2.98 KB
+
+Archivo: frontend/out/_next/static/chunks/22aa_-efis1oy.js | Líneas: 1 | Tamaño: 8.01 KB
+  [Línea 1] Endpoint/Fetch: /api/guardar_consulta.php
+
+Archivo: frontend/out/_next/static/chunks/23ihtl419fitk.js | Líneas: 23 | Tamaño: 13.16 KB
+
+Archivo: frontend/out/_next/static/chunks/24zq8jcvuafbh.js | Líneas: 1 | Tamaño: 18.18 KB
+
+Archivo: frontend/out/_next/static/chunks/25gzi27ijaphi.js | Líneas: 1 | Tamaño: 38.64 KB
+
+Archivo: frontend/out/_next/static/chunks/25t-e_fcs41te.js | Líneas: 1 | Tamaño: 205.2 KB
+
+Archivo: frontend/out/_next/static/chunks/27jktro2p5rq9.js | Líneas: 4 | Tamaño: 43.37 KB
+
+Archivo: frontend/out/_next/static/chunks/2lz4j93_lbg0_.js | Líneas: 1 | Tamaño: 47.55 KB
+
+Archivo: frontend/out/_next/static/chunks/2nykiepra7i1k.js | Líneas: 1 | Tamaño: 222.2 KB
+  [Línea 1] UI/ID: __next-route-announcer__
+
+Archivo: frontend/out/_next/static/chunks/2siyc6zmo71fo.js | Líneas: 1 | Tamaño: 3.24 KB
+
+Archivo: frontend/out/_next/static/chunks/3-awx19ek6mee.js | Líneas: 1 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/_next/static/chunks/3kyy7m9h3bu4i.js | Líneas: 1 | Tamaño: 10.27 KB
+
+Archivo: frontend/out/_next/static/chunks/3lcatokb9yyo9.js | Líneas: 1 | Tamaño: 2.38 KB
+
+Archivo: frontend/out/_next/static/chunks/3mt1rp0g8sb-y.js | Líneas: 1 | Tamaño: 22.31 KB
+
+Archivo: frontend/out/_next/static/chunks/3q4hv80xqp5gk.js | Líneas: 1 | Tamaño: 11.69 KB
+  [Línea 1] Endpoint/Fetch: /api/guardar_consulta.php
+
+Archivo: frontend/out/_next/static/chunks/3qxbxblidzol9.js | Líneas: 2 | Tamaño: 137.81 KB
+
+Archivo: frontend/out/_next/static/chunks/3wynxjw43crja.js | Líneas: 1 | Tamaño: 8.32 KB
+
+Archivo: frontend/out/_next/static/chunks/3yiddnbtmgj46.js | Líneas: 31 | Tamaño: 31.74 KB
+
+Archivo: frontend/out/_next/static/chunks/turbopack-0swt6ikd0lgz2.js | Líneas: 1 | Tamaño: 10.33 KB
+
+Archivo: frontend/out/_next/static/media/favicon.292le64pxtos_.ico | Líneas: N/A | Tamaño: 4.67 KB
+
+Archivo: frontend/out/_next/static/media/icon.2dsmkm365iwkk.png | Líneas: N/A | Tamaño: 6.38 KB
+
+Archivo: frontend/out/_not-found/__next._full.txt | Líneas: 20 | Tamaño: 8.93 KB
+
+Archivo: frontend/out/_not-found/__next._head.txt | Líneas: 6 | Tamaño: 3.31 KB
+
+Archivo: frontend/out/_not-found/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/_not-found/__next._not-found.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/_not-found/__next._tree.txt | Líneas: 3 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/_not-found/index.html | Líneas: 1 | Tamaño: 40.27 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/_not-found/index.txt | Líneas: 20 | Tamaño: 8.93 KB
+
+Archivo: frontend/out/_not-found/__next._not-found/__PAGE__.txt | Líneas: 5 | Tamaño: 1.43 KB
+
+Archivo: frontend/out/about/__next._full.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/about/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/about/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/about/__next._tree.txt | Líneas: 3 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/about/__next.about.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/about/index.html | Líneas: 1 | Tamaño: 38.89 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/about/index.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/about/__next.about/__PAGE__.txt | Líneas: 9 | Tamaño: 0.88 KB
+
+Archivo: frontend/out/api/constancias.php | Líneas: N/A | Tamaño: 10.72 KB
+
+Archivo: frontend/out/api/guardar_consulta.php | Líneas: N/A | Tamaño: 3.64 KB
+
+Archivo: frontend/out/api/constancias_data/.htaccess | Líneas: N/A | Tamaño: 0.03 KB
+
+Archivo: frontend/out/api/constancias_data/eventos.json | Líneas: 10 | Tamaño: 0.32 KB
+  Data: {"type": ".json", "json_shape": "list[1]", "sample_keys": ["slug", "titulo_es", "titulo_en", "fecha_evento", "creado_en", "expira_en"]}
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/indice.json | Líneas: 682 | Tamaño: 29.77 KB
+  Data: {"type": ".json", "json_shape": "dict", "top_keys": ["secret", "evento", "participantes", "pendientes_nombre_incompleto"]}
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0090f0b035110a5afb04.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_01618407a2e8335d7dcb.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_04db4fb8f46ad00bb199.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_072ffa66bec186b3e21a.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0808bddb3983ea57b67b.pdf | Líneas: N/A | Tamaño: 1350.43 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0b6ded34dc2912a0e463.pdf | Líneas: N/A | Tamaño: 1350.4 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0b9052e0ec8ced1de43e.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0fc4e4dbda58a447d23b.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_109ce6a5a941eb151945.pdf | Líneas: N/A | Tamaño: 1350.43 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_11db91139ed846756820.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_131481ef227f9a34565c.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_1b6ae78d2d67b098212a.pdf | Líneas: N/A | Tamaño: 1350.4 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_21f610071374875753b8.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_2204e2d8f04706719f8f.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_23edd344bc96d5e1fc53.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_24b520b1163569749c9c.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_26c423204e1a82edb9c9.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_27c35d852d788ccded61.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_3dbc50d1dd2644fe7129.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_41e9f3f0890508575408.pdf | Líneas: N/A | Tamaño: 1350.4 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_4aab38c314db2a1dd96a.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_513d4cf4d59ccd18a35f.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_54559a6df3d1a394e8d7.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_563ba17fc8c7506a9b68.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_583614b52398dc72a7db.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_5ebd85efbde80adee20e.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_64163d137d6eedfa68dd.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_64ea5eabbd62541b68ee.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_67ec57af1a992eeae11c.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_6cc50b0c355d9b5fd7c8.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_71271ddf77672fcb3a59.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_71639200298c5c79f6ea.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_71eec63f07f1c6cf0343.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_74a8a011f316e5087db2.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_7a7ec8bd2d5765e56c2c.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_7bc9fe6eb30bdba30db3.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_7bdf8227bbdacbd311f8.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_80bca66839ffc28c018b.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_80f69dd89f7a09dd8e83.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_8574031694f5aa790267.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_887260663a5a40249e59.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_8a7d542881eef8c96300.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_8c6e2d5bfe4a26863c9a.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_91a626cabb2f73514da7.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_939cb51d80874352df9f.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_972ced70846d402d76dd.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9775841217fa1d20605e.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_a14203f8606829a40c86.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_a3f919adf51220c979a0.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_aa14e9c01bf0e2ea39ff.pdf | Líneas: N/A | Tamaño: 1350.43 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_abd6bfb8907ac5d3d1f4.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ae789eacaa1217a39431.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_b032b4b659707e5ceb55.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_b24ba687f152126e50ee.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_b3f83ac0f8f11c77a909.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_b713b0864d93a57a1cf2.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ba6962d647c0211d49f1.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_bd3523f4716f5cc6d9ae.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_bfb47028037f2302997f.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_c1f0a99c936cae3df2c0.pdf | Líneas: N/A | Tamaño: 1350.4 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_c3da0b5bdd3c747696e5.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_c6802436e94a3bf9020b.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_cdbdaf3adc7961ac4644.pdf | Líneas: N/A | Tamaño: 1350.4 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_cdcd046e24f75ff41703.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_d07e81d08ca2795a9eea.pdf | Líneas: N/A | Tamaño: 1350.43 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_d1e7d79bff6f5be65c30.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_d35fed03ab715b2ae114.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_dcf02ff23e34c2c7d3e1.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_dd38c0acc5a1fa24f93c.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_dde3679c57dcea983549.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_de902ab09939385a190b.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e700bb195707980abbda.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e71925b409b6e8f4b24f.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e7568da93668da619e5f.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e7e83364afe99cb6337d.pdf | Líneas: N/A | Tamaño: 1350.4 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e834005498c92d960233.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ef9d01fc97fbb74ddcca.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_f027032a8fa3b40370af.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_f27bf2704419b416a68e.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_f5b2ddc1cb6bd7548781.pdf | Líneas: N/A | Tamaño: 1350.42 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_f8e79a1e6122eb6c7719.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_f93aebd2c49bbe05df66.pdf | Líneas: N/A | Tamaño: 1350.41 KB
+
+Archivo: frontend/out/constancias/__next._full.txt | Líneas: 24 | Tamaño: 8.26 KB
+
+Archivo: frontend/out/constancias/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/constancias/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/constancias/__next._tree.txt | Líneas: 3 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/constancias/__next.constancias.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/constancias/index.html | Líneas: 1 | Tamaño: 38.94 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/constancias/index.txt | Líneas: 24 | Tamaño: 8.26 KB
+
+Archivo: frontend/out/constancias/__next.constancias/__PAGE__.txt | Líneas: 9 | Tamaño: 0.88 KB
+
+Archivo: frontend/out/contact/__next._full.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/contact/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/contact/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/contact/__next._tree.txt | Líneas: 3 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/contact/__next.contact.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/contact/index.html | Líneas: 1 | Tamaño: 42.97 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/contact/index.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/contact/__next.contact/__PAGE__.txt | Líneas: 9 | Tamaño: 0.88 KB
+
+Archivo: frontend/out/faqs/__next._full.txt | Líneas: 24 | Tamaño: 8.39 KB
+
+Archivo: frontend/out/faqs/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/faqs/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/faqs/__next._tree.txt | Líneas: 3 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/faqs/__next.faqs.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/faqs/index.html | Líneas: 1 | Tamaño: 143.63 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/faqs/index.txt | Líneas: 24 | Tamaño: 8.39 KB
+
+Archivo: frontend/out/faqs/__next.faqs/__PAGE__.txt | Líneas: 9 | Tamaño: 1.01 KB
+
+Archivo: frontend/out/foro/__next._full.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/foro/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/foro/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/foro/__next._tree.txt | Líneas: 3 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/foro/__next.foro.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/index.html | Líneas: 1 | Tamaño: 58.15 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/foro/index.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/foro/__next.foro/__PAGE__.txt | Líneas: 9 | Tamaño: 0.88 KB
+
+Archivo: frontend/out/foro/categorias/apoyo-mutuo/__next._full.txt | Líneas: 25 | Tamaño: 14.79 KB
+
+Archivo: frontend/out/foro/categorias/apoyo-mutuo/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/foro/categorias/apoyo-mutuo/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/foro/categorias/apoyo-mutuo/__next._tree.txt | Líneas: 3 | Tamaño: 0.65 KB
+
+Archivo: frontend/out/foro/categorias/apoyo-mutuo/__next.foro.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/categorias/apoyo-mutuo/index.html | Líneas: 1 | Tamaño: 50.79 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/foro/categorias/apoyo-mutuo/index.txt | Líneas: 25 | Tamaño: 14.79 KB
+
+Archivo: frontend/out/foro/categorias/apoyo-mutuo/__next.foro/categorias.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/categorias/apoyo-mutuo/__next.foro/categorias/$d$slug.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/categorias/apoyo-mutuo/__next.foro/categorias/$d$slug/__PAGE__.txt | Líneas: 10 | Tamaño: 6.66 KB
+
+Archivo: frontend/out/foro/categorias/comunidad/__next._full.txt | Líneas: 25 | Tamaño: 14.8 KB
+
+Archivo: frontend/out/foro/categorias/comunidad/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/foro/categorias/comunidad/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/foro/categorias/comunidad/__next._tree.txt | Líneas: 3 | Tamaño: 0.65 KB
+
+Archivo: frontend/out/foro/categorias/comunidad/__next.foro.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/categorias/comunidad/index.html | Líneas: 1 | Tamaño: 50.81 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/foro/categorias/comunidad/index.txt | Líneas: 25 | Tamaño: 14.8 KB
+
+Archivo: frontend/out/foro/categorias/comunidad/__next.foro/categorias.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/categorias/comunidad/__next.foro/categorias/$d$slug.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/categorias/comunidad/__next.foro/categorias/$d$slug/__PAGE__.txt | Líneas: 10 | Tamaño: 6.67 KB
+
+Archivo: frontend/out/foro/categorias/investigacion/__next._full.txt | Líneas: 25 | Tamaño: 14.81 KB
+
+Archivo: frontend/out/foro/categorias/investigacion/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/foro/categorias/investigacion/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/foro/categorias/investigacion/__next._tree.txt | Líneas: 3 | Tamaño: 0.65 KB
+
+Archivo: frontend/out/foro/categorias/investigacion/__next.foro.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/categorias/investigacion/index.html | Líneas: 1 | Tamaño: 50.83 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/foro/categorias/investigacion/index.txt | Líneas: 25 | Tamaño: 14.81 KB
+
+Archivo: frontend/out/foro/categorias/investigacion/__next.foro/categorias.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/categorias/investigacion/__next.foro/categorias/$d$slug.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/categorias/investigacion/__next.foro/categorias/$d$slug/__PAGE__.txt | Líneas: 11 | Tamaño: 6.69 KB
+
+Archivo: frontend/out/foro/categorias/orientacion-faqs/__next._full.txt | Líneas: 25 | Tamaño: 14.82 KB
+
+Archivo: frontend/out/foro/categorias/orientacion-faqs/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/foro/categorias/orientacion-faqs/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/foro/categorias/orientacion-faqs/__next._tree.txt | Líneas: 3 | Tamaño: 0.65 KB
+
+Archivo: frontend/out/foro/categorias/orientacion-faqs/__next.foro.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/categorias/orientacion-faqs/index.html | Líneas: 1 | Tamaño: 50.84 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/foro/categorias/orientacion-faqs/index.txt | Líneas: 25 | Tamaño: 14.82 KB
+
+Archivo: frontend/out/foro/categorias/orientacion-faqs/__next.foro/categorias.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/categorias/orientacion-faqs/__next.foro/categorias/$d$slug.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/categorias/orientacion-faqs/__next.foro/categorias/$d$slug/__PAGE__.txt | Líneas: 11 | Tamaño: 6.69 KB
+
+Archivo: frontend/out/foro/post/101/__next._full.txt | Líneas: 22 | Tamaño: 8.74 KB
+
+Archivo: frontend/out/foro/post/101/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/foro/post/101/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/foro/post/101/__next._tree.txt | Líneas: 3 | Tamaño: 0.63 KB
+
+Archivo: frontend/out/foro/post/101/__next.foro.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/post/101/index.html | Líneas: 8 | Tamaño: 47.77 KB
+  [Línea 8] UI/ID: <form>
+
+Archivo: frontend/out/foro/post/101/index.txt | Líneas: 22 | Tamaño: 8.74 KB
+
+Archivo: frontend/out/foro/post/101/__next.foro/post.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/post/101/__next.foro/post/$d$id.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/post/101/__next.foro/post/$d$id/__PAGE__.txt | Líneas: 6 | Tamaño: 0.62 KB
+
+Archivo: frontend/out/foro/post/102/__next._full.txt | Líneas: 22 | Tamaño: 8.74 KB
+
+Archivo: frontend/out/foro/post/102/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/foro/post/102/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/foro/post/102/__next._tree.txt | Líneas: 3 | Tamaño: 0.63 KB
+
+Archivo: frontend/out/foro/post/102/__next.foro.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/post/102/index.html | Líneas: 5 | Tamaño: 46.29 KB
+  [Línea 5] UI/ID: <form>
+
+Archivo: frontend/out/foro/post/102/index.txt | Líneas: 22 | Tamaño: 8.74 KB
+
+Archivo: frontend/out/foro/post/102/__next.foro/post.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/post/102/__next.foro/post/$d$id.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/post/102/__next.foro/post/$d$id/__PAGE__.txt | Líneas: 6 | Tamaño: 0.62 KB
+
+Archivo: frontend/out/foro/post/103/__next._full.txt | Líneas: 22 | Tamaño: 8.74 KB
+
+Archivo: frontend/out/foro/post/103/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/foro/post/103/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/foro/post/103/__next._tree.txt | Líneas: 3 | Tamaño: 0.63 KB
+
+Archivo: frontend/out/foro/post/103/__next.foro.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/post/103/index.html | Líneas: 5 | Tamaño: 45.17 KB
+  [Línea 5] UI/ID: <form>
+
+Archivo: frontend/out/foro/post/103/index.txt | Líneas: 22 | Tamaño: 8.74 KB
+
+Archivo: frontend/out/foro/post/103/__next.foro/post.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/post/103/__next.foro/post/$d$id.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/post/103/__next.foro/post/$d$id/__PAGE__.txt | Líneas: 6 | Tamaño: 0.62 KB
+
+Archivo: frontend/out/foro/post/104/__next._full.txt | Líneas: 22 | Tamaño: 8.74 KB
+
+Archivo: frontend/out/foro/post/104/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/foro/post/104/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/foro/post/104/__next._tree.txt | Líneas: 3 | Tamaño: 0.63 KB
+
+Archivo: frontend/out/foro/post/104/__next.foro.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/post/104/index.html | Líneas: 8 | Tamaño: 45.06 KB
+  [Línea 8] UI/ID: <form>
+
+Archivo: frontend/out/foro/post/104/index.txt | Líneas: 22 | Tamaño: 8.74 KB
+
+Archivo: frontend/out/foro/post/104/__next.foro/post.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/post/104/__next.foro/post/$d$id.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/foro/post/104/__next.foro/post/$d$id/__PAGE__.txt | Líneas: 6 | Tamaño: 0.62 KB
+
+Archivo: frontend/out/htlv/__next._full.txt | Líneas: 24 | Tamaño: 8.39 KB
+
+Archivo: frontend/out/htlv/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/htlv/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/htlv/__next._tree.txt | Líneas: 3 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/htlv/__next.htlv.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/htlv/index.html | Líneas: 1 | Tamaño: 39.11 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/htlv/index.txt | Líneas: 24 | Tamaño: 8.39 KB
+
+Archivo: frontend/out/htlv/__next.htlv/__PAGE__.txt | Líneas: 9 | Tamaño: 1.01 KB
+
+Archivo: frontend/out/images/quienes-somos.jpg | Líneas: N/A | Tamaño: 82.86 KB
+
+Archivo: frontend/out/login/__next.!KGF1dGgp.txt | Líneas: 5 | Tamaño: 1.5 KB
+
+Archivo: frontend/out/login/__next._full.txt | Líneas: 24 | Tamaño: 9.81 KB
+
+Archivo: frontend/out/login/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/login/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/login/__next._tree.txt | Líneas: 3 | Tamaño: 0.54 KB
+
+Archivo: frontend/out/login/index.html | Líneas: 1 | Tamaño: 42.01 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/login/index.txt | Líneas: 24 | Tamaño: 9.81 KB
+
+Archivo: frontend/out/login/__next.!KGF1dGgp/login.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/login/__next.!KGF1dGgp/login/__PAGE__.txt | Líneas: 9 | Tamaño: 0.88 KB
+
+Archivo: frontend/out/logos/Emblema Universitario UNSAAC con Escudo Heráldico.png | Líneas: N/A | Tamaño: 846.62 KB
+
+Archivo: frontend/out/logos/Imperial_College_London_PNG.png | Líneas: N/A | Tamaño: 143.98 KB
+
+Archivo: frontend/out/logos/LogoHTLVNetwork_PNG_EN.png | Líneas: N/A | Tamaño: 3580.85 KB
+
+Archivo: frontend/out/logos/LogoRedHTLV_FondoBlanco_ES.png | Líneas: N/A | Tamaño: 1299.42 KB
+
+Archivo: frontend/out/logos/LogoRedHTLV_PNG_ES.png | Líneas: N/A | Tamaño: 754.95 KB
+
+Archivo: frontend/out/logos/Logo_HTLVNetwork_WhiteBackground_EN.png | Líneas: N/A | Tamaño: 1277.07 KB
+
+Archivo: frontend/out/logos/Logotipo de la Universidad Nacional de Ucayali (2).png | Líneas: N/A | Tamaño: 475.27 KB
+
+Archivo: frontend/out/logos/UW_LogoPNG.png | Líneas: N/A | Tamaño: 5.74 KB
+
+Archivo: frontend/out/logos/cayetano_heredia_logo.png | Líneas: N/A | Tamaño: 150.76 KB
+
+Archivo: frontend/out/logos/concytec_prociencia.png | Líneas: N/A | Tamaño: 49.91 KB
+
+Archivo: frontend/out/logos/hero_logo.png | Líneas: N/A | Tamaño: 195.81 KB
+
+Archivo: frontend/out/logos/hero_logo_en.png | Líneas: N/A | Tamaño: 195.81 KB
+
+Archivo: frontend/out/logos/hero_logo_es.png | Líneas: N/A | Tamaño: 315.94 KB
+
+Archivo: frontend/out/logos/imperial_college_logo.png | Líneas: N/A | Tamaño: 143.98 KB
+
+Archivo: frontend/out/logos/logo2.png | Líneas: N/A | Tamaño: 244.19 KB
+
+Archivo: frontend/out/logos/st_marianna_logo.png | Líneas: N/A | Tamaño: 244.19 KB
+
+Archivo: frontend/out/logos/unsaac_logo.png | Líneas: N/A | Tamaño: 846.62 KB
+
+Archivo: frontend/out/logos/unu_logo.png | Líneas: N/A | Tamaño: 490.49 KB
+
+Archivo: frontend/out/logos/uw_logo.png | Líneas: N/A | Tamaño: 5.74 KB
+
+Archivo: frontend/out/network/__next._full.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/network/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/network/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/network/__next._tree.txt | Líneas: 3 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/network/__next.network.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/network/index.html | Líneas: 1 | Tamaño: 53.45 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/network/index.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/network/__next.network/__PAGE__.txt | Líneas: 9 | Tamaño: 0.88 KB
+
+Archivo: frontend/out/news/__next._full.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/news/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/news/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/news/__next._tree.txt | Líneas: 3 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/news/__next.news.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/news/index.html | Líneas: 1 | Tamaño: 52.5 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/news/index.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/news/__next.news/__PAGE__.txt | Líneas: 9 | Tamaño: 0.88 KB
+
+Archivo: frontend/out/noticias/__next._full.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/noticias/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/noticias/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/noticias/__next._tree.txt | Líneas: 3 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/noticias/__next.noticias.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/noticias/index.html | Líneas: 1 | Tamaño: 42.76 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/noticias/index.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/noticias/1/__next._full.txt | Líneas: 21 | Tamaño: 11.19 KB
+
+Archivo: frontend/out/noticias/1/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/noticias/1/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/noticias/1/__next._tree.txt | Líneas: 3 | Tamaño: 0.57 KB
+
+Archivo: frontend/out/noticias/1/__next.noticias.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/noticias/1/index.html | Líneas: 1 | Tamaño: 44.43 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/noticias/1/index.txt | Líneas: 21 | Tamaño: 11.19 KB
+
+Archivo: frontend/out/noticias/1/__next.noticias/$d$id.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/noticias/1/__next.noticias/$d$id/__PAGE__.txt | Líneas: 5 | Tamaño: 3.48 KB
+
+Archivo: frontend/out/noticias/2/__next._full.txt | Líneas: 21 | Tamaño: 11.19 KB
+
+Archivo: frontend/out/noticias/2/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/noticias/2/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/noticias/2/__next._tree.txt | Líneas: 3 | Tamaño: 0.57 KB
+
+Archivo: frontend/out/noticias/2/__next.noticias.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/noticias/2/index.html | Líneas: 1 | Tamaño: 44.43 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/noticias/2/index.txt | Líneas: 21 | Tamaño: 11.19 KB
+
+Archivo: frontend/out/noticias/2/__next.noticias/$d$id.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/noticias/2/__next.noticias/$d$id/__PAGE__.txt | Líneas: 5 | Tamaño: 3.48 KB
+
+Archivo: frontend/out/noticias/3/__next._full.txt | Líneas: 21 | Tamaño: 11.19 KB
+
+Archivo: frontend/out/noticias/3/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/noticias/3/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/noticias/3/__next._tree.txt | Líneas: 3 | Tamaño: 0.57 KB
+
+Archivo: frontend/out/noticias/3/__next.noticias.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/noticias/3/index.html | Líneas: 1 | Tamaño: 44.43 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/noticias/3/index.txt | Líneas: 21 | Tamaño: 11.19 KB
+
+Archivo: frontend/out/noticias/3/__next.noticias/$d$id.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/noticias/3/__next.noticias/$d$id/__PAGE__.txt | Líneas: 5 | Tamaño: 3.48 KB
+
+Archivo: frontend/out/noticias/__next.noticias/__PAGE__.txt | Líneas: 9 | Tamaño: 0.88 KB
+
+Archivo: frontend/out/opportunities/__next._full.txt | Líneas: 24 | Tamaño: 8.26 KB
+
+Archivo: frontend/out/opportunities/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/opportunities/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/opportunities/__next._tree.txt | Líneas: 3 | Tamaño: 0.48 KB
+
+Archivo: frontend/out/opportunities/__next.opportunities.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/opportunities/index.html | Líneas: 1 | Tamaño: 48.7 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/opportunities/index.txt | Líneas: 24 | Tamaño: 8.26 KB
+
+Archivo: frontend/out/opportunities/__next.opportunities/__PAGE__.txt | Líneas: 9 | Tamaño: 0.88 KB
+
+Archivo: frontend/out/pacientes/__next._full.txt | Líneas: 24 | Tamaño: 8.4 KB
+
+Archivo: frontend/out/pacientes/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/pacientes/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/pacientes/__next._tree.txt | Líneas: 3 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/pacientes/__next.pacientes.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/pacientes/index.html | Líneas: 1 | Tamaño: 39.12 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/pacientes/index.txt | Líneas: 24 | Tamaño: 8.4 KB
+
+Archivo: frontend/out/pacientes/__next.pacientes/__PAGE__.txt | Líneas: 9 | Tamaño: 1.01 KB
+
+Archivo: frontend/out/profesionales/__next._full.txt | Líneas: 24 | Tamaño: 8.26 KB
+
+Archivo: frontend/out/profesionales/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/profesionales/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/profesionales/__next._tree.txt | Líneas: 3 | Tamaño: 0.48 KB
+
+Archivo: frontend/out/profesionales/__next.profesionales.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/profesionales/index.html | Líneas: 1 | Tamaño: 38.9 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/profesionales/index.txt | Líneas: 24 | Tamaño: 8.26 KB
+
+Archivo: frontend/out/profesionales/__next.profesionales/__PAGE__.txt | Líneas: 9 | Tamaño: 0.88 KB
+
+Archivo: frontend/out/proyectos/__next._full.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/proyectos/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/proyectos/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/proyectos/__next._tree.txt | Líneas: 3 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/proyectos/__next.proyectos.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/proyectos/index.html | Líneas: 1 | Tamaño: 38.91 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/proyectos/index.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/proyectos/__next.proyectos/__PAGE__.txt | Líneas: 9 | Tamaño: 0.88 KB
+
+Archivo: frontend/out/publicaciones/__next._full.txt | Líneas: 24 | Tamaño: 8.26 KB
+
+Archivo: frontend/out/publicaciones/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/publicaciones/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/publicaciones/__next._tree.txt | Líneas: 3 | Tamaño: 0.48 KB
+
+Archivo: frontend/out/publicaciones/__next.publicaciones.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/publicaciones/index.html | Líneas: 1 | Tamaño: 151.73 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/publicaciones/index.txt | Líneas: 24 | Tamaño: 8.26 KB
+
+Archivo: frontend/out/publicaciones/__next.publicaciones/__PAGE__.txt | Líneas: 9 | Tamaño: 0.88 KB
+
+Archivo: frontend/out/register/__next.!KGF1dGgp.txt | Líneas: 5 | Tamaño: 1.5 KB
+
+Archivo: frontend/out/register/__next._full.txt | Líneas: 24 | Tamaño: 9.81 KB
+
+Archivo: frontend/out/register/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/register/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/register/__next._tree.txt | Líneas: 3 | Tamaño: 0.54 KB
+
+Archivo: frontend/out/register/index.html | Líneas: 1 | Tamaño: 42.48 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/register/index.txt | Líneas: 24 | Tamaño: 9.81 KB
+
+Archivo: frontend/out/register/__next.!KGF1dGgp/register.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/register/__next.!KGF1dGgp/register/__PAGE__.txt | Líneas: 9 | Tamaño: 0.88 KB
+
+Archivo: frontend/out/repository/__next._full.txt | Líneas: 21 | Tamaño: 7.96 KB
+
+Archivo: frontend/out/repository/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/repository/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/repository/__next._tree.txt | Líneas: 3 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/repository/__next.repository.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/repository/index.html | Líneas: 1 | Tamaño: 151.42 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/repository/index.txt | Líneas: 21 | Tamaño: 7.96 KB
+
+Archivo: frontend/out/repository/__next.repository/__PAGE__.txt | Líneas: 6 | Tamaño: 0.62 KB
+
+Archivo: frontend/out/research/__next._full.txt | Líneas: 21 | Tamaño: 7.96 KB
+
+Archivo: frontend/out/research/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/research/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/research/__next._tree.txt | Líneas: 3 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/research/__next.research.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/research/index.html | Líneas: 1 | Tamaño: 38.6 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/research/index.txt | Líneas: 21 | Tamaño: 7.96 KB
+
+Archivo: frontend/out/research/__next.research/__PAGE__.txt | Líneas: 6 | Tamaño: 0.62 KB
+
+Archivo: frontend/out/resources/__next._full.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/resources/__next._head.txt | Líneas: 6 | Tamaño: 3.26 KB
+
+Archivo: frontend/out/resources/__next._index.txt | Líneas: 9 | Tamaño: 3.14 KB
+
+Archivo: frontend/out/resources/__next._tree.txt | Líneas: 3 | Tamaño: 0.47 KB
+
+Archivo: frontend/out/resources/__next.resources.txt | Líneas: 5 | Tamaño: 0.43 KB
+
+Archivo: frontend/out/resources/index.html | Líneas: 1 | Tamaño: 46.3 KB
+  [Línea 1] UI/ID: <form>
+
+Archivo: frontend/out/resources/index.txt | Líneas: 24 | Tamaño: 8.25 KB
+
+Archivo: frontend/out/resources/__next.resources/__PAGE__.txt | Líneas: 9 | Tamaño: 0.88 KB
+
+Archivo: frontend/out/team/aydee_trebejo.jpeg | Líneas: N/A | Tamaño: 69.67 KB
+
+Archivo: frontend/out/team/carolina_rosadas.jpeg | Líneas: N/A | Tamaño: 55.85 KB
+
+Archivo: frontend/out/team/cesar_carcamo.jpeg | Líneas: N/A | Tamaño: 182.89 KB
+
+Archivo: frontend/out/team/claudia_morales.jpeg | Líneas: N/A | Tamaño: 42.86 KB
+
+Archivo: frontend/out/team/daniel_condor.jpeg | Líneas: N/A | Tamaño: 190.0 KB
+
+Archivo: frontend/out/team/dyana_guardia.png | Líneas: N/A | Tamaño: 65.13 KB
+
+Archivo: frontend/out/team/eduardo_gotuzzo.jpeg | Líneas: N/A | Tamaño: 1894.0 KB
+
+Archivo: frontend/out/team/fatima_concha.jpeg | Líneas: N/A | Tamaño: 96.0 KB
+
+Archivo: frontend/out/team/gabriela_garrido.png | Líneas: N/A | Tamaño: 443.5 KB
+
+Archivo: frontend/out/team/giovanni_lopez.jpeg | Líneas: N/A | Tamaño: 345.0 KB
+
+Archivo: frontend/out/team/isaac_alva.jpg | Líneas: N/A | Tamaño: 33.1 KB
+
+Archivo: frontend/out/team/jessica_cuenca.png | Líneas: N/A | Tamaño: 444.98 KB
+
+Archivo: frontend/out/team/joaquin_espinoza.png | Líneas: N/A | Tamaño: 1933.4 KB
+
+Archivo: frontend/out/team/joe_zunt.jpeg | Líneas: N/A | Tamaño: 73.87 KB
+
+Archivo: frontend/out/team/josselyn_ataurima.png | Líneas: N/A | Tamaño: 1404.33 KB
+
+Archivo: frontend/out/team/maria_ruiz_ramirez.jpeg | Líneas: N/A | Tamaño: 77.58 KB
+
+Archivo: frontend/out/team/patricia_garcia.jpg | Líneas: N/A | Tamaño: 115.37 KB
+
+Archivo: frontend/out/team/teresa_elespuro.jpeg | Líneas: N/A | Tamaño: 143.03 KB
+
+Archivo: frontend/out/team/yamila_vasquez.png | Líneas: N/A | Tamaño: 2241.74 KB
+
+Archivo: frontend/out/team/yoshihisa_yamano.jpg | Líneas: N/A | Tamaño: 104.8 KB
+
+Archivo: frontend/out/webinars/webinar_flyer.jpg | Líneas: N/A | Tamaño: 1820.85 KB
+
+Archivo: frontend/out/webinars/webinar_flyer.png | Líneas: N/A | Tamaño: 1820.85 KB
+
+Archivo: frontend/out/webinars/webinar_portada_en.jpg | Líneas: N/A | Tamaño: 206.15 KB
+
+Archivo: frontend/out/webinars/webinar_portada_es.jpg | Líneas: N/A | Tamaño: 204.94 KB
+
+Archivo: frontend/out/webinars/webinar_preview_en.jpg | Líneas: N/A | Tamaño: 399.81 KB
+
+Archivo: frontend/out/webinars/webinar_preview_es.jpg | Líneas: N/A | Tamaño: 390.09 KB
+
+Archivo: frontend/public/RECOLECCION_CONTENIDO_OFICIAL_WEB_HTLV.xlsx | Líneas: N/A | Tamaño: 16.05 KB
+
+Archivo: frontend/public/favicon-32x32.png | Líneas: N/A | Tamaño: 2.25 KB
+
+Archivo: frontend/public/favicon.ico | Líneas: N/A | Tamaño: 4.67 KB
+
+Archivo: frontend/public/favicon.png | Líneas: N/A | Tamaño: 41.29 KB
+
+Archivo: frontend/public/hero-bg.jpg | Líneas: N/A | Tamaño: 351.26 KB
+
+Archivo: frontend/public/htlv_hero_virus.jpg | Líneas: N/A | Tamaño: 40.77 KB
+
+Archivo: frontend/public/htlv_pure_map.png | Líneas: N/A | Tamaño: 59.45 KB
+
+Archivo: frontend/public/world-110m.json | Líneas: 1 | Tamaño: 105.24 KB
+  Data: {"type": ".json", "json_shape": "dict", "top_keys": ["type", "objects", "arcs", "bbox", "transform"]}
+
+Archivo: frontend/public/api/constancias.php | Líneas: N/A | Tamaño: 10.72 KB
+
+Archivo: frontend/public/api/guardar_consulta.php | Líneas: N/A | Tamaño: 3.64 KB
+
+Archivo: frontend/public/api/constancias_data/.htaccess | Líneas: N/A | Tamaño: 0.03 KB
+
+Archivo: frontend/public/api/constancias_data/eventos.json | Líneas: 10 | Tamaño: 0.32 KB
+  Data: {"type": ".json", "json_shape": "list[1]", "sample_keys": ["slug", "titulo_es", "titulo_en", "fecha_evento", "creado_en", "expira_en"]}
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/indice.json | Líneas: 682 | Tamaño: 29.77 KB
+  Data: {"type": ".json", "json_shape": "dict", "top_keys": ["secret", "evento", "participantes", "pendientes_nombre_incompleto"]}
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_04119220d8d4a87e14e1.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0705b011aa5d6eea27c7.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0c07e1e0dd822e90ba35.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_0f91736191506b15fd4a.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_16a5c73d01961cc5361b.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_19171190cabea1d6d39e.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_1a08b3a70bcb31e04d35.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_1a4cc2dd401e54a21e95.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_1b5633259ba9781f00c7.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_22224287fb912fd2c39c.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_240a1de5668bed6c5baf.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_26f9e85381b4246c2847.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_2aef967e79dfeec72689.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_2e391cef62fffa809ebb.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_384c912afd62b422febc.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_385db02617f6d5295ac6.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_3dcd838aa7337c91a013.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_3ec7a6e1344c4ee009d9.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_449493f2c80210720eba.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_46adfd8e27e615f21838.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_492a2134353608ad6811.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_4ec4e0687f94fbd11667.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_510aae05d9a96655ecdd.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_520d7f74e1d7535a48f7.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_521e19e4d48671ba5b82.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_53150479afba7c01cacd.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_5692cd1c08c01b267e2f.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_5b03a237440d43ff1c00.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_64abfe04672ce0e35194.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_673559323e69c170456d.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_678987d7bd82b31e81cc.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_6c16d52744d2480e77af.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_6c2cbfbe47649fc4ed98.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_70263ddbb55e62b24a7e.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_74f5af656746127f141b.pdf | Líneas: N/A | Tamaño: 1350.47 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_7b473ca5e5596b79546f.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_7b81c11767c90a2cd0b5.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_7d39f020cbe4811a20af.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_81de01e047382a638b63.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_830d9db7cb4c42936a2f.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_83a51e89ab100bccf163.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_8523582a18b47254aede.pdf | Líneas: N/A | Tamaño: 1350.44 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_86b86770ea4416fdb9bf.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_880a90e701d4f04832ec.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_8900d19607e26774a2cc.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_8d39e6dc83ab02516cdd.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9223ca6971d55d1d90da.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9a12a39a72902ad30c39.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9b0bd500d5337caf316c.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9cbec9dc24158ebf68d0.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9cf0c1f9519c38e9914b.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9f8a77eb83e6d33af1d0.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_9fbf25c4e2f1268dd18b.pdf | Líneas: N/A | Tamaño: 1350.44 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_a0cb864aa18108b88433.pdf | Líneas: N/A | Tamaño: 1350.44 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_a68669e47ec5efe34971.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_a6cce9147c1ccfda4547.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_a73a836ca64b599f0e43.pdf | Líneas: N/A | Tamaño: 1350.44 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ab784e1157bdbc376d9c.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ac4a80293ac1c56375b8.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ae1ae1caa656c3285317.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_af806dc30d495e5f6ae5.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_af8819355c19055d02b2.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_b661a512754abf4f6fc6.pdf | Líneas: N/A | Tamaño: 1350.47 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_b819d6e0b04222c258e4.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_beae5cb88932613573c2.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_c389d0d0d886cc2c476b.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_c39ca65bdb04e29f32dd.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_c7595fb2a48ad1febdd3.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_c82d96a07a836942db11.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_d6c23747d748522a259a.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_dc23584705605510c256.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e1194a5282b649a76a82.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e21b8e9c4dcf2e61d174.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e46f51c222ba874f96ba.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e85ad6dddf65b8d8f480.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_e8bed8445657b324a848.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ebb303daf20e431c2bfa.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ecaf11693fd0deb91099.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_ed7d7b6073b431130869.pdf | Líneas: N/A | Tamaño: 1350.45 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_f5f4708fa802d2f5380f.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_f67e6c034a626ef9334a.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/api/constancias_data/webinar-dia-mundial-htlv-2026/pdfs/const_fbfa616430e5f77e8363.pdf | Líneas: N/A | Tamaño: 1350.46 KB
+
+Archivo: frontend/public/images/quienes-somos.jpg | Líneas: N/A | Tamaño: 82.86 KB
+
+Archivo: frontend/public/logos/Emblema Universitario UNSAAC con Escudo Heráldico.png | Líneas: N/A | Tamaño: 846.62 KB
+
+Archivo: frontend/public/logos/Imperial_College_London_PNG.png | Líneas: N/A | Tamaño: 143.98 KB
+
+Archivo: frontend/public/logos/LogoHTLVNetwork_PNG_EN.png | Líneas: N/A | Tamaño: 3580.85 KB
+
+Archivo: frontend/public/logos/LogoRedHTLV_FondoBlanco_ES.png | Líneas: N/A | Tamaño: 1299.42 KB
+
+Archivo: frontend/public/logos/LogoRedHTLV_PNG_ES.png | Líneas: N/A | Tamaño: 754.95 KB
+
+Archivo: frontend/public/logos/Logo_HTLVNetwork_WhiteBackground_EN.png | Líneas: N/A | Tamaño: 1277.07 KB
+
+Archivo: frontend/public/logos/Logotipo de la Universidad Nacional de Ucayali (2).png | Líneas: N/A | Tamaño: 475.27 KB
+
+Archivo: frontend/public/logos/UW_LogoPNG.png | Líneas: N/A | Tamaño: 5.74 KB
+
+Archivo: frontend/public/logos/cayetano_heredia_logo.png | Líneas: N/A | Tamaño: 150.76 KB
+
+Archivo: frontend/public/logos/concytec_prociencia.png | Líneas: N/A | Tamaño: 49.91 KB
+
+Archivo: frontend/public/logos/hero_logo.png | Líneas: N/A | Tamaño: 195.81 KB
+
+Archivo: frontend/public/logos/hero_logo_en.png | Líneas: N/A | Tamaño: 195.81 KB
+
+Archivo: frontend/public/logos/hero_logo_es.png | Líneas: N/A | Tamaño: 315.94 KB
+
+Archivo: frontend/public/logos/imperial_college_logo.png | Líneas: N/A | Tamaño: 143.98 KB
+
+Archivo: frontend/public/logos/logo2.png | Líneas: N/A | Tamaño: 244.19 KB
+
+Archivo: frontend/public/logos/st_marianna_logo.png | Líneas: N/A | Tamaño: 244.19 KB
+
+Archivo: frontend/public/logos/unsaac_logo.png | Líneas: N/A | Tamaño: 846.62 KB
+
+Archivo: frontend/public/logos/unu_logo.png | Líneas: N/A | Tamaño: 490.49 KB
+
+Archivo: frontend/public/logos/uw_logo.png | Líneas: N/A | Tamaño: 5.74 KB
+
+Archivo: frontend/public/team/aydee_trebejo.jpeg | Líneas: N/A | Tamaño: 69.67 KB
+
+Archivo: frontend/public/team/carolina_rosadas.jpeg | Líneas: N/A | Tamaño: 55.85 KB
+
+Archivo: frontend/public/team/cesar_carcamo.jpeg | Líneas: N/A | Tamaño: 182.89 KB
+
+Archivo: frontend/public/team/claudia_morales.jpeg | Líneas: N/A | Tamaño: 42.86 KB
+
+Archivo: frontend/public/team/daniel_condor.jpeg | Líneas: N/A | Tamaño: 190.0 KB
+
+Archivo: frontend/public/team/dyana_guardia.png | Líneas: N/A | Tamaño: 65.13 KB
+
+Archivo: frontend/public/team/eduardo_gotuzzo.jpeg | Líneas: N/A | Tamaño: 1894.0 KB
+
+Archivo: frontend/public/team/fatima_concha.jpeg | Líneas: N/A | Tamaño: 96.0 KB
+
+Archivo: frontend/public/team/gabriela_garrido.png | Líneas: N/A | Tamaño: 443.5 KB
+
+Archivo: frontend/public/team/giovanni_lopez.jpeg | Líneas: N/A | Tamaño: 345.0 KB
+
+Archivo: frontend/public/team/isaac_alva.jpg | Líneas: N/A | Tamaño: 33.1 KB
+
+Archivo: frontend/public/team/jessica_cuenca.png | Líneas: N/A | Tamaño: 444.98 KB
+
+Archivo: frontend/public/team/joaquin_espinoza.png | Líneas: N/A | Tamaño: 1933.4 KB
+
+Archivo: frontend/public/team/joe_zunt.jpeg | Líneas: N/A | Tamaño: 73.87 KB
+
+Archivo: frontend/public/team/josselyn_ataurima.png | Líneas: N/A | Tamaño: 1404.33 KB
+
+Archivo: frontend/public/team/maria_ruiz_ramirez.jpeg | Líneas: N/A | Tamaño: 77.58 KB
+
+Archivo: frontend/public/team/patricia_garcia.jpg | Líneas: N/A | Tamaño: 115.37 KB
+
+Archivo: frontend/public/team/teresa_elespuro.jpeg | Líneas: N/A | Tamaño: 143.03 KB
+
+Archivo: frontend/public/team/yamila_vasquez.png | Líneas: N/A | Tamaño: 2241.74 KB
+
+Archivo: frontend/public/team/yoshihisa_yamano.jpg | Líneas: N/A | Tamaño: 104.8 KB
+
+Archivo: frontend/public/webinars/webinar_flyer.jpg | Líneas: N/A | Tamaño: 1820.85 KB
+
+Archivo: frontend/public/webinars/webinar_flyer.png | Líneas: N/A | Tamaño: 1820.85 KB
+
+Archivo: frontend/public/webinars/webinar_portada_en.jpg | Líneas: N/A | Tamaño: 206.15 KB
+
+Archivo: frontend/public/webinars/webinar_portada_es.jpg | Líneas: N/A | Tamaño: 204.94 KB
+
+Archivo: frontend/public/webinars/webinar_preview_en.jpg | Líneas: N/A | Tamaño: 399.81 KB
+
+Archivo: frontend/public/webinars/webinar_preview_es.jpg | Líneas: N/A | Tamaño: 390.09 KB
+
+Archivo: frontend/src/app/favicon.ico | Líneas: N/A | Tamaño: 4.67 KB
+
+Archivo: frontend/src/app/icon.png | Líneas: N/A | Tamaño: 6.38 KB
+
+Archivo: frontend/src/app/layout.js | Líneas: 90 | Tamaño: 2.62 KB
+
+Archivo: frontend/src/app/page.js | Líneas: 159 | Tamaño: 8.62 KB
+
+Archivo: frontend/src/app/robots.js | Líneas: 13 | Tamaño: 0.38 KB
+
+Archivo: frontend/src/app/sitemap.js | Líneas: 59 | Tamaño: 1.35 KB
+
+Archivo: frontend/src/app/(auth)/login/page.js | Líneas: 81 | Tamaño: 2.95 KB
+  [Línea 12] Componente/Fn: handleChange
+  [Línea 16] Componente/Fn: handleSubmit
+  [Línea 32] UI/ID: <form>
+
+Archivo: frontend/src/app/(auth)/register/page.js | Líneas: 104 | Tamaño: 3.8 KB
+  [Línea 14] Componente/Fn: handleChange
+  [Línea 18] Componente/Fn: handleSubmit
+  [Línea 34] UI/ID: <form>
+
+Archivo: frontend/src/app/about/page.js | Líneas: 1151 | Tamaño: 65.57 KB
+  [Línea 8] Componente/Fn: AboutContent
+  [Línea 26] Componente/Fn: toggleInstitution
+  [Línea 39] Componente/Fn: switchTab
+  [Línea 416] Componente/Fn: handleModalAction
+
+Archivo: frontend/src/app/constancias/page.js | Líneas: 422 | Tamaño: 20.86 KB
+  [Línea 55] Endpoint/Fetch: ${getApiUrl()}?action=list
+  [Línea 7] Componente/Fn: getApiUrl
+  [Línea 14] Componente/Fn: formatFechaLegible
+  [Línea 36] Componente/Fn: ConstanciasContent
+  [Línea 53] Componente/Fn: loadEventos
+  [Línea 88] Componente/Fn: handleSearch
+  [Línea 122] Componente/Fn: buildPdfUrl
+  [Línea 239] UI/ID: <form>
+  [Línea 252] UI/ID: email-constancia
+
+Archivo: frontend/src/app/contact/page.js | Líneas: 238 | Tamaño: 11.33 KB
+  [Línea 37] Endpoint/Fetch: /api/guardar_consulta.php
+  [Línea 20] Componente/Fn: handleChange
+  [Línea 28] Componente/Fn: handleSubmit
+  [Línea 118] UI/ID: <form>
+
+Archivo: frontend/src/app/faqs/page.js | Líneas: 16 | Tamaño: 0.44 KB
+
+Archivo: frontend/src/app/foro/page.js | Líneas: 599 | Tamaño: 29.57 KB
+  [Línea 108] Componente/Fn: handleCreatePost
+  [Línea 480] UI/ID: <form>
+
+Archivo: frontend/src/app/foro/categorias/[slug]/page.js | Líneas: 143 | Tamaño: 6.05 KB
+  [Línea 3] Componente/Fn: generateStaticParams
+
+Archivo: frontend/src/app/foro/post/[id]/ForumPostClient.js | Líneas: 378 | Tamaño: 17.16 KB
+  [Línea 163] Componente/Fn: handleAddComment
+  [Línea 182] Componente/Fn: handleLikePost
+  [Línea 326] UI/ID: <form>
+
+Archivo: frontend/src/app/foro/post/[id]/page.js | Líneas: 17 | Tamaño: 0.36 KB
+  [Línea 3] Componente/Fn: generateStaticParams
+
+Archivo: frontend/src/app/htlv/page.js | Líneas: 807 | Tamaño: 42.99 KB
+  [Línea 11] Componente/Fn: getCountryColorAndInfo
+  [Línea 92] Componente/Fn: handleZoomIn
+  [Línea 97] Componente/Fn: handleZoomOut
+  [Línea 102] Componente/Fn: handleReset
+  [Línea 106] Componente/Fn: handleMoveEnd
+  [Línea 216] Componente/Fn: HTLVContent
+  [Línea 230] Componente/Fn: handlePrint
+  [Línea 236] Componente/Fn: scrollToInfo
+  [Línea 288] UI/ID: info-que-es
+
+Archivo: frontend/src/app/network/page.js | Líneas: 252 | Tamaño: 12.09 KB
+  [Línea 9] Componente/Fn: togglePin
+
+Archivo: frontend/src/app/news/page.js | Líneas: 227 | Tamaño: 14.93 KB
+
+Archivo: frontend/src/app/noticias/page.js | Líneas: 97 | Tamaño: 3.98 KB
+
+Archivo: frontend/src/app/noticias/[id]/page.js | Líneas: 71 | Tamaño: 3.66 KB
+  [Línea 1] Componente/Fn: generateStaticParams
+
+Archivo: frontend/src/app/opportunities/page.js | Líneas: 157 | Tamaño: 9.57 KB
+
+Archivo: frontend/src/app/pacientes/page.js | Líneas: 260 | Tamaño: 12.33 KB
+  [Línea 78] Endpoint/Fetch: /api/guardar_consulta.php
+  [Línea 10] Componente/Fn: PacientesContent
+  [Línea 25] Componente/Fn: switchTab
+  [Línea 34] Componente/Fn: toggleFaq
+  [Línea 45] Componente/Fn: handleDownloadDoc
+  [Línea 55] Componente/Fn: handlePrint
+  [Línea 72] Componente/Fn: handleSubmit
+  [Línea 184] UI/ID: <form>
+
+Archivo: frontend/src/app/profesionales/page.js | Líneas: 481 | Tamaño: 28.86 KB
+  [Línea 9] Componente/Fn: ProfesionalesContent
+  [Línea 23] Componente/Fn: switchTab
+
+Archivo: frontend/src/app/proyectos/page.js | Líneas: 556 | Tamaño: 30.69 KB
+  [Línea 10] Componente/Fn: ProyectosContent
+  [Línea 27] Componente/Fn: switchTab
+
+Archivo: frontend/src/app/publicaciones/page.js | Líneas: 350 | Tamaño: 15.5 KB
+  [Línea 48] Componente/Fn: getPublicationAuthorRegex
+  [Línea 66] Componente/Fn: highlightAuthorsInText
+
+Archivo: frontend/src/app/repository/page.js | Líneas: 5 | Tamaño: 0.13 KB
+
+Archivo: frontend/src/app/research/page.js | Líneas: 5 | Tamaño: 0.12 KB
+
+Archivo: frontend/src/app/resources/page.js | Líneas: 1317 | Tamaño: 62.12 KB
+  [Línea 140] Componente/Fn: handleOptionSubmit
+  [Línea 156] Componente/Fn: handleContinuePlayback
+  [Línea 165] Componente/Fn: handleDismissModal
+  [Línea 183] Componente/Fn: calculateRisk
+  [Línea 223] Componente/Fn: handleFormSubmit
+  [Línea 286] Componente/Fn: handleMouseDown
+  [Línea 293] Componente/Fn: handleMouseMove
+  [Línea 302] Componente/Fn: handleMouseUp
+  [Línea 307] Componente/Fn: handleTouchStart
+  [Línea 316] Componente/Fn: handleTouchMove
+  [Línea 325] Componente/Fn: handleTouchEnd
+  [Línea 337] Componente/Fn: render
+  [Línea 348] Componente/Fn: rotate3D
+  [Línea 1174] UI/ID: <form>
+
+Archivo: frontend/src/components/common/WorkInProgressView.js | Líneas: 108 | Tamaño: 4.97 KB
+
+Archivo: frontend/src/components/faqs/FaqSection.js | Líneas: 362 | Tamaño: 16.72 KB
+  [Línea 14] Componente/Fn: toggleFaq
+  [Línea 18] Componente/Fn: toggleSectionCollapse
+  [Línea 26] Componente/Fn: toggleAllSections
+  [Línea 75] Componente/Fn: handleClearFilters
+
+Archivo: frontend/src/components/layout/Footer.js | Líneas: 254 | Tamaño: 14.7 KB
+  [Línea 16] Endpoint/Fetch: /api/guardar_consulta.php
+  [Línea 12] Componente/Fn: handleSubmit
+  [Línea 36] Componente/Fn: scrollToTop
+  [Línea 111] UI/ID: <form>
+
+Archivo: frontend/src/components/layout/Header.js | Líneas: 273 | Tamaño: 15.26 KB
+  [Línea 16] Componente/Fn: handleScroll
+  [Línea 33] Componente/Fn: isActive
+
+Archivo: frontend/src/components/layout/InstitutionsCarousel.js | Líneas: 71 | Tamaño: 2.33 KB
+
+Archivo: frontend/src/components/layout/MainLayoutWrapper.js | Líneas: 16 | Tamaño: 0.38 KB
+
+Archivo: frontend/src/components/layout/Sidebar.js | Líneas: 57 | Tamaño: 2.27 KB
+
+Archivo: frontend/src/context/LanguageContext.js | Líneas: 150 | Tamaño: 6.21 KB
+  [Línea 122] Componente/Fn: LanguageProvider
+  [Línea 132] Componente/Fn: handleSetLang
+  [Línea 137] Componente/Fn: t
+  [Línea 148] Componente/Fn: useLanguage
+
+Archivo: frontend/src/data/estudiosData.js | Líneas: 381 | Tamaño: 13.27 KB
+
+Archivo: frontend/src/data/faqsData.js | Líneas: 2868 | Tamaño: 211.57 KB
+  [Línea 2853] Componente/Fn: getLocalizedFaqs
+
+Archivo: frontend/src/data/publicacionesData.js | Líneas: 678 | Tamaño: 42.26 KB
+
+Archivo: frontend/src/styles/globals.css | Líneas: 291 | Tamaño: 6.9 KB
+
+Archivo: frontend/src/utils/semanticFaqSearch.js | Líneas: 148 | Tamaño: 7.87 KB
+  [Línea 60] Componente/Fn: normalizeText
+  [Línea 76] Componente/Fn: calculateSemanticScore
+  [Línea 134] Componente/Fn: filterFaqsSemantically
+
+Archivo: logos/Emblema Universitario UNSAAC con Escudo Heráldico.png | Líneas: N/A | Tamaño: 846.62 KB
+
+Archivo: logos/Imperial_College_London_PNG.png | Líneas: N/A | Tamaño: 143.98 KB
+
+Archivo: logos/Logotipo de la Universidad Nacional de Ucayali (2).png | Líneas: N/A | Tamaño: 475.27 KB
+
+Archivo: logos/UW_LogoPNG.png | Líneas: N/A | Tamaño: 5.74 KB
+
+Archivo: logos/cayetano_heredia_logo.png | Líneas: N/A | Tamaño: 150.76 KB
+
+Archivo: logos/logo2.png | Líneas: N/A | Tamaño: 9.83 KB
+
+Archivo: scripts/generar_demo_constancias.py | Líneas: 196 | Tamaño: 7.16 KB
+  [Línea 24] Función: crear_pdf_constancia()
+  [Línea 107] Función: crear_excel_participantes()
+  [Línea 133] Función: main()
+
+Archivo: scripts/generate_content_excel.py | Líneas: 962 | Tamaño: 49.42 KB
+  [Línea 5] Función: build_content_collection_workbook()
+  [Línea 89] Función: create_content_sheet()
+
+Archivo: scripts/preparar_constancias.py | Líneas: 358 | Tamaño: 14.09 KB
+  [Línea 30] Función: normalizar_texto()
+  [Línea 41] Función: extraer_nombre_desde_pdf()
+  [Línea 58] Función: agrupar_unidades_nombre()
+  [Línea 79] Función: generar_claves_candidatas()
+  [Línea 123] Función: detectar_columnas()
+  [Línea 162] Función: asegurar_proteccion_htaccess()
+  [Línea 169] Función: main()
+  [Línea 90] Función: agregar()
+
+Archivo: scripts/procesar_webinar_real.py | Líneas: 272 | Tamaño: 9.97 KB
+  [Línea 43] Función: quitar_tildes()
+  [Línea 48] Función: formatear_nombre()
+  [Línea 65] Función: slugificar_archivo()
+  [Línea 71] Función: extraer_correos()
+  [Línea 87] Función: crear_pdf_constancia()
+  [Línea 167] Función: main()
+
+Archivo: stitch_riii_htlv_digital_research_hub/a_subtle_elegant_and_professional_hero_background_for_a_scientific_research/screen.png | Líneas: N/A | Tamaño: 1166.16 KB
+
+Archivo: stitch_riii_htlv_digital_research_hub/a_warm_supportive_and_accessible_hero_banner_for_a_patient_centered_forum._the/screen.png | Líneas: N/A | Tamaño: 1396.16 KB
+
+Archivo: stitch_riii_htlv_digital_research_hub/about_htlv_educational_resources/code.html | Líneas: 401 | Tamaño: 23.72 KB
+  [Línea 10] UI/ID: tailwind-config
+  [Línea 199] UI/ID: what-is-htlv
+  [Línea 219] UI/ID: transmission
+  [Línea 240] UI/ID: diagnosis
+  [Línea 277] UI/ID: treatment
+  [Línea 317] UI/ID: faqs
+
+Archivo: stitch_riii_htlv_digital_research_hub/about_htlv_educational_resources/screen.png | Líneas: N/A | Tamaño: 338.28 KB
+
+Archivo: stitch_riii_htlv_digital_research_hub/contact_riii_htlv_hub/code.html | Líneas: 347 | Tamaño: 23.28 KB
+  [Línea 9] UI/ID: tailwind-config
+  [Línea 162] UI/ID: <form>
+
+Archivo: stitch_riii_htlv_digital_research_hub/contact_riii_htlv_hub/screen.png | Líneas: N/A | Tamaño: 379.28 KB
+
+Archivo: stitch_riii_htlv_digital_research_hub/home_riii_htlv_network/code.html | Líneas: 505 | Tamaño: 31.21 KB
+  [Línea 32] UI/ID: tailwind-config
+
+Archivo: stitch_riii_htlv_digital_research_hub/home_riii_htlv_network/screen.png | Líneas: N/A | Tamaño: 433.41 KB
+
+Archivo: stitch_riii_htlv_digital_research_hub/news_upcoming_scientific_events/code.html | Líneas: 441 | Tamaño: 28.42 KB
+  [Línea 404] Componente/Fn: toggleSection
+  [Línea 9] UI/ID: tailwind-config
+  [Línea 175] UI/ID: tab-news
+  [Línea 179] UI/ID: tab-events
+  [Línea 186] UI/ID: section-news
+  [Línea 274] UI/ID: section-events
+
+Archivo: stitch_riii_htlv_digital_research_hub/news_upcoming_scientific_events/screen.png | Líneas: N/A | Tamaño: 575.93 KB
+
+Archivo: stitch_riii_htlv_digital_research_hub/opportunities_internships_proposals/code.html | Líneas: 320 | Tamaño: 25.39 KB
+  [Línea 10] UI/ID: tailwind-config
+
+Archivo: stitch_riii_htlv_digital_research_hub/opportunities_internships_proposals/screen.png | Líneas: N/A | Tamaño: 391.6 KB
+
+Archivo: stitch_riii_htlv_digital_research_hub/patient_centered_community_forum/code.html | Líneas: 434 | Tamaño: 26.05 KB
+  [Línea 11] UI/ID: tailwind-config
+
+Archivo: stitch_riii_htlv_digital_research_hub/patient_centered_community_forum/screen.png | Líneas: N/A | Tamaño: 493.89 KB
+
+Archivo: stitch_riii_htlv_digital_research_hub/research_lines_projects/code.html | Líneas: 478 | Tamaño: 31.41 KB
+  [Línea 25] UI/ID: tailwind-config
+
+Archivo: stitch_riii_htlv_digital_research_hub/research_lines_projects/screen.png | Líneas: N/A | Tamaño: 363.18 KB
+
+Archivo: stitch_riii_htlv_digital_research_hub/resources_downloadable_materials/code.html | Líneas: 418 | Tamaño: 29.23 KB
+  [Línea 25] UI/ID: tailwind-config
+
+Archivo: stitch_riii_htlv_digital_research_hub/resources_downloadable_materials/screen.png | Líneas: N/A | Tamaño: 385.32 KB
+
+Archivo: stitch_riii_htlv_digital_research_hub/riii_htlv_global_research_framework/DESIGN.md | Líneas: 190 | Tamaño: 8.41 KB
+
+Archivo: stitch_riii_htlv_digital_research_hub/scientific_repository/code.html | Líneas: 358 | Tamaño: 20.23 KB
+  [Línea 34] UI/ID: tailwind-config
+
+Archivo: stitch_riii_htlv_digital_research_hub/scientific_repository/screen.png | Líneas: N/A | Tamaño: 516.82 KB
+
+Archivo: stitch_riii_htlv_digital_research_hub/the_network_riii_htlv_global_collaboration/code.html | Líneas: 419 | Tamaño: 27.79 KB
+  [Línea 9] UI/ID: tailwind-config
+
+Archivo: stitch_riii_htlv_digital_research_hub/the_network_riii_htlv_global_collaboration/screen.png | Líneas: N/A | Tamaño: 389.78 KB

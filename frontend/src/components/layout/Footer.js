@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from 'react';
 import Link from 'next/link';
@@ -156,7 +156,7 @@ export default function Footer() {
                 <p className="text-white/80 leading-relaxed text-xs">
                   {lang === 'es'
                     ? 'La Red Internacional de Investigación e Innovación en HTLV reúne a instituciones peruanas e internacionales para fortalecer la investigación, la formación de capacidades y la innovación, contribuyendo a mejorar la prevención, el diagnóstico, el tratamiento y la atención del HTLV.'
-                    : 'The International Research and Innovation Network on HTLV brings together Peruvian and international institutions to strengthen research, capacity building, and innovation, contributing to improved prevention, diagnosis, treatment, and care of HTLV.'}
+                    : 'The International HTLV Research & Innovation Network brings together Peruvian and international institutions to strengthen research, capacity building, and innovation, contributing to improved prevention, diagnosis, treatment, and care of HTLV.'}
                 </p>
               </div>
 

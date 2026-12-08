@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Link from 'next/link';
 import { useLanguage } from '../context/LanguageContext';
@@ -34,7 +34,7 @@ export default function Home() {
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-tight font-extrabold text-white drop-shadow-md">
               {lang === 'es'
                 ? 'Red Internacional de Investigación e Innovación en HTLV'
-                : 'International Research and Innovation Network on HTLV'}
+                : 'International HTLV Research & Innovation Network'}
             </h1>
 
             {/* Botón Mostaza */}
@@ -78,7 +78,7 @@ export default function Home() {
                 <p className="text-base text-slate-700 leading-relaxed mt-3">
                   {lang === 'es'
                     ? 'La Red Internacional de Investigación e Innovación en HTLV es una plataforma de colaboración científica entre seis instituciones de Perú, Japón, Reino Unido y Estados Unidos, que busca generar evidencia para mejorar la prevención, el diagnóstico y la atención integral del HTLV.'
-                    : 'The International Research and Innovation Network on HTLV is a scientific collaborative platform among six institutions from Peru, Japan, the United Kingdom, and the United States, aimed at generating evidence to improve the prevention, diagnosis, and comprehensive care of HTLV.'}
+                    : 'The International HTLV Research & Innovation Network is a scientific collaborative platform among six institutions from Peru, Japan, the United Kingdom, and the United States, aimed at generating evidence to improve the prevention, diagnosis, and comprehensive care of HTLV.'}
                 </p>
               </div>
 

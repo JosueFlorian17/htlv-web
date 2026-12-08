@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState, useEffect, Suspense } from 'react';
 import Link from 'next/link';
@@ -528,7 +528,7 @@ function AboutContent() {
               <p className="text-base sm:text-lg leading-relaxed text-slate-100 font-medium pt-1">
                 {lang === 'es'
                   ? 'Consolidar la Red Internacional de Investigación e Innovación en HTLV como una plataforma de colaboración entre instituciones académicas y de investigación de Perú, Japón, Reino Unido y Estados Unidos, para desarrollar e implementar una agenda conjunta de investigación e innovación que permita identificar brechas y generar evidencia aplicable para fortalecer la prevención, el diagnóstico, el tratamiento y la atención integral del HTLV, contribuyendo a mejorar la calidad de vida y la continuidad de la atención de las poblaciones afectadas.'
-                  : 'Consolidate the International Research and Innovation Network in HTLV as a collaborative platform among academic and research institutions from Peru, Japan, the United Kingdom, and the United States, to develop and implement a joint research and innovation agenda that identifies gaps and generates actionable evidence to strengthen HTLV prevention, diagnosis, treatment, and comprehensive care, improving quality of life and continuity of care for affected populations.'}
+                  : 'Consolidate the International HTLV Research & Innovation Network as a collaborative platform among academic and research institutions from Peru, Japan, the United Kingdom, and the United States, to develop and implement a joint research and innovation agenda that identifies gaps and generates actionable evidence to strengthen HTLV prevention, diagnosis, treatment, and comprehensive care, improving quality of life and continuity of care for affected populations.'}
               </p>
             </div>
 
@@ -1109,7 +1109,7 @@ function AboutContent() {
                   <p className="text-base text-slate-700 leading-relaxed">
                     {lang === 'es'
                       ? 'La Red Internacional de Investigación e Innovación en HTLV cuenta con el financiamiento del Programa Nacional de Investigación Científica y Estudios Avanzados (PROCIENCIA), en el marco del concurso Redes de Ciencia, Tecnología e Innovación en Áreas Estratégicas.'
-                      : 'The International Research and Innovation Network in HTLV is funded by the National Program for Scientific Research and Advanced Studies (PROCIENCIA), under the Science, Technology, and Innovation Networks in Strategic Areas grant scheme.'}
+                      : 'The International HTLV Research & Innovation Network is funded by the National Program for Scientific Research and Advanced Studies (PROCIENCIA), under the Science, Technology, and Innovation Networks in Strategic Areas grant scheme.'}
                   </p>
                 </div>
 

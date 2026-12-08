@@ -1,4 +1,4 @@
-// Datos oficiales de estudios de investigación de la Red HTLV (Fuente: Excel Estudios)
+﻿// Datos oficiales de estudios de investigación de la Red HTLV (Fuente: Excel Estudios)
 export const ESTUDIOS_DATA = [
   {
     "id": 1,
@@ -327,7 +327,7 @@ export const ESTUDIOS_DATA = [
   {
     "id": 19,
     "title_es": "Red Internacional de Investigación e Innovación en HTLV",
-    "title_en": "International Research and Innovation Network on HTLV",
+    "title_en": "International HTLV Research & Innovation Network",
     "linea_es": "Salud Pública",
     "linea_en": "Public Health",
     "isTesis": false,

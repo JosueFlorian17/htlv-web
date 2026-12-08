@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { createContext, useContext, useState, useEffect } from 'react';
 
@@ -75,7 +75,7 @@ export const translations = {
 
     // Home
     home_title: "What is the HTLV Network?",
-    home_desc: "It is the International Research and Innovation Network on HTLV, a global scientific alliance dedicated to generating quality evidence, early diagnosis, and therapeutic solutions for healthcare transformation in populations affected by HTLV-1 and HTLV-2.",
+    home_desc: "It is the International HTLV Research & Innovation Network, a global scientific alliance dedicated to generating quality evidence, early diagnosis, and therapeutic solutions for healthcare transformation in populations affected by HTLV-1 and HTLV-2.",
     home_bullet1: "Conducts cutting-edge research into HTLV molecular virology, epidemiology, and pathogenesis.",
     home_bullet2: "Promotes multicenter clinical synergies in Tropical Spastic Paraparesis (HAM/TSP) and Adult T-cell Leukemia (ATL).",
     home_bullet3: "Standardizes protocols for early diagnosis, proviral load quantification, and prevention of mother-to-child transmission.",

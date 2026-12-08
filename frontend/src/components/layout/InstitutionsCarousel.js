@@ -45,7 +45,7 @@ export default function InstitutionsCarousel() {
         <h3 className="text-sm sm:text-base md:text-lg lg:text-xl font-bold uppercase tracking-wide text-[#003B49]">
           {lang === 'es' 
             ? 'MIEMBROS DE LA RED INTERNACIONAL DE INVESTIGACIÓN E INNOVACIÓN EN HTLV' 
-            : 'INTERNATIONAL RESEARCH AND INNOVATION NETWORK ON HTLV'}
+            : 'MEMBERS OF THE INTERNATIONAL HTLV RESEARCH & INNOVATION NETWORK'}
         </h3>
       </div>
 

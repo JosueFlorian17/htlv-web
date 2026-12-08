@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState, useEffect, Suspense } from 'react';
 import Link from 'next/link';
@@ -12,7 +12,9 @@ function ProfesionalesContent() {
   const router = useRouter();
   const tabFromUrl = searchParams.get('tab');
 
-  const [activeTab, setActiveTab] = useState(tabFromUrl || 'recursos');
+  const [activeTab, setActiveTab] = useState(
+    tabFromUrl && ['recursos', 'webinars', 'cursos'].includes(tabFromUrl) ? tabFromUrl : 'recursos'
+  );
 
   useEffect(() => {
     if (tabFromUrl && ['recursos', 'webinars', 'cursos'].includes(tabFromUrl)) {
@@ -94,9 +96,10 @@ function ProfesionalesContent() {
         ? "En el marco del Día Mundial del HTLV, este webinar reunirá a autoridades del Ministerio de Salud del Perú, representantes de la Organización Panamericana de la Salud (OPS) e investigadores nacionales e internacionales de Perú, Japón, Reino Unido y Estados Unidos. El encuentro busca generar conciencia sobre las infecciones por HTLV-1, visibilizar los desafíos que representan para la salud pública y promover el diálogo y la colaboración internacional para fortalecer su prevención, diagnóstico, tratamiento y atención."
         : "In the framework of World HTLV Day, this webinar will bring together authorities from the Ministry of Health of Peru, representatives of the Pan American Health Organization (PAHO), and national and international researchers from Peru, Japan, the United Kingdom, and the United States. The gathering seeks to raise awareness about HTLV-1 infections, highlight public health challenges, and promote international dialogue and collaboration.",
       dateFormatted: "10/11/2026",
-      registrationUrl: "https://upch.zoom.us/webinar/register/WN_Qs8xIus6TuC4ULuvKpNlmg",
+      youtubeEmbedUrl: "https://www.youtube.com/embed/kzrHG-EPQL0?si=LxQxpga1yhhyV1SI",
+      youtubeWatchUrl: "https://www.youtube.com/watch?v=kzrHG-EPQL0",
       language: lang === 'es' ? "Inglés (con traducción en vivo al español)" : "English (with live Spanish interpretation)",
-      recordingStatus: lang === 'es' ? "No disponible aún" : "Not available yet",
+      recordingStatus: lang === 'es' ? "Grabación disponible" : "Recording available",
       speakersList: [
         {
           name: "Dra. Sofía Cuba Fuentes",
@@ -153,7 +156,7 @@ function ProfesionalesContent() {
       },
       intro: lang === 'es'
         ? "La Red Internacional de Investigación e Innovación en HTLV (Red HTLV), con el objetivo de promover el desarrollo de capacidades en materia de investigación y diagnóstico clínico de la región en diferentes niveles, desarrollará su curso corto sobre Abordaje Clínico Integral del HTLV."
-        : "The International Research and Innovation Network on HTLV (Red HTLV), aimed at strengthening clinical and diagnostic capacity across the region, presents its short course on Comprehensive HTLV Management.",
+        : "The International HTLV Research & Innovation Network (Red HTLV), aimed at strengthening clinical and diagnostic capacity across the region, presents its short course on Comprehensive HTLV Management.",
       description: lang === 'es'
         ? "Formación especializada en bases biológicas, protocolos de tamizaje serológico, confirmación diagnóstica y manejo interdisciplinario de patologías asociadas al HTLV-1 y HTLV-2."
         : "Specialized training in biological fundamentals, serological screening protocols, diagnostic confirmation, and interdisciplinary management of HTLV-1/2 associated diseases.",
@@ -197,17 +200,48 @@ function ProfesionalesContent() {
     }
   ];
 
+  const closeWebinarModal = () => {
+    setSelectedWebinar(null);
+    setShowVideoPlayer(false);
+  };
+
+  const tabs = [
+    { id: 'recursos', label: lang === 'es' ? 'Guías clínicas' : 'Clinical Guidelines' },
+    { id: 'webinars', label: lang === 'es' ? 'Webinars' : 'Webinars' },
+    { id: 'cursos', label: lang === 'es' ? 'Cursos' : 'Courses' }
+  ];
+
   return (
     <main className="w-full bg-[#f8fafc] min-h-[calc(100vh-80px)] py-8 sm:py-12 text-slate-900 flex flex-col justify-between">
       <div className="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Cabecera con Pestañas Horizontales */}
-        <div className="pb-6 mb-8 border-b-2 border-[#003B49]/15">
+        <div className="pb-6 mb-8 border-b-2 border-[#003B49]/15 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <h1 className="text-2xl sm:text-3xl font-bold text-[#003B49] tracking-tight">
             {activeTab === 'recursos' && (lang === 'es' ? 'Guías clínicas' : 'Clinical Guidelines')}
             {activeTab === 'webinars' && (lang === 'es' ? 'Webinars' : 'Webinars')}
             {activeTab === 'cursos' && (lang === 'es' ? 'Cursos' : 'Courses')}
           </h1>
+
+          <div className="flex flex-wrap items-center gap-2">
+            {tabs.map((tab) => {
+              const isActive = activeTab === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  type="button"
+                  onClick={() => switchTab(tab.id)}
+                  className={`px-4 py-2 rounded-lg text-sm font-bold transition-colors cursor-pointer ${
+                    isActive
+                      ? 'bg-[#003B49] text-white shadow-xs'
+                      : 'bg-white text-[#003B49] border border-slate-200 hover:bg-slate-100'
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              );
+            })}
+          </div>
         </div>
 
         {/* 1. GUÍAS CLÍNICAS */}
@@ -220,8 +254,8 @@ function ProfesionalesContent() {
         {/* 2. WEBINARS */}
         {activeTab === 'webinars' && (
           <div className="space-y-6 animate-fadeIn max-w-5xl mx-auto">
-            
-            {/* Introducción de la sección: solo Webinars y texto petite solicitado */}
+
+            {/* Introducción de la sección */}
             <div className="text-center max-w-3xl mx-auto space-y-2 pb-2">
               <h2 className="text-xl sm:text-2xl font-bold text-[#003B49]">
                 {lang === 'es' ? 'Webinars' : 'Webinars'}
@@ -240,19 +274,16 @@ function ProfesionalesContent() {
                   key={webinar.id}
                   className="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col md:flex-row items-stretch hover:shadow-md transition-shadow group"
                 >
-                  {/* LADO IZQUIERDO: Afiche / Flyer con imagen de previsualización destacada */}
+                  {/* LADO IZQUIERDO: Afiche / Flyer */}
                   <div className="md:w-72 lg:w-80 shrink-0 relative bg-[#001D2C] overflow-hidden min-h-[280px] md:min-h-full flex flex-col justify-between p-4 group">
-                    {/* Imagen de preview 100% nítida y visible */}
                     <img
                       src={webinar.flyerImage}
                       alt={webinar.title}
                       className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
 
-                    {/* Gradiente suave solo en el tercio inferior para garantizar legibilidad del horario y tag */}
                     <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent pointer-events-none"></div>
 
-                    {/* Cabecera del flyer: Badge de fecha discreto */}
                     <div className="relative z-10 flex items-start justify-end">
                       <div className="border border-white/20 rounded-lg px-2.5 py-1 text-center bg-slate-900/60 backdrop-blur-md shadow-xs min-w-[56px]">
                         <span className="block text-xl font-black leading-none text-white">{webinar.day}</span>
@@ -260,10 +291,8 @@ function ProfesionalesContent() {
                       </div>
                     </div>
 
-                    {/* Centro libre: permite apreciar el arte, el texto del afiche y el lazo con total nitidez */}
                     <div className="relative z-10 flex-1"></div>
 
-                    {/* Pie del flyer: Horario y Tag */}
                     <div className="relative z-10 pt-2 border-t border-white/20 space-y-2">
                       <div className="flex items-center gap-1.5 text-[11px] text-white">
                         <span className="font-bold text-[#E5A400]">{lang === 'es' ? 'Horario:' : 'Time:'}</span>
@@ -278,7 +307,7 @@ function ProfesionalesContent() {
                     </div>
                   </div>
 
-                  {/* LADO DERECHO: Título principal, A cargo de, Descripción breve, Fecha y Botones */}
+                  {/* LADO DERECHO: Información y Botón Más información */}
                   <div className="flex-1 p-6 sm:p-8 flex flex-col justify-between space-y-5 bg-white">
                     <div className="space-y-3.5">
                       <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-[#003B49] leading-snug">
@@ -306,21 +335,12 @@ function ProfesionalesContent() {
                       </div>
 
                       <div className="flex flex-wrap items-center gap-3">
-                        {/* Botón 1: Inscríbete */}
-                        <a
-                          href={webinar.registrationUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="bg-[#003B49] hover:bg-[#087E8B] text-white font-bold px-5 py-2.5 rounded-lg text-sm transition-colors shadow-xs inline-flex items-center gap-1.5 cursor-pointer focus-visible:outline-none"
-                        >
-                          <span>{lang === 'es' ? 'Inscríbete' : 'Register'}</span>
-                          <span className="material-symbols-outlined text-base">open_in_new</span>
-                        </a>
-
-                        {/* Botón 2: Más información */}
                         <button
                           type="button"
-                          onClick={() => setSelectedWebinar(webinar)}
+                          onClick={() => {
+                            setSelectedWebinar(webinar);
+                            setShowVideoPlayer(true);
+                          }}
                           className="bg-[#E5A400] hover:bg-[#d09400] text-slate-900 font-bold px-5 py-2.5 rounded-lg text-sm transition-colors shadow-xs flex items-center justify-center cursor-pointer focus-visible:outline-none"
                         >
                           <span>{lang === 'es' ? 'Más información' : 'More information'}</span>
@@ -332,17 +352,17 @@ function ProfesionalesContent() {
               ))}
             </div>
 
-            {/* MODAL DETALLADO DEL WEBINAR (SECCIÓN MÁS INFORMACIÓN) */}
+            {/* MODAL DETALLADO DEL WEBINAR */}
             {selectedWebinar && (
               <div
                 className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/75 backdrop-blur-xs animate-fadeIn overflow-y-auto"
-                onClick={() => setSelectedWebinar(null)}
+                onClick={closeWebinarModal}
               >
                 <div
                   className="bg-white rounded-2xl max-w-3xl w-full p-6 sm:p-8 shadow-2xl space-y-6 my-8 border border-slate-100 max-h-[92vh] overflow-y-auto"
                   onClick={(e) => e.stopPropagation()}
                 >
-                  {/* Encabezado del Modal con título completo y botón de cerrar */}
+                  {/* Encabezado del Modal */}
                   <div className="flex items-start justify-between gap-4 pb-4 border-b border-slate-100">
                     <div>
                       <span className="text-xs font-bold text-[#A10D3A] tracking-wider uppercase block mb-1">
@@ -354,7 +374,7 @@ function ProfesionalesContent() {
                     </div>
                     <button
                       type="button"
-                      onClick={() => setSelectedWebinar(null)}
+                      onClick={closeWebinarModal}
                       className="text-slate-400 hover:text-slate-700 p-1.5 rounded-lg hover:bg-slate-100 transition-colors font-bold text-lg leading-none cursor-pointer shrink-0"
                       aria-label="Cerrar modal"
                     >
@@ -362,14 +382,39 @@ function ProfesionalesContent() {
                     </button>
                   </div>
 
-                  {/* Imagen de Portada oficial (español / inglés según idioma activo) */}
-                  <div className="relative rounded-xl overflow-hidden bg-slate-900 shadow-sm border border-slate-200">
-                    <img
-                      src={selectedWebinar.bannerImage}
-                      alt={selectedWebinar.title}
-                      className="w-full h-auto object-cover max-h-[320px]"
-                    />
-                  </div>
+                  {/* Grabación embebida de YouTube */}
+                  {selectedWebinar.youtubeEmbedUrl && (
+                    <div className="space-y-2">
+                      <div className="flex items-center justify-between">
+                        <h4 className="text-xs font-bold uppercase tracking-wider text-[#003B49]">
+                          {lang === 'es' ? 'Grabación del Evento' : 'Event Recording'}
+                        </h4>
+                        <span className="text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+                          {selectedWebinar.recordingStatus}
+                        </span>
+                      </div>
+                      <div className="aspect-video w-full rounded-xl overflow-hidden bg-slate-950 shadow-sm border border-slate-200">
+                        <iframe
+                          src={selectedWebinar.youtubeEmbedUrl}
+                          title={selectedWebinar.title}
+                          className="w-full h-full"
+                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                          allowFullScreen
+                        />
+                      </div>
+                    </div>
+                  )}
+
+                  {/* Imagen de Portada oficial */}
+                  {!showVideoPlayer && (
+                    <div className="relative rounded-xl overflow-hidden bg-slate-900 shadow-sm border border-slate-200">
+                      <img
+                        src={selectedWebinar.bannerImage}
+                        alt={selectedWebinar.title}
+                        className="w-full h-auto object-cover max-h-[320px]"
+                      />
+                    </div>
+                  )}
 
                   {/* Descripción completa del evento */}
                   <div className="space-y-2">
@@ -381,7 +426,7 @@ function ProfesionalesContent() {
                     </p>
                   </div>
 
-                  {/* Fila de Metadatos: Idioma, Fecha, Horario */}
+                  {/* Fila de Metadatos */}
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                     <div className="p-3 rounded-lg bg-slate-50 border border-slate-100">
                       <span className="text-[10px] font-bold text-slate-400 uppercase block">
@@ -411,7 +456,7 @@ function ProfesionalesContent() {
                     </div>
                   </div>
 
-                  {/* Lista de Ponentes e Investigadores con sus Afiliaciones Institucionales */}
+                  {/* Lista de Ponentes */}
                   <div className="space-y-3 pt-2">
                     <h4 className="text-xs font-bold uppercase tracking-wider text-[#003B49] border-b border-slate-100 pb-2">
                       {lang === 'es' ? 'Ponentes e Investigadores Participantes' : 'Speakers and Participating Researchers'}
@@ -428,25 +473,20 @@ function ProfesionalesContent() {
 
                   {/* Botones de Acción */}
                   <div className="flex flex-col sm:flex-row items-center justify-end gap-3 pt-4 border-t border-slate-100">
-                    <a
-                      href={selectedWebinar.registrationUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full sm:w-auto bg-[#003B49] hover:bg-[#087E8B] text-white font-bold px-6 py-2.5 rounded-lg text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-sm"
-                    >
-                      <span>{lang === 'es' ? 'Inscríbete' : 'Register'}</span>
-                      <span className="material-symbols-outlined text-sm">open_in_new</span>
-                    </a>
-
-                    <div className="w-full sm:w-auto text-center">
-                      <span className="text-xs text-slate-500 font-semibold px-3 py-2 bg-slate-100 rounded-lg block sm:inline-block">
-                        {lang === 'es' ? 'Grabación: No disponible aún' : 'Recording: Not available yet'}
-                      </span>
-                    </div>
+                    {selectedWebinar.youtubeWatchUrl && (
+                      <a
+                        href={selectedWebinar.youtubeWatchUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-full sm:w-auto bg-[#003B49] hover:bg-[#002a34] text-white font-bold px-5 py-2.5 rounded-lg text-sm transition-colors shadow-xs text-center"
+                      >
+                        {lang === 'es' ? 'Ver grabación en YouTube' : 'Watch recording on YouTube'}
+                      </a>
+                    )}
 
                     <button
                       type="button"
-                      onClick={() => setSelectedWebinar(null)}
+                      onClick={closeWebinarModal}
                       className="w-full sm:w-auto bg-[#E5A400] hover:bg-[#d09400] text-slate-900 font-bold px-6 py-2.5 rounded-lg text-sm transition-colors cursor-pointer shadow-xs"
                     >
                       {lang === 'es' ? 'Cerrar' : 'Close'}
