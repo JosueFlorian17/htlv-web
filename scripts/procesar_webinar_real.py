@@ -110,7 +110,7 @@ def crear_pdf_constancia(output_path: Path, nombre_completo: str):
             c.drawImage(
                 str(LOGO_PATH),
                 (width - logo_w) / 2,
-                height - 158,
+                height - 154,
                 width=logo_w,
                 height=logo_h,
                 preserveAspectRatio=True,
@@ -119,14 +119,15 @@ def crear_pdf_constancia(output_path: Path, nombre_completo: str):
         except Exception:
             pass
 
+    # Titulo completo de la red debajo del logo
+    c.setFillColor(colors.HexColor("#003B49"))
+    c.setFont("Helvetica-Bold", 13)
+    c.drawCentredString(width / 2, height - 182, "RED INTERNACIONAL DE INVESTIGACIÓN E INNOVACIÓN EN HTLV")
+
     # Titulo principal
     c.setFillColor(colors.HexColor("#087E8B"))
-    c.setFont("Helvetica-Bold", 33)
-    c.drawCentredString(width / 2, height - 208, "CONSTANCIA")
-
-    c.setFillColor(colors.HexColor("#003B49"))
-    c.setFont("Helvetica-Bold", 14)
-    c.drawCentredString(width / 2, height - 235, "D E   A S I S T E N C I A")
+    c.setFont("Helvetica-Bold", 28)
+    c.drawCentredString(width / 2, height - 228, "CONSTANCIA DE PARTICIPACIÓN")
 
     # Nombre completo del participante (ajuste suave de tamano si es largo)
     font_size_nombre = 25 if len(nombre_completo) <= 32 else (22 if len(nombre_completo) <= 42 else 19)
