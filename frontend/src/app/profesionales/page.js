@@ -480,7 +480,7 @@ function ProfesionalesContent() {
                         rel="noopener noreferrer"
                         className="w-full sm:w-auto bg-[#003B49] hover:bg-[#002a34] text-white font-bold px-5 py-2.5 rounded-lg text-sm transition-colors shadow-xs text-center"
                       >
-                        {lang === 'es' ? 'Ver grabación en YouTube' : 'Watch recording on YouTube'}
+                        {lang === 'es' ? 'Ver grabación' : 'Watch recording'}
                       </a>
                     )}
 
