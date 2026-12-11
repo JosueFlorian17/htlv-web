@@ -74,7 +74,7 @@ export const translations = {
     nav_contact: "Contact",
 
     // Home
-    home_title: "What is the HTLV Network?",
+    home_title: "What is the International HTLV Research & Innovation Network?",
     home_desc: "It is the International HTLV Research & Innovation Network, a global scientific alliance dedicated to generating quality evidence, early diagnosis, and therapeutic solutions for healthcare transformation in populations affected by HTLV-1 and HTLV-2.",
     home_bullet1: "Conducts cutting-edge research into HTLV molecular virology, epidemiology, and pathogenesis.",
     home_bullet2: "Promotes multicenter clinical synergies in Tropical Spastic Paraparesis (HAM/TSP) and Adult T-cell Leukemia (ATL).",
@@ -87,7 +87,7 @@ export const translations = {
     home_quick_access: "Quick Access",
 
     // About
-    about_title: "About HTLV Network",
+    about_title: "About the International HTLV Research & Innovation Network",
     about_subtitle: "Organizational structure, committees, team members, and institutional agreements.",
     about_tab_structure: "Organizational Structure",
     about_tab_members: "Team and Investigators",
@@ -108,7 +108,7 @@ export const translations = {
 
     // Publications
     pub_title: "Scientific Publications",
-    pub_subtitle: "Peer-reviewed indexed papers authored by Red HTLV researchers.",
+    pub_subtitle: "Peer-reviewed indexed papers authored by International HTLV Research & Innovation Network researchers.",
     pub_view_abstract: "View Abstract",
     pub_hide_abstract: "Close",
     pub_search_placeholder: "Search by author, title, or year...",
@@ -123,15 +123,39 @@ export function LanguageProvider({ children }) {
   const [lang, setLang] = useState('es');
 
   useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const urlLang = params.get('lang');
     const saved = localStorage.getItem('riii_lang');
-    if (saved && (saved === 'es' || saved === 'en')) {
-      setLang(saved);
-    }
+    const initialLang = (urlLang === 'en' || urlLang === 'es')
+      ? urlLang
+      : (saved === 'en' || saved === 'es')
+      ? saved
+      : 'es';
+    setLang(initialLang);
+    document.documentElement.lang = initialLang;
   }, []);
+
+  useEffect(() => {
+    if (typeof document !== 'undefined') {
+      document.documentElement.lang = lang;
+    }
+  }, [lang]);
 
   const handleSetLang = (newLang) => {
     setLang(newLang);
     localStorage.setItem('riii_lang', newLang);
+    if (typeof document !== 'undefined') {
+      document.documentElement.lang = newLang;
+    }
+    if (typeof window !== 'undefined') {
+      const url = new URL(window.location.href);
+      if (newLang === 'en') {
+        url.searchParams.set('lang', 'en');
+      } else {
+        url.searchParams.delete('lang');
+      }
+      window.history.replaceState({}, '', url.pathname + url.search + url.hash);
+    }
   };
 
   const t = (key) => {

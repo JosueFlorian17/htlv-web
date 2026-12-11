@@ -67,22 +67,8 @@ export default function ContactPage() {
               <p className="text-sm text-slate-600 mt-1 max-w-2xl">
                 {lang === 'es'
                   ? 'Canal oficial para colaboraciones científicas, acreditación de proyectos y vinculación institucional con la Red HTLV.'
-                  : 'Official channel for scientific collaborations, project endorsements, and institutional liaisons with the HTLV Network.'}
+                  : 'Official channel for scientific collaborations, project endorsements, and institutional liaisons with the International HTLV Research & Innovation Network.'}
               </p>
-            </div>
-
-            {/* Enlace sutil de orientación para pacientes (sin tarjeta) */}
-            <div className="text-left md:text-right pt-2 md:pt-0">
-              <span className="text-xs text-slate-500 block mb-0.5">
-                {lang === 'es' ? '¿Consulta de paciente o familiar?' : 'Patient or family inquiry?'}
-              </span>
-              <Link
-                href="/pacientes?tab=haz-tu-pregunta"
-                className="text-[#A10D3A] font-semibold hover:underline inline-flex items-center gap-1 text-sm"
-              >
-                <span>{lang === 'es' ? 'Espacio Haz tu pregunta' : 'Ask your question space'}</span>
-                <span className="material-symbols-outlined text-base">arrow_forward</span>
-              </Link>
             </div>
           </div>
         </section>
@@ -105,7 +91,7 @@ export default function ContactPage() {
                 <p className="text-sm text-slate-600 max-w-md mx-auto">
                   {lang === 'es'
                     ? 'Gracias por comunicarse con la Red HTLV. La coordinación general en la Universidad Peruana Cayetano Heredia responderá a su correo a la brevedad.'
-                    : 'Thank you for contacting Red HTLV. The general coordination at Universidad Peruana Cayetano Heredia will respond shortly.'}
+                    : 'Thank you for contacting the International HTLV Research & Innovation Network. The general coordination at Universidad Peruana Cayetano Heredia will respond shortly.'}
                 </p>
                 <button 
                   onClick={() => setSubmitted(false)}
@@ -180,9 +166,23 @@ export default function ContactPage() {
                       className="mt-1 h-4 w-4 rounded border-slate-300 text-[#003B49] focus:ring-[#087E8B] cursor-pointer"
                     />
                     <span className="text-xs text-slate-600 leading-normal">
-                      {lang === 'es'
-                        ? 'Autorizo el tratamiento de mis datos de contacto exclusivamente para fines de coordinación institucional.'
-                        : 'I authorize processing of contact data exclusively for institutional coordination.'}
+                      {lang === 'es' ? (
+                        <>
+                          He leído y acepto la{' '}
+                          <Link href="/privacidad" className="text-[#087E8B] font-semibold underline hover:text-[#003B49]">
+                            Política de Privacidad (Ley N° 29733)
+                          </Link>{' '}
+                          y autorizo el tratamiento de mis datos de contacto para atender mi solicitud institucional.
+                        </>
+                      ) : (
+                        <>
+                          I have read and accept the{' '}
+                          <Link href="/privacidad" className="text-[#087E8B] font-semibold underline hover:text-[#003B49]">
+                            Privacy Policy (Law N° 29733)
+                          </Link>{' '}
+                          and authorize processing of my contact data to respond to my institutional request.
+                        </>
+                      )}
                     </span>
                   </label>
                 </div>
@@ -192,7 +192,7 @@ export default function ContactPage() {
                   className="bg-[#003B49] hover:bg-[#087E8B] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5A400] text-white font-semibold py-2.5 px-8 rounded-lg transition-colors shadow-sm text-sm cursor-pointer disabled:opacity-50" 
                   type="submit"
                 >
-                  {loading ? '...' : (lang === 'es' ? 'Enviar Solicitud' : 'Submit Request')}
+                  {loading ? '...' : (lang === 'es' ? 'Enviar mensaje' : 'Send message')}
                 </button>
               </form>
             )}
@@ -231,6 +231,35 @@ export default function ContactPage() {
           </div>
 
         </div>
+
+        {/* Sección accesible de Orientación para Pacientes y Familiares debajo del contacto institucional */}
+        <section className="mt-12 bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-2 max-w-3xl">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#A10D3A]/10 text-[#A10D3A] text-xs font-bold uppercase tracking-wide">
+              <span className="material-symbols-outlined text-sm">support_agent</span>
+              <span>{lang === 'es' ? 'Pacientes y Familiares' : 'Patients & Families'}</span>
+            </div>
+            <h2 className="text-xl sm:text-2xl font-bold text-[#003B49]">
+              {lang === 'es'
+                ? 'Orientación e información sobre HTLV (IMTAvH – UPCH)'
+                : 'HTLV Information & Guidance (IMTAvH – UPCH)'}
+            </h2>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              {lang === 'es'
+                ? 'Si eres paciente o familiar y tienes dudas generales sobre el HTLV, utiliza nuestro canal de orientación informativa atendido por el equipo de la Red en el IMTAvH – UPCH (plazo estimado: 3 a 5 días hábiles). Este espacio no es una consulta médica ni atiende emergencias; por favor no envíes DNI, resultados de laboratorio ni historia clínica.'
+                : 'If you are a patient or family member with general questions about HTLV, use our informational guidance channel staffed by the Network team at IMTAvH – UPCH (estimated response: 3 to 5 business days). This service is not a medical consultation and does not handle emergencies; please do not send ID numbers, lab results, or medical records.'}
+            </p>
+          </div>
+          <div className="shrink-0">
+            <Link
+              href="/pacientes/orientacion"
+              className="inline-flex items-center gap-2 bg-[#A10D3A] hover:bg-[#850a2f] text-white font-bold px-6 py-3 rounded-lg text-sm transition-colors shadow-sm"
+            >
+              <span>{lang === 'es' ? 'Ir a Orientación sobre HTLV' : 'Go to HTLV Guidance'}</span>
+              <span className="material-symbols-outlined text-base">arrow_forward</span>
+            </Link>
+          </div>
+        </section>
 
       </div>
     </main>

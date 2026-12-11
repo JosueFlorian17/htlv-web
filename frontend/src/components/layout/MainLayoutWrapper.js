@@ -2,6 +2,7 @@
 
 import Footer from './Footer';
 import InstitutionsCarousel from './InstitutionsCarousel';
+import WhatsAppWidget from '../common/WhatsAppWidget';
 
 export default function MainLayoutWrapper({ children }) {
   return (
@@ -11,6 +12,7 @@ export default function MainLayoutWrapper({ children }) {
       </div>
       <InstitutionsCarousel />
       <Footer />
+      <WhatsAppWidget />
     </div>
   );
 }

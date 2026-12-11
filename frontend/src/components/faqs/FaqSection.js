@@ -4,6 +4,28 @@ import { useState, useMemo } from 'react';
 import { FAQ_SECTIONS, getLocalizedFaqs } from '../../data/faqsData';
 import { filterFaqsSemantically } from '../../utils/semanticFaqSearch';
 
+function renderFaqAnswerWithLinks(text) {
+  if (!text) return null;
+  const urlRegex = /(https?:\/\/[^\s]+)/g;
+  const parts = text.split(urlRegex);
+  return parts.map((part, idx) => {
+    if (/^https?:\/\//.test(part)) {
+      return (
+        <a
+          key={idx}
+          href={part}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#087E8B] font-semibold underline hover:text-[#003B49] break-all"
+        >
+          {part}
+        </a>
+      );
+    }
+    return <span key={idx}>{part}</span>;
+  });
+}
+
 export default function FaqSection({ lang = 'es' }) {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedSection, setSelectedSection] = useState('all');
@@ -319,7 +341,7 @@ export default function FaqSection({ lang = 'es' }) {
                           {isOpen && (
                             <div className="pt-3 pb-2 space-y-3 animate-fadeIn">
                               <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal whitespace-pre-line">
-                                {faq.a}
+                                {renderFaqAnswerWithLinks(faq.a)}
                               </p>
                               <div className="pt-2 border-t border-slate-100 flex items-start gap-2 text-[11px] sm:text-xs text-slate-500 italic">
                                 <span className="material-symbols-outlined text-[14px] text-[#087E8B] shrink-0 mt-0.5">info</span>

@@ -13,12 +13,12 @@ function ProfesionalesContent() {
   const tabFromUrl = searchParams.get('tab');
 
   const [activeTab, setActiveTab] = useState(
-    tabFromUrl && ['recursos', 'webinars', 'cursos'].includes(tabFromUrl) ? tabFromUrl : 'recursos'
+    tabFromUrl && ['recursos', 'webinars', 'presentaciones', 'cursos'].includes(tabFromUrl) ? (tabFromUrl === 'presentaciones' ? 'webinars' : tabFromUrl) : 'webinars'
   );
 
   useEffect(() => {
-    if (tabFromUrl && ['recursos', 'webinars', 'cursos'].includes(tabFromUrl)) {
-      setActiveTab(tabFromUrl);
+    if (tabFromUrl && ['recursos', 'webinars', 'presentaciones', 'cursos'].includes(tabFromUrl)) {
+      setActiveTab(tabFromUrl === 'presentaciones' ? 'webinars' : tabFromUrl);
     }
   }, [tabFromUrl]);
 
@@ -151,12 +151,12 @@ function ProfesionalesContent() {
       image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1000&q=80",
       coordinator: {
         name: lang === "es" ? "Dra. Elsa González" : "Dr. Elsa González",
-        role: lang === 'es' ? "Coordinadora Científica Red HTLV • IMTAvH - UPCH" : "Scientific Coordinator Red HTLV • IMTAvH - UPCH",
+        role: lang === 'es' ? "Coordinadora Científica Red HTLV • IMTAvH - UPCH" : "Scientific Coordinator • International HTLV Research & Innovation Network",
         image: "https://images.unsplash.com/photo-1594824813580-c081e7d8d697?auto=format&fit=crop&w=400&q=80"
       },
       intro: lang === 'es'
         ? "La Red Internacional de Investigación e Innovación en HTLV (Red HTLV), con el objetivo de promover el desarrollo de capacidades en materia de investigación y diagnóstico clínico de la región en diferentes niveles, desarrollará su curso corto sobre Abordaje Clínico Integral del HTLV."
-        : "The International HTLV Research & Innovation Network (Red HTLV), aimed at strengthening clinical and diagnostic capacity across the region, presents its short course on Comprehensive HTLV Management.",
+        : "The International HTLV Research & Innovation Network, aimed at strengthening clinical and diagnostic capacity across the region, presents its short course on Comprehensive HTLV Management.",
       description: lang === 'es'
         ? "Formación especializada en bases biológicas, protocolos de tamizaje serológico, confirmación diagnóstica y manejo interdisciplinario de patologías asociadas al HTLV-1 y HTLV-2."
         : "Specialized training in biological fundamentals, serological screening protocols, diagnostic confirmation, and interdisciplinary management of HTLV-1/2 associated diseases.",
@@ -164,7 +164,7 @@ function ProfesionalesContent() {
         lang === 'es' ? "100% Virtual y flexible." : "100% Online and flexible.",
         lang === 'es' ? "El presente curso brindará acceso a un aula virtual con 4 plenarias con especialistas y material complementario de lectura." : "Provides access to a virtual classroom with 4 master plenaries and comprehensive reading materials.",
         lang === 'es' ? "El participante podrá llevar la cursada al ritmo de su preferencia." : "Participants can complete modules at their own pace.",
-        lang === 'es' ? "El participante tomará un breve cuestionario virtual para conseguir la constancia de certificación a nombre de la Red HTLV." : "Participants will complete a short online assessment to earn an official certificate issued by Red HTLV.",
+        lang === 'es' ? "El participante tomará un breve cuestionario virtual para conseguir la constancia de certificación a nombre de la Red HTLV." : "Participants will complete a short online assessment to earn an official certificate issued by the International HTLV Research & Innovation Network.",
         lang === 'es' ? "Entrega de constancias: Al culminar los módulos y aprobar la evaluación." : "Certificate issuance: Upon module completion and evaluation approval."
       ]
     },
@@ -181,12 +181,12 @@ function ProfesionalesContent() {
       image: "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1000&q=80",
       coordinator: {
         name: "Prof. Graham P. Taylor",
-        role: lang === 'es' ? "Vicepresidente Red HTLV • Imperial College London" : "Vice President Red HTLV • Imperial College London",
+        role: lang === 'es' ? "Vicepresidente Red HTLV • Imperial College London" : "Vice President • International HTLV Research & Innovation Network",
         image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
       },
       intro: lang === 'es'
         ? "La Red HTLV, con el objetivo de elevar los estándares de aseguramiento de calidad analítica en retrovirología humana, impartirá su taller especializado en estandarización de PCR en tiempo real para HTLV-1/2."
-        : "The HTLV Network, aiming to elevate analytical quality standards in human retrovirology, hosts its specialized hands-on workshop on real-time PCR standardization.",
+        : "The International HTLV Research & Innovation Network, aiming to elevate analytical quality standards in human retrovirology, hosts its specialized hands-on workshop on real-time PCR standardization.",
       description: lang === 'es'
         ? "Capacitación práctica en extracción de ácidos nucleicos, diseño y validación de partidores para qPCR proviral, cálculo de copias por célula y control de calidad analítica inter-laboratorios."
         : "Hands-on training in nucleic acid extraction, qPCR assay design and validation for proviral load, cell copy calculation, and analytical quality control.",
@@ -206,20 +206,18 @@ function ProfesionalesContent() {
   };
 
   const tabs = [
-    { id: 'recursos', label: lang === 'es' ? 'Guías clínicas' : 'Clinical Guidelines' },
-    { id: 'webinars', label: lang === 'es' ? 'Webinars' : 'Webinars' },
-    { id: 'cursos', label: lang === 'es' ? 'Cursos' : 'Courses' }
+    { id: 'webinars', label: lang === 'es' ? 'Presentaciones y difusión' : 'Presentations & Outreach' }
   ];
 
   return (
     <main className="w-full bg-[#f8fafc] min-h-[calc(100vh-80px)] py-8 sm:py-12 text-slate-900 flex flex-col justify-between">
       <div className="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8">
 
-        {/* Cabecera con Pestañas Horizontales */}
+        {/* Cabecera con Pestañas Horizontales (secciones sin contenido ocultadas del menú) */}
         <div className="pb-6 mb-8 border-b-2 border-[#003B49]/15 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <h1 className="text-2xl sm:text-3xl font-bold text-[#003B49] tracking-tight">
             {activeTab === 'recursos' && (lang === 'es' ? 'Guías clínicas' : 'Clinical Guidelines')}
-            {activeTab === 'webinars' && (lang === 'es' ? 'Webinars' : 'Webinars')}
+            {activeTab === 'webinars' && (lang === 'es' ? 'Presentaciones y difusión' : 'Presentations & Outreach')}
             {activeTab === 'cursos' && (lang === 'es' ? 'Cursos' : 'Courses')}
           </h1>
 
@@ -251,19 +249,19 @@ function ProfesionalesContent() {
           </div>
         )}
 
-        {/* 2. WEBINARS */}
+        {/* 2. PRESENTACIONES Y DIFUSIÓN */}
         {activeTab === 'webinars' && (
           <div className="space-y-6 animate-fadeIn max-w-5xl mx-auto">
 
             {/* Introducción de la sección */}
             <div className="text-center max-w-3xl mx-auto space-y-2 pb-2">
               <h2 className="text-xl sm:text-2xl font-bold text-[#003B49]">
-                {lang === 'es' ? 'Webinars' : 'Webinars'}
+                {lang === 'es' ? 'Presentaciones, webinars y difusión científica' : 'Presentations, Webinars & Scientific Outreach'}
               </h2>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
                 {lang === 'es'
-                  ? 'Webinars para informar y compartir conocimientos y experiencias sobre el HTLV, con la participación de especialistas, profesionales de salud, pacientes y organizaciones nacionales e internacionales.'
-                  : 'Webinars to inform and share knowledge and experiences about HTLV, with the participation of specialists, healthcare professionals, patients, and national and international organizations.'}
+                  ? 'Espacios de difusión científica, webinars y presentaciones nacionales e internacionales (como pósteres y revisiones) sobre el HTLV, con la participación de especialistas, profesionales de salud, pacientes y organizaciones.'
+                  : 'Scientific outreach events, webinars, and national and international presentations (including posters and systematic reviews) on HTLV, with specialists, health professionals, patients, and organizations.'}
               </p>
             </div>
 
@@ -366,7 +364,7 @@ function ProfesionalesContent() {
                   <div className="flex items-start justify-between gap-4 pb-4 border-b border-slate-100">
                     <div>
                       <span className="text-xs font-bold text-[#A10D3A] tracking-wider uppercase block mb-1">
-                        {lang === 'es' ? 'Detalles del Webinar' : 'Webinar Details'}
+                        {lang === 'es' ? 'Detalles de la Presentación' : 'Presentation Details'}
                       </span>
                       <h3 className="text-lg sm:text-xl font-bold text-[#003B49] leading-snug">
                         {selectedWebinar.title}

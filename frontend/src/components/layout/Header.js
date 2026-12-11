@@ -7,18 +7,13 @@ import { useLanguage } from '../../context/LanguageContext';
 
 export default function Header() {
     const pathname = usePathname();
-    const { lang, setLang, t } = useLanguage();
+    const { lang, setLang } = useLanguage();
     const [isScrolled, setIsScrolled] = useState(false);
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-    const [activeDropdown, setActiveDropdown] = useState(null);
 
     useEffect(() => {
         const handleScroll = () => {
-            if (window.scrollY > 20) {
-                setIsScrolled(true);
-            } else {
-                setIsScrolled(false);
-            }
+            setIsScrolled(window.scrollY > 20);
         };
         window.addEventListener('scroll', handleScroll);
         return () => window.removeEventListener('scroll', handleScroll);
@@ -27,64 +22,60 @@ export default function Header() {
     // Cerrar menú móvil al cambiar de ruta
     useEffect(() => {
         setIsMobileMenuOpen(false);
-        setActiveDropdown(null);
     }, [pathname]);
 
     const isActive = (path) => {
         return pathname === path || pathname.startsWith(path + '/');
     };
 
-    // Estructura acordada
+    // Estructura de navegación depurada (sin secciones vacías "Estamos trabajando en esto")
     const menuStructure = [
         {
             title: lang === 'es' ? 'Acerca de la Red' : 'About the Network',
-            href: '/about?tab=quienes-somos',
+            href: '/about',
             basePath: '/about',
             items: [
-                { label: lang === 'es' ? '¿Quiénes somos?' : 'Who are we?', href: '/about?tab=quienes-somos' },
-                { label: lang === 'es' ? 'Objetivos' : 'Objectives', href: '/about?tab=objetivos' },
-                { label: lang === 'es' ? 'Estructura y gobernanza' : 'Structure and governance', href: '/about?tab=estructura' },
-                { label: lang === 'es' ? 'Instituciones miembros' : 'Member institutions', href: '/about?tab=miembros' },
-                { label: lang === 'es' ? 'Financiamiento' : 'Funding', href: '/about?tab=financiamiento' }
+                { label: lang === 'es' ? '¿Quiénes somos?' : 'Who we are', href: '/about' },
+                { label: lang === 'es' ? 'Objetivos' : 'Objectives', href: '/about/objetivos' },
+                { label: lang === 'es' ? 'Estructura y gobernanza' : 'Structure and governance', href: '/about/estructura' },
+                { label: lang === 'es' ? 'Instituciones miembros' : 'Member institutions', href: '/about/miembros' },
+                { label: lang === 'es' ? 'Financiamiento' : 'Funding', href: '/about/financiamiento' }
             ]
         },
         {
             title: 'HTLV',
-            href: '/htlv?tab=que-es',
+            href: '/htlv',
             basePath: '/htlv',
             items: [
-                { label: lang === 'es' ? '¿Qué es el HTLV?' : 'What is HTLV?', href: '/htlv?tab=que-es' },
-                { label: lang === 'es' ? 'Preguntas frecuentes' : 'Frequently Asked Questions', href: '/htlv?tab=faqs' }
+                { label: lang === 'es' ? '¿Qué es el HTLV?' : 'What is HTLV?', href: '/htlv' },
+                { label: lang === 'es' ? 'Preguntas frecuentes' : 'Frequently Asked Questions', href: '/htlv/preguntas-frecuentes' }
             ]
         },
         {
             title: lang === 'es' ? 'Proyectos' : 'Projects',
-            href: '/proyectos?tab=investigacion',
+            href: '/proyectos',
             basePath: '/proyectos',
             items: [
-                { label: lang === 'es' ? 'Proyectos de investigación' : 'Research projects', href: '/proyectos?tab=investigacion' },
-                { label: lang === 'es' ? 'Resultados y avances' : 'Results and breakthroughs', href: '/proyectos?tab=avances' },
-                { label: lang === 'es' ? 'Oportunidades' : 'Opportunities', href: '/proyectos?tab=tesistas' }
+                { label: lang === 'es' ? 'Proyectos de investigación' : 'Research projects', href: '/proyectos' },
+                { label: lang === 'es' ? 'Premios y reconocimientos' : 'Awards and recognitions', href: '/proyectos/premios' },
+                { label: lang === 'es' ? 'Proyectos de Tesis' : 'Thesis Projects', href: '/proyectos/tesis' }
             ]
         },
         {
             title: lang === 'es' ? 'Profesionales de la salud' : 'Health Professionals',
-            href: '/profesionales?tab=recursos',
+            href: '/profesionales',
             basePath: '/profesionales',
             items: [
-                { label: lang === 'es' ? 'Guías clínicas internacionales' : 'International clinical guidelines', href: '/profesionales?tab=recursos' },
-                { label: lang === 'es' ? 'Webinars' : 'Webinars', href: '/profesionales?tab=webinars' },
-                { label: lang === 'es' ? 'Cursos' : 'Courses', href: '/profesionales?tab=cursos' }
+                { label: lang === 'es' ? 'Presentaciones y difusión' : 'Presentations & Outreach', href: '/profesionales' }
             ]
         },
         {
             title: lang === 'es' ? 'Pacientes' : 'Patients',
-            href: '/pacientes?tab=faqs',
+            href: '/pacientes',
             basePath: '/pacientes',
             items: [
-                { label: lang === 'es' ? 'Preguntas frecuentes' : 'Frequently Asked Questions', href: '/pacientes?tab=faqs' },
-                { label: lang === 'es' ? 'Recursos de apoyo' : 'Support resources', href: '/pacientes?tab=recursos' },
-                { label: lang === 'es' ? 'Haz tu pregunta' : 'Ask your question', href: '/pacientes?tab=haz-tu-pregunta' }
+                { label: lang === 'es' ? 'Preguntas frecuentes' : 'Frequently Asked Questions', href: '/pacientes' },
+                { label: lang === 'es' ? 'Haz tu pregunta' : 'Ask your question', href: '/pacientes/orientacion' }
             ]
         },
         {
@@ -102,31 +93,31 @@ export default function Header() {
     ];
 
     return (
-        <header className={`fixed top-0 left-0 right-0 h-24 sm:h-28 md:h-32 w-full z-50 transition-all duration-200 ${
+        <header className={`fixed top-0 left-0 right-0 h-20 sm:h-24 w-full z-50 transition-all duration-200 ${
             isScrolled 
                 ? 'bg-[#001D2C] shadow-xl border-b border-white/10' 
                 : 'bg-[#002538] border-b border-white/10'
         }`}>
-            <div className="w-full h-full flex items-center justify-between">
+            <div className="w-full h-full flex items-center justify-between gap-2">
                 
-                {/* Logo Principal Oficial (Bloque de fondo blanco con mínimo padding para aprovechar todo el espacio) */}
+                {/* Logo Principal Oficial: ancho acotado para evitar solapamiento en 1280px–1536px */}
                 <Link 
                     href="/" 
-                    className="h-full bg-white px-1 sm:px-1.5 flex items-center justify-center shrink-0 border-r border-[#CBD5E1] shadow-xs hover:bg-slate-50 transition-colors py-0.5" 
+                    className="h-full bg-white px-2 sm:px-3 flex items-center justify-center shrink-0 border-r border-[#CBD5E1] shadow-xs hover:bg-slate-50 transition-colors py-1 max-w-[180px] sm:max-w-[215px] min-[1200px]:max-w-[230px] min-[1440px]:max-w-[265px] overflow-hidden" 
                     title={lang === 'es' ? "Ir al Inicio" : "Go to Home"}
                 >
                     <img 
                         src={lang === 'es' ? "/logos/LogoRedHTLV_PNG_ES.png" : "/logos/LogoHTLVNetwork_PNG_EN.png"}
-                        alt={lang === 'es' ? "Logo Oficial Red HTLV" : "Official HTLV Network Logo"}
-                        className="h-[92%] w-auto object-contain max-w-[340px] sm:max-w-[420px] md:max-w-[480px]"
+                        alt={lang === 'es' ? "Logo Oficial Red HTLV" : "Official International HTLV Research & Innovation Network Logo"}
+                        className="h-[88%] w-auto max-w-full object-contain"
                     />
                 </Link>
 
                 {/* Contenedor de Navegación e Idioma a la derecha */}
-                <div className="flex items-center justify-end gap-2 sm:gap-4 lg:gap-5 px-2 sm:px-4 md:px-6 flex-1 min-w-0">
+                <div className="flex items-center justify-end gap-2 lg:gap-3 px-2 sm:px-4 min-[1200px]:px-5 flex-1 min-w-0">
                     
-                    {/* Menú de Escritorio con Desplegables en Hover (visible en 2xl para evitar colapsos o saltos de línea en laptops) */}
-                    <nav className="hidden 2xl:flex items-center gap-1 shrink-0">
+                    {/* Menú de Escritorio (visible desde 1200px sin colisionar con el logo) */}
+                    <nav className="hidden min-[1200px]:flex items-center gap-0.5 min-[1440px]:gap-1 min-w-0">
                         {menuStructure.map((menu, idx) => {
                             const active = isActive(menu.basePath);
                             const hasItems = menu.items && menu.items.length > 0;
@@ -134,29 +125,26 @@ export default function Header() {
                             return (
                                 <div 
                                     key={idx}
-                                    className="relative group py-6"
-                                    onMouseEnter={() => setActiveDropdown(menu.title)}
-                                    onMouseLeave={() => setActiveDropdown(null)}
+                                    className="relative group py-4 shrink-0"
                                 >
-                                    {/* Si tiene opciones múltiples, el botón padre NO es un enlace clickable, solo despliega en hover */}
                                     {hasItems ? (
                                         <button
                                             type="button"
-                                            className={`px-2.5 2xl:px-3 py-2 rounded-lg text-[15px] 2xl:text-[17px] font-semibold transition-colors flex items-center gap-1 cursor-default whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5A400] ${
+                                            className={`px-1.5 min-[1360px]:px-2 min-[1440px]:px-2.5 py-2 rounded-lg text-[12.5px] min-[1360px]:text-[13.5px] min-[1440px]:text-[14.5px] font-semibold transition-colors flex items-center gap-0.5 cursor-default whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5A400] ${
                                                 active 
                                                     ? 'text-[#E5A400] bg-white/10' 
                                                     : 'text-white/90 hover:text-[#E5A400] hover:bg-white/5'
                                             }`}
                                         >
                                             <span className="whitespace-nowrap">{menu.title}</span>
-                                            <span className="material-symbols-outlined text-[17px] transition-transform duration-150 group-hover:rotate-180 text-white/50 group-hover:text-[#E5A400]">
+                                            <span className="material-symbols-outlined text-[15px] transition-transform duration-150 group-hover:rotate-180 text-white/50 group-hover:text-[#E5A400]">
                                                 expand_more
                                             </span>
                                         </button>
                                     ) : (
                                         <Link
                                             href={menu.href}
-                                            className={`px-2.5 2xl:px-3 py-2 rounded-lg text-[15px] 2xl:text-[17px] font-semibold transition-colors flex items-center gap-1 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5A400] ${
+                                            className={`px-1.5 min-[1360px]:px-2 min-[1440px]:px-2.5 py-2 rounded-lg text-[12.5px] min-[1360px]:text-[13.5px] min-[1440px]:text-[14.5px] font-semibold transition-colors flex items-center gap-0.5 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5A400] ${
                                                 active 
                                                     ? 'text-[#E5A400] bg-white/10' 
                                                     : 'text-white/90 hover:text-[#E5A400] hover:bg-white/5'
@@ -166,24 +154,19 @@ export default function Header() {
                                         </Link>
                                     )}
 
-                                    {/* Desplegable al hacer Hover (Solo los elementos internos son clickables) */}
+                                    {/* Desplegable al hacer Hover: sin título redundante repetido */}
                                     {hasItems && (
-                                        <div className="absolute top-[85%] left-0 pt-2 hidden group-hover:block z-50">
-                                            <div className="bg-[#001D2C] rounded-xl shadow-xl border border-white/10 py-2 min-w-[280px] animate-fadeIn">
-                                                <div className="px-4 py-1.5 border-b border-white/10 text-xs font-semibold uppercase tracking-wider text-[#1E9CD7]">
-                                                    {menu.title}
-                                                </div>
-                                                <div className="py-1">
-                                                    {menu.items.map((subItem, sIdx) => (
-                                                        <Link
-                                                            key={sIdx}
-                                                            href={subItem.href}
-                                                            className="block px-4 py-2 text-[15px] font-medium text-white/85 hover:bg-white/10 hover:text-[#E5A400] transition-colors focus-visible:outline-none focus-visible:bg-white/10"
-                                                        >
-                                                            {subItem.label}
-                                                        </Link>
-                                                    ))}
-                                                </div>
+                                        <div className="absolute top-[84%] left-0 pt-2 hidden group-hover:block z-50">
+                                            <div className="bg-[#001D2C] rounded-xl shadow-xl border border-white/10 py-1.5 min-w-[260px] animate-fadeIn">
+                                                {menu.items.map((subItem, sIdx) => (
+                                                    <Link
+                                                        key={sIdx}
+                                                        href={subItem.href}
+                                                        className="block px-4 py-2 text-[14px] font-medium text-white/85 hover:bg-white/10 hover:text-[#E5A400] transition-colors focus-visible:outline-none focus-visible:bg-white/10"
+                                                    >
+                                                        {subItem.label}
+                                                    </Link>
+                                                ))}
                                             </div>
                                         </div>
                                     )}
@@ -192,12 +175,12 @@ export default function Header() {
                         })}
                     </nav>
 
-                    {/* Selector de Idiomas (Solo ES y EN) */}
-                    <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+                    {/* Selector de Idiomas (ES / EN) */}
+                    <div className="flex items-center gap-2 shrink-0">
                         <div className="flex items-center border border-white/20 rounded-full p-0.5 bg-white/5">
                             <button 
                                 onClick={() => setLang('es')}
-                                className={`px-2.5 sm:px-3 py-1 rounded-full text-[13px] sm:text-[14px] font-bold cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5A400] ${
+                                className={`px-2.5 py-1 rounded-full text-[12px] sm:text-[13px] font-bold cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5A400] ${
                                     lang === 'es' ? 'bg-[#E5A400] text-[#002538]' : 'text-white/70 hover:text-white'
                                 }`}
                                 aria-label="Español"
@@ -206,7 +189,7 @@ export default function Header() {
                             </button>
                             <button 
                                 onClick={() => setLang('en')}
-                                className={`px-2.5 sm:px-3 py-1 rounded-full text-[13px] sm:text-[14px] font-bold cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5A400] ${
+                                className={`px-2.5 py-1 rounded-full text-[12px] sm:text-[13px] font-bold cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5A400] ${
                                     lang === 'en' ? 'bg-[#E5A400] text-[#002538]' : 'text-white/70 hover:text-white'
                                 }`}
                                 aria-label="English"
@@ -215,10 +198,10 @@ export default function Header() {
                             </button>
                         </div>
 
-                        {/* Botón Móvil Hamburguesa (visible cuando no está en pantalla extra grande) */}
+                        {/* Botón Móvil Hamburguesa */}
                         <button 
                             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-                            className="2xl:hidden p-2 rounded-lg text-white hover:bg-white/10 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5A400]"
+                            className="min-[1200px]:hidden p-2 rounded-lg text-white hover:bg-white/10 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5A400]"
                             aria-label="Menú"
                         >
                             <span className="material-symbols-outlined text-2xl">
@@ -231,9 +214,9 @@ export default function Header() {
 
             </div>
 
-            {/* Menú Desplegable Móvil y Laptops compactas */}
+            {/* Menú Desplegable Móvil y Tablets */}
             {isMobileMenuOpen && (
-                <div className="2xl:hidden fixed inset-x-0 top-24 sm:top-28 md:top-32 bg-[#002538] border-b border-white/15 shadow-2xl py-6 px-6 z-50 max-h-[calc(100vh-100px)] overflow-y-auto">
+                <div className="min-[1200px]:hidden fixed inset-x-0 top-20 sm:top-24 bg-[#002538] border-b border-white/15 shadow-2xl py-6 px-6 z-50 max-h-[calc(100vh-88px)] overflow-y-auto">
                     <nav className="space-y-4">
                         {menuStructure.map((menu, idx) => (
                             <div key={idx} className="space-y-1">

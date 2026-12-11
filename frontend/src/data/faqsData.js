@@ -153,7 +153,7 @@ export const FAQS_DATA = [
       "en": "What is HTLV-1?"
     },
     "a": {
-      "es": "El HTLV-1 (virus linfotrópico de células T humanas tipo 1) es un retrovirus que infecta principalmente ciertos linfocitos T, un tipo de glóbulo blanco. Es diferente del VIH: ambos pertenecen a la familia de los retrovirus, pero son virus distintos y causan problemas de salud diferentes. En Perú es una infección de importancia para la salud pública. Recuerda que tener el virus no significa que la persona vaya a desarrollar necesariamente una enfermedad.",
+      "es": "El HTLV-1 (virus linfotrópico de células T humanas tipo 1) es un retrovirus que infecta principalmente ciertos linfocitos T, un tipo de glóbulo blanco. Es diferente del VIH: ambos pertenecen a la familia de los retrovirus, pero son virus distintos y causan problemas de salud diferentes. En el Perú es una infección de importancia para la salud pública. Recuerda que tener el virus no significa que la persona vaya a desarrollar necesariamente una enfermedad.",
       "en": "HTLV-1 (human T-cell lymphotropic virus type 1) is a retrovirus that primarily infects certain T lymphocytes, a type of white blood cell. It is different from HIV: both belong to the retrovirus family, but they are different viruses and cause different health problems. In Peru it is an infection of importance for public health. Remember that having the virus does not mean that the person will necessarily develop a disease."
     }
   },
@@ -425,7 +425,7 @@ export const FAQS_DATA = [
       "en": "In which regions are there more people carrying HTLV-1?"
     },
     "a": {
-      "es": "Perú es un país donde el HTLV-1 está presente y se han descrito diferencias de prevalencia entre regiones y grupos poblacionales. No debe asumirse que la distribución es uniforme en todo el territorio. Aún no se tiene evidencia con certeza sobre la región con mayor prevalencia.",
+      "es": "El Perú es un país donde el HTLV-1 está presente y se han descrito diferencias de prevalencia entre regiones y grupos poblacionales. No debe asumirse que la distribución es uniforme en todo el territorio. Aún no se tiene evidencia con certeza sobre la región con mayor prevalencia.",
       "en": "Peru is a country where HTLV-1 is present and differences in prevalence have been described between regions and population groups. It should not be assumed that the distribution is uniform throughout the territory. There is still no certain evidence about the region with the highest prevalence."
     }
   },
@@ -459,7 +459,7 @@ export const FAQS_DATA = [
       "en": "What is World HTLV Day?"
     },
     "a": {
-      "es": "El Día Mundial del HTLV se conmemora el 10 de noviembre para aumentar el conocimiento sobre el virus, reducir el estigma y promover acciones de prevención, diagnóstico, atención e investigación. En Perú, puede ser una oportunidad para difundir información clara sobre las vías de transmisión, el significado de ser portador y la importancia de la orientación sanitaria. La campaña debe evitar presentar la infección como sinónimo de enfermedad.",
+      "es": "El Día Mundial del HTLV se conmemora el 10 de noviembre para aumentar el conocimiento sobre el virus, reducir el estigma y promover acciones de prevención, diagnóstico, atención e investigación. En el Perú, puede ser una oportunidad para difundir información clara sobre las vías de transmisión, el significado de ser portador y la importancia de la orientación sanitaria. La campaña debe evitar presentar la infección como sinónimo de enfermedad.",
       "en": "World HTLV Day is commemorated on November 10 to increase knowledge about the virus, reduce stigma and promote prevention, diagnosis, care and research actions. In Peru, it can be an opportunity to disseminate clear information about transmission routes, the meaning of being a carrier and the importance of health guidance. The campaign must avoid presenting infection as synonymous with disease."
     }
   },
@@ -561,8 +561,8 @@ export const FAQS_DATA = [
       "en": "Where can you get tested for HTLV-1 infection?"
     },
     "a": {
-      "es": "La disponibilidad puede variar entre establecimientos del MINSA, EsSalud, servicios privados y laboratorios de referencia. Consulta en tu centro de salud u hospital si realizan la prueba de anticuerpos y si cuenta con alguna prueba confirmatoria si el resultado es positivo. Siempre consulta con tu médico para que determine la ruta de evaluación apropiada.",
-      "en": "Availability may vary between MINSA establishments, EsSalud, private services and reference laboratories. Check with your health center or hospital if they perform the antibody test and if they have any confirmatory test if the result is positive. Always consult with your doctor to determine the appropriate evaluation route."
+      "es": "La disponibilidad puede variar entre establecimientos del MINSA, EsSalud, servicios privados y laboratorios de referencia. Consulta en tu centro de salud u hospital si realizan la prueba de anticuerpos y si cuentan con alguna prueba confirmatoria si el resultado es positivo. También puedes consultar información del laboratorio de referencia en https://tropicaleslab.cayetano.edu.pe y conversar siempre con tu médico para que determine la ruta de evaluación apropiada.",
+      "en": "Availability may vary between MINSA establishments, EsSalud, private services, and reference laboratories. Check with your health center or hospital if they perform the antibody test and confirmatory testing if the result is positive. You can also check reference laboratory information at https://tropicaleslab.cayetano.edu.pe and always consult with your doctor to determine the appropriate evaluation pathway."
     }
   },
   {
@@ -595,7 +595,7 @@ export const FAQS_DATA = [
       "en": "Can you tell if a person has HTLV-1 by donating blood?"
     },
     "a": {
-      "es": "Sí. En Perú, toda la sangre donada se analiza para detectar HTLV-1/2 y otras infecciones que podrían transmitirse mediante una transfusión. Sin embargo, donar sangre no es una forma de hacerse una prueba para saber si tienes HTLV-1. Si deseas conocer tu estado de infección, debes acudir a un establecimiento de salud o laboratorio y solicitar la prueba correspondiente.\n\nSi recibes una notificación por un resultado reactivo después de donar sangre, debes acudir al servicio indicado para realizar las pruebas adicionales que permitan confirmar el resultado.",
+      "es": "Sí. En el Perú, toda la sangre donada se analiza para detectar HTLV-1/2 y otras infecciones que podrían transmitirse mediante una transfusión. Sin embargo, donar sangre no es una forma de hacerse una prueba para saber si tienes HTLV-1. Si deseas conocer tu estado de infección, debes acudir a un establecimiento de salud o laboratorio y solicitar la prueba correspondiente.\n\nSi recibes una notificación por un resultado reactivo después de donar sangre, debes acudir al servicio indicado para realizar las pruebas adicionales que permitan confirmar el resultado.",
       "en": "Yes. In Peru, all donated blood is tested for HTLV-1/2 and other infections that could be transmitted through transfusion. However, donating blood is not a way to get tested for HTLV-1. If you want to know your infection status, you must go to a health facility or laboratory and request the corresponding test.\n\nIf you receive a notification for a reactive result after donating blood, you should go to the indicated service to perform additional tests to confirm the result."
     }
   },
@@ -659,12 +659,12 @@ export const FAQS_DATA = [
       "en": "Testing During Prenatal Care"
     },
     "q": {
-      "es": "¿En qué momento del embarazo debo realizarme la prueba de diágnostico para HTLV-1?",
+      "es": "¿En qué momento del embarazo debo realizarme la prueba de diagnóstico para HTLV-1?",
       "en": "At what point in pregnancy should I take the diagnostic test for HTLV-1?"
     },
     "a": {
-      "es": "Se recomienda realizar la prueba para HTLV-1 lo antes posible, preferentemente durante la primera consulta prenatal. Si existe la posibilidad de que hayas estado expuesta al virus durante el embarazo, tu médico puede indicar una nueva prueba más adelante.\n\nConsulta con tu obstetra para saber si necesitas realizarte esta prueba y recibir orientación durante tu embarazo.",
-      "en": "It is recommended to test for HTLV-1 as soon as possible, preferably during the first prenatal visit. If there's a chance you were exposed to the virus during pregnancy, your doctor may order retesting later.\n\nConsult your obstetrician to find out if you need to have this test and receive guidance during your pregnancy."
+      "es": "Se recomienda realizar la prueba para HTLV-1 lo antes posible, preferentemente durante la primera consulta prenatal. Si existe la posibilidad de que hayas estado expuesta al virus durante el embarazo, tu médico puede indicar una nueva prueba más adelante.\n\nConsulta con tu médico tratante o especialista en control prenatal para saber si necesitas realizarte esta prueba y recibir orientación durante tu embarazo.",
+      "en": "It is recommended to test for HTLV-1 as soon as possible, preferably during the first prenatal visit. If there's a chance you were exposed to the virus during pregnancy, your doctor may order retesting later.\n\nConsult your treating physician or prenatal care specialist to find out if you need to have this test and receive guidance during your pregnancy."
     }
   },
   {
@@ -693,12 +693,12 @@ export const FAQS_DATA = [
       "en": "Testing During Prenatal Care"
     },
     "q": {
-      "es": "Me han informado de que tengo HTLV-1. ¿Debería hablarlo con mi esposo?",
-      "en": "I have been informed that I have HTLV-1. Should I talk to my husband about it?"
+      "es": "Me han informado de que tengo HTLV-1. ¿Debería hablarlo con mi pareja?",
+      "en": "I have been informed that I have HTLV-1. Should I talk to my partner about it?"
     },
     "a": {
-      "es": "Hablar sobre el diagnóstico de HTLV-1 con tu esposo o pareja puede ser importante para que ambos conozcan la infección y puedan cuidar su salud. También pueden conversar con un profesional de salud para resolver sus dudas y saber si tu pareja necesita realizarse la prueba de HTLV-1.\n\nRecuerda que puedes recibir orientación para hablar sobre el tema y que tu diagnóstico debe ser tratado de manera confidencial. Es importante que te sientas segura y acompañada al tomar esta decisión.",
-      "en": "Talking about the HTLV-1 diagnosis with your husband or partner can be important so that you both know about the infection and can take care of your health. You can also talk to a health professional to resolve your questions and find out if your partner needs to be tested for HTLV-1.\n\nRemember that you can receive guidance to talk about the issue and that your diagnosis should be treated confidentially. It is important that you feel safe and accompanied when making this decision."
+      "es": "Hablar sobre el diagnóstico de HTLV-1 con tu pareja puede ser importante para que ambos conozcan la infección y puedan cuidar su salud. También pueden conversar con un profesional de salud para resolver sus dudas y saber si tu pareja necesita realizarse la prueba de HTLV-1.\n\nRecuerda que puedes recibir orientación para hablar sobre el tema y que tu diagnóstico debe ser tratado de manera confidencial. Es importante que te sientas segura y acompañada al tomar esta decisión.",
+      "en": "Talking about the HTLV-1 diagnosis with your partner can be important so that you both know about the infection and can take care of your health. You can also talk to a health professional to resolve your questions and find out if your partner needs to be tested for HTLV-1.\n\nRemember that you can receive guidance to talk about the issue and that your diagnosis should be treated confidentially. It is important that you feel safe and accompanied when making this decision."
     }
   },
   {
@@ -714,7 +714,7 @@ export const FAQS_DATA = [
       "en": "I was tested for HTLV-1 antibodies in my previous pregnancy. Do I have to repeat it in a new pregnancy?"
     },
     "a": {
-      "es": "Depende del resultado de tu prueba anterior. Si fue negativa, puede ser necesario repetirla si desde entonces has podido estar expuesta al virus. Si el resultado fue positivo y se confirmó la infección, generalmente no necesitas repetirla, porque el virus permanece en el organismo.\n\nConsulta con tu médico tratante u obstetra para que revise tu resultado anterior y te indique si necesitas una nueva prueba durante este embarazo.",
+      "es": "Depende del resultado de tu prueba anterior. Si fue negativa, puede ser necesario repetirla si desde entonces has podido estar expuesta al virus. Si el resultado fue positivo y se confirmó la infección, generalmente no necesitas repetirla, porque el virus permanece en el organismo.\n\nConsulta con tu médico tratante para que revise tu resultado anterior y te indique si necesitas una nueva prueba durante este embarazo.",
       "en": "It depends on the result of your previous test. If it was negative, it may be necessary to repeat it if you have since been exposed to the virus. If the result was positive and the infection was confirmed, you generally do not need to repeat it, because the virus remains in the body.\n\nConsult your treating doctor or obstetrician to review your previous result and tell you if you need a new test during this pregnancy."
     }
   },
@@ -795,8 +795,8 @@ export const FAQS_DATA = [
       "en": "Transmission and Infection"
     },
     "q": {
-      "es": "¿Puedo haber transmitido HTLV-1 a mi esposo o esposa?",
-      "en": "Could I have transmitted HTLV-1 to my husband or wife?"
+      "es": "¿Puedo haber transmitido HTLV-1 a mi pareja?",
+      "en": "Could I have transmitted HTLV-1 to my partner?"
     },
     "a": {
       "es": "El HTLV-1 puede transmitirse a través de las relaciones sexuales sin preservativo, pero esto no significa que tu pareja necesariamente se haya infectado. El riesgo puede aumentar cuando se mantienen relaciones sexuales sin protección durante un período prolongado. La transmisión parece ser más frecuente de hombre a mujer, aunque puede ocurrir en ambas direcciones.\n\nSi tienes HTLV-1, es importante que tu pareja reciba orientación médica y pueda realizarse una prueba para saber si también tiene el virus. Mientras tanto, el uso de preservativo ayuda a reducir el riesgo de transmisión.",
@@ -850,7 +850,7 @@ export const FAQS_DATA = [
       "en": "What is blood transfusion infection?"
     },
     "a": {
-      "es": "El HTLV-1 puede transmitirse cuando una persona recibe una transfusión de sangre que contiene células infectadas por el virus. En Perú, todas las donaciones de sangre pasan por pruebas para detectar HTLV-1/2 antes de ser utilizadas desde 1997, lo que ayuda a prevenir la transmisión. \n\nSi recibiste una transfusión hace muchos años o en otro país, consulta con tu médico para evaluar si necesitas realizarte una prueba de HTLV-1.",
+      "es": "El HTLV-1 puede transmitirse cuando una persona recibe una transfusión de sangre que contiene células infectadas por el virus. En el Perú, todas las donaciones de sangre pasan por pruebas para detectar HTLV-1/2 antes de ser utilizadas desde 1997, lo que ayuda a prevenir la transmisión. \n\nSi recibiste una transfusión hace muchos años o en otro país, consulta con tu médico para evaluar si necesitas realizarte una prueba de HTLV-1.",
       "en": "HTLV-1 can be transmitted when a person receives a blood transfusion containing cells infected by the virus. In Peru, all blood donations are tested for HTLV-1/2 before being used since 1997, which helps prevent transmission.\n\nIf you received a transfusion many years ago or in another country, talk to your doctor to see if you need to get tested for HTLV-1."
     }
   },
@@ -1118,8 +1118,8 @@ export const FAQS_DATA = [
       "en": "Mother-to-Child Transmission Prevention"
     },
     "q": {
-      "es": "Si también existe la posibilidad de infección intrauterina o durante el parto, ¿no sería aceptable dar leche materna?",
-      "en": "If there is also the possibility of infection in utero or during childbirth, wouldn't it be acceptable to give breast milk?"
+      "es": "Si también existe la posibilidad de infección intrauterina o durante el parto, ¿sería aceptable dar leche materna?",
+      "en": "If there is also the possibility of infection in utero or during childbirth, would it be acceptable to give breast milk?"
     },
     "a": {
       "es": "Aunque se han descrito otras formas de transmisión durante el embarazo o el parto, estas son mucho menos frecuentes y no se han estudiado lo suficiente.  \n\nLa lactancia materna sigue siendo la principal vía por la que el HTLV-1 puede pasar de la madre al bebé. Por eso, la posibilidad de transmisión durante el embarazo o el parto no elimina el riesgo asociado a la lactancia. Conversa con tu equipo de salud para conocer las opciones de alimentación más adecuadas para ti y tu bebé.",
@@ -1696,8 +1696,8 @@ export const FAQS_DATA = [
       "en": "Children of Carriers"
     },
     "q": {
-      "es": "¿Debo tener alguna precaución especial con un niño nacido de una gestante portadora de HTLV-1?",
-      "en": "Should I take any special precautions with a child born to a pregnant woman who is a carrier of HTLV-1?"
+      "es": "¿Debo tener alguna precaución especial con mi hijo si soy una gestante portadora de HTLV-1?",
+      "en": "Should I take any special precautions with my child if I am a pregnant HTLV-1 carrier?"
     },
     "a": {
       "es": "Tu hijo puede realizar sus actividades habituales y no necesita estar aislado. Es importante que su pediatra conozca tus antecedentes para evaluar si necesita algún seguimiento. Tener HTLV-1 en la familia no es motivo para limitar el contacto ni las actividades del niño. Cualquier control específico debe ser definido por pediatría según la exposición y la edad.",
@@ -1734,8 +1734,8 @@ export const FAQS_DATA = [
       "en": "When can I know if my child has been infected?"
     },
     "a": {
-      "es": "Depende de la edad de tu hijo y del tipo de prueba disponible. Las pruebas de anticuerpos realizadas demasiado pronto pueden ser difíciles de interpretar porque todavía pueden detectarse anticuerpos que recibió durante el embarazo. El pediatra o especialista te indicará cuándo es conveniente realizar la prueba.",
-      "en": "It depends on your child's age and the type of test available. Antibody tests done too early can be difficult to interpret because antibodies you received during pregnancy may still be detected. The pediatrician or specialist will tell you when it is convenient to perform the test."
+      "es": "Depende de la edad de tu hijo y del tipo de prueba disponible. De manera orientativa, suele sugerirse esperar hasta alrededor de los 2 a 3 años de edad para evaluar anticuerpos, ya que las pruebas realizadas demasiado pronto pueden ser difíciles de interpretar porque todavía pueden detectarse anticuerpos maternos recibidos durante el embarazo. Sin embargo, conversa siempre con tu médico tratante o pediatra para definir el momento más adecuado y el tipo de prueba según el caso de tu hijo.",
+      "en": "It depends on your child's age and the type of test available. As a general guide, waiting until around 2 to 3 years of age is often suggested for antibody testing, because tests performed too early can be difficult to interpret due to maternal antibodies transferred during pregnancy. However, always discuss this with your treating physician or pediatrician to determine the most appropriate timing and test for your child."
     }
   },
   {
@@ -2771,7 +2771,7 @@ export const FAQS_DATA = [
       "en": "Are there patient associations?"
     },
     "a": {
-      "es": "Las asociaciones de pacientes pueden ofrecer acompañamiento, orientación práctica y espacios para compartir experiencias. Lamentablemente, en Perú no existe una asociación de pacientes que reúna y represente a personas con los diferentes diagnósticos asociados al HTLV-1 hasta el momento.",
+      "es": "Las asociaciones de pacientes pueden ofrecer acompañamiento, orientación práctica y espacios para compartir experiencias. Lamentablemente, en el Perú no existe una asociación de pacientes que reúna y represente a personas con los diferentes diagnósticos asociados al HTLV-1 hasta el momento.",
       "en": "Patient associations can offer support, practical guidance and spaces to share experiences. Unfortunately, in Peru there is no patient association that brings together and represents people with the different diagnoses associated with HTLV-1 to date."
     }
   },
@@ -2822,7 +2822,7 @@ export const FAQS_DATA = [
       "en": "What can HAM patients do to prepare for a disaster?"
     },
     "a": {
-      "es": "En Perú conviene prepararse para sismos, lluvias intensas, inundaciones, huaicos y deslizamientos, según la región donde vivas. Una persona con HAM puede tener listo un plan familiar, contactos de emergencia, medicación suficiente dentro de lo indicado, documentos clínicos, ayudas para la movilidad, insumos de cateterismo si los utiliza y un plan de evacuación accesible. Comenta las necesidades específicas con familiares, cuidadores y tu médico tratante.",
+      "es": "En el Perú conviene prepararse para sismos, lluvias intensas, inundaciones, huaicos y deslizamientos, según la región donde vivas. Una persona con HAM puede tener listo un plan familiar, contactos de emergencia, medicación suficiente dentro de lo indicado, documentos clínicos, ayudas para la movilidad, insumos de cateterismo si los utiliza y un plan de evacuación accesible. Comenta las necesidades específicas con familiares, cuidadores y tu médico tratante.",
       "en": "In Peru it is advisable to prepare for earthquakes, heavy rains, floods, landslides and landslides, depending on the region where you live. A person with HAM can have a family plan ready, emergency contacts, sufficient medication as indicated, clinical documents, mobility aids, catheterization supplies if used, and an accessible evacuation plan. Discuss specific needs with family members, caregivers, and your treating physician."
     }
   },
